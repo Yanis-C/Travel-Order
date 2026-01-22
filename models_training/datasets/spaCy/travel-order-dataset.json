@@ -1,0 +1,6002 @@
+[
+  [
+    "Saint-Omer destination Nancy depart dans l'après-midi",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [23, 28, "DESTINATION"],
+        [36, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "à 17h existe t il un trajet de Meudon Val Fleury a Lille Flandres",
+    {
+      "entities": [
+        [0, 5, "TIME"],
+        [31, 48, "DEPARTURE"],
+        [51, 65, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "billet de train Dreux Grigny Centre fin de matinée",
+    {
+      "entities": [
+        [16, 21, "DEPARTURE"],
+        [22, 35, "DESTINATION"],
+        [36, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce vendredi existe t il un trajet de Conflans Fin d'Oise a Pont du Garigliano - Hôpital Européen Georges Pompidou",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [37, 56, "DEPARTURE"],
+        [59, 113, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Maintenon a Saint-Brieuc pour samedi à 15h",
+    {
+      "entities": [
+        [27, 36, "DEPARTURE"],
+        [39, 51, "DESTINATION"],
+        [57, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Le Raincy - Villemomble - Montfermeil en partant de Paris Montparnasse vers 10 heures",
+    {
+      "entities": [
+        [16, 53, "DESTINATION"],
+        [68, 86, "DEPARTURE"],
+        [87, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Marseille Saint-Charles a Pont-à-Mousson pour à 17h",
+    {
+      "entities": [
+        [27, 50, "DEPARTURE"],
+        [53, 67, "DESTINATION"],
+        [73, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Saverne depuis Nice Riquier ce matin",
+    {
+      "entities": [
+        [20, 27, "DESTINATION"],
+        [35, 47, "DEPARTURE"],
+        [48, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Villetaneuse Université Paris Austerlitz dans l'après-midi le moins cher",
+    {
+      "entities": [
+        [7, 30, "DEPARTURE"],
+        [31, 47, "DESTINATION"],
+        [48, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Épinay-sur-Seine T11 vers Gagny pour fin de matinée",
+    {
+      "entities": [
+        [0, 20, "DEPARTURE"],
+        [26, 31, "DESTINATION"],
+        [37, 51, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Guingamp Chaville Rive Droite ce vendredi le moins cher",
+    {
+      "entities": [
+        [7, 15, "DEPARTURE"],
+        [16, 36, "DESTINATION"],
+        [37, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Gagny ce mercredi matin en partance de Massy TGV",
+    {
+      "entities": [
+        [40, 45, "DESTINATION"],
+        [46, 63, "TIME"],
+        [79, 88, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Chaville Rive Gauche depuis Le Péage-de-Roussillon à 14h",
+    {
+      "entities": [
+        [20, 40, "DESTINATION"],
+        [48, 70, "DEPARTURE"],
+        [71, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Pessac destination Saint-Brieuc depart ce vendredi",
+    {
+      "entities": [
+        [0, 6, "DEPARTURE"],
+        [19, 31, "DESTINATION"],
+        [39, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "à 17h existe t il un trajet de Saint-Nazaire a Nanterre Université",
+    {
+      "entities": [
+        [0, 5, "TIME"],
+        [31, 44, "DEPARTURE"],
+        [47, 66, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "Athis-Mons vers Cenon pour tout de suite",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [16, 21, "DESTINATION"],
+        [27, 40, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Porte de Clichy vers Agen pour fin de matinée",
+    {
+      "entities": [
+        [0, 15, "DEPARTURE"],
+        [21, 25, "DESTINATION"],
+        [31, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Villeneuve-le-Roi depuis Pau dans deux jours",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 52, "DEPARTURE"],
+        [53, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "au plus tôt je cherche un trajet de Épernon a Péreire - Levallois",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [36, 43, "DEPARTURE"],
+        [46, 65, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "ce matin existe t il un trajet de Cormeilles-en-Parisis a Meudon",
+    {
+      "entities": [
+        [0, 8, "TIME"],
+        [34, 55, "DEPARTURE"],
+        [58, 64, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Melun au depart de Dugny - La Courneuve T11 ce mercredi matin",
+    {
+      "entities": [
+        [29, 34, "DESTINATION"],
+        [48, 72, "DEPARTURE"],
+        [73, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Sevran - Livry au depart de Annecy vendredi soir",
+    {
+      "entities": [
+        [29, 43, "DESTINATION"],
+        [57, 63, "DEPARTURE"],
+        [64, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Orly Ville depuis Le Vert de Maisons au plus tôt",
+    {
+      "entities": [
+        [24, 34, "DESTINATION"],
+        [42, 60, "DEPARTURE"],
+        [61, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Rouen Rive Droite a partir de Colmar après-demain",
+    {
+      "entities": [
+        [31, 48, "DESTINATION"],
+        [61, 67, "DEPARTURE"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Juvisy-sur-Orge a destination de Lille Europe tout de suite",
+    {
+      "entities": [
+        [36, 51, "DEPARTURE"],
+        [69, 81, "DESTINATION"],
+        [82, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Gros Noyer Saint-Prix a Bellevue dans l'après-midi",
+    {
+      "entities": [
+        [22, 43, "DEPARTURE"],
+        [46, 54, "DESTINATION"],
+        [55, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "mardi à 8h30 je cherche un trajet de Les Ardoines a Lyon Saint-Paul",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [37, 49, "DEPARTURE"],
+        [52, 67, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "dès que possible existe t il un trajet de Bibliothèque François Mitterrand a Vannes",
+    {
+      "entities": [
+        [0, 16, "TIME"],
+        [42, 74, "DEPARTURE"],
+        [77, 83, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Le Bras de Fer en partant de La Courneuve - Aubervilliers la semaine prochaine",
+    {
+      "entities": [
+        [16, 30, "DESTINATION"],
+        [45, 73, "DEPARTURE"],
+        [74, 94, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Juan les Pins Saint-Leu-la-Forêt au plus tôt",
+    {
+      "entities": [
+        [16, 29, "DEPARTURE"],
+        [30, 48, "DESTINATION"],
+        [49, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Le Stade Aéroport Charles de Gaulle 1 pour ce soir",
+    {
+      "entities": [
+        [22, 30, "DEPARTURE"],
+        [31, 59, "DESTINATION"],
+        [65, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Val d'Argenteuil Nancy ce vendredi le moins cher",
+    {
+      "entities": [
+        [7, 23, "DEPARTURE"],
+        [24, 29, "DESTINATION"],
+        [30, 41, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Hagondange destination Invalides depart le week-end prochain",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [23, 32, "DESTINATION"],
+        [40, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Porte de Clichy a Le Péage-de-Roussillon pour samedi à 15h",
+    {
+      "entities": [
+        [27, 42, "DEPARTURE"],
+        [45, 67, "DESTINATION"],
+        [73, 85, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Auray après-demain en partance de Annecy",
+    {
+      "entities": [
+        [40, 45, "DESTINATION"],
+        [46, 58, "TIME"],
+        [74, 80, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Abbeville vers Villeneuve Triage pour mardi à 8h30",
+    {
+      "entities": [
+        [0, 9, "DEPARTURE"],
+        [15, 32, "DESTINATION"],
+        [38, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Douai a partir de Champ de Courses d'Enghien entre 13h et 14h",
+    {
+      "entities": [
+        [31, 36, "DESTINATION"],
+        [49, 75, "DEPARTURE"],
+        [76, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Parc des Expositions Villepinte le 15 mars le moins cher",
+    {
+      "entities": [
+        [7, 27, "DEPARTURE"],
+        [28, 38, "DESTINATION"],
+        [39, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Stade de France Saint-Denis Cergy le Haut ce soir",
+    {
+      "entities": [
+        [13, 40, "DEPARTURE"],
+        [41, 54, "DESTINATION"],
+        [55, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Pont de l'Alma a La Rochelle avant le dîner",
+    {
+      "entities": [
+        [22, 36, "DEPARTURE"],
+        [39, 50, "DESTINATION"],
+        [51, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Saint-Ouen-l'Aumône Liesse en partant de Marne-la-Vallée Chessy avant le dîner",
+    {
+      "entities": [
+        [16, 42, "DESTINATION"],
+        [57, 79, "DEPARTURE"],
+        [80, 94, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Stade de France Saint-Denis a Compiègne la semaine prochaine",
+    {
+      "entities": [
+        [24, 51, "DEPARTURE"],
+        [54, 63, "DESTINATION"],
+        [64, 84, "TIME"]
+      ]
+    }
+  ],
+  [
+    "entre 13h et 14h existe t il un trajet de Longueville a Lens",
+    {
+      "entities": [
+        [0, 16, "TIME"],
+        [42, 53, "DEPARTURE"],
+        [56, 60, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Villefranche-sur-Saône a destination de Épernon ce week-end",
+    {
+      "entities": [
+        [36, 58, "DEPARTURE"],
+        [76, 83, "DESTINATION"],
+        [84, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Creil en fin de journée en partance de Biganos Facture",
+    {
+      "entities": [
+        [40, 45, "DESTINATION"],
+        [46, 63, "TIME"],
+        [79, 94, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Chaville Rive Gauche a destination de Saint-Gratien ce mercredi matin",
+    {
+      "entities": [
+        [36, 56, "DEPARTURE"],
+        [74, 87, "DESTINATION"],
+        [88, 105, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Aéroport Charles de Gaulle 1 a Le Havre lundi prochain",
+    {
+      "entities": [
+        [24, 52, "DEPARTURE"],
+        [55, 63, "DESTINATION"],
+        [64, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Invalides Épinay - Villetaneuse T11 pour après le déjeuner",
+    {
+      "entities": [
+        [22, 31, "DEPARTURE"],
+        [32, 57, "DESTINATION"],
+        [63, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Maintenon a partir de Lunéville fin de matinée",
+    {
+      "entities": [
+        [31, 40, "DESTINATION"],
+        [53, 62, "DEPARTURE"],
+        [63, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Bellevue a partir de Montsoult - Maffliers demain",
+    {
+      "entities": [
+        [31, 39, "DESTINATION"],
+        [52, 73, "DEPARTURE"],
+        [74, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Conflans-Sainte-Honorine a Rosa Parks dans l'après-midi",
+    {
+      "entities": [
+        [22, 46, "DEPARTURE"],
+        [49, 59, "DESTINATION"],
+        [60, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Dammartin - Juilly - Saint-Mard destination Lieusaint - Moissy depart ce week-end",
+    {
+      "entities": [
+        [0, 31, "DEPARTURE"],
+        [44, 62, "DESTINATION"],
+        [70, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Melun depuis Clisson demain",
+    {
+      "entities": [
+        [24, 29, "DESTINATION"],
+        [37, 44, "DEPARTURE"],
+        [45, 51, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Houilles - Carrières-sur-Seine a Villiers-le-Bel - Gonesse - Arnouville pour dans l'après-midi",
+    {
+      "entities": [
+        [27, 57, "DEPARTURE"],
+        [60, 98, "DESTINATION"],
+        [104, 121, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Avenue du Président Kennedy Maison de Radio France depuis Lille Europe après-demain",
+    {
+      "entities": [
+        [22, 72, "DESTINATION"],
+        [80, 92, "DEPARTURE"],
+        [93, 105, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Vienne a Montigny - Beauchamp le week-end prochain",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [31, 51, "DESTINATION"],
+        [52, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Vanves - Malakoff en partant de Paris Est ce week-end",
+    {
+      "entities": [
+        [16, 33, "DESTINATION"],
+        [48, 57, "DEPARTURE"],
+        [58, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le week-end prochain existe t il un trajet de Narbonne a Hazebrouck",
+    {
+      "entities": [
+        [0, 20, "TIME"],
+        [46, 54, "DEPARTURE"],
+        [57, 67, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Versailles Rive Droite a Dunkerque le 22 avril",
+    {
+      "entities": [
+        [22, 44, "DEPARTURE"],
+        [47, 56, "DESTINATION"],
+        [57, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Arras destination Chaville - Vélizy depart pour ce jeudi",
+    {
+      "entities": [
+        [0, 5, "DEPARTURE"],
+        [18, 35, "DESTINATION"],
+        [43, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Goussainville Belleville sur Sâone demain",
+    {
+      "entities": [
+        [16, 29, "DEPARTURE"],
+        [30, 50, "DESTINATION"],
+        [51, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Sèvres Rive Gauche après-demain en partance de Bois-Colombes",
+    {
+      "entities": [
+        [40, 58, "DESTINATION"],
+        [59, 71, "TIME"],
+        [87, 100, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Chalon-sur-Saône Aix-en-Provence TGV pour après le déjeuner",
+    {
+      "entities": [
+        [22, 38, "DEPARTURE"],
+        [39, 58, "DESTINATION"],
+        [64, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Lille Europe en partant de Nanterre Université à 14h",
+    {
+      "entities": [
+        [16, 28, "DESTINATION"],
+        [43, 62, "DEPARTURE"],
+        [63, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Épinay-sur-Seine La Plaine Stade de France - Saint-Denis - Aubervilliers après-demain le moins cher",
+    {
+      "entities": [
+        [7, 23, "DEPARTURE"],
+        [24, 79, "DESTINATION"],
+        [80, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Antibes vers Villeneuve-le-Roi pour vers 10 heures",
+    {
+      "entities": [
+        [0, 7, "DEPARTURE"],
+        [13, 30, "DESTINATION"],
+        [36, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de La Ferté-sous-Jouarre a Villeparisis - Mitry-le-Neuf lundi prochain",
+    {
+      "entities": [
+        [24, 45, "DEPARTURE"],
+        [48, 76, "DESTINATION"],
+        [77, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "en fin de journée je cherche un trajet de Pierrelaye a Esbly",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [42, 52, "DEPARTURE"],
+        [55, 60, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Lyon Vaise au plus tôt en partance de Angers Saint-Laud",
+    {
+      "entities": [
+        [40, 50, "DESTINATION"],
+        [51, 62, "TIME"],
+        [78, 95, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Garges - Sarcelles vers Vigneux-sur-Seine pour vers 10 heures",
+    {
+      "entities": [
+        [0, 18, "DEPARTURE"],
+        [24, 41, "DESTINATION"],
+        [47, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Besançon Viotte le week-end prochain en partance de Angoulême",
+    {
+      "entities": [
+        [40, 55, "DESTINATION"],
+        [56, 76, "TIME"],
+        [92, 101, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "trajet Massy - Palaiseau Issy Val de Seine après le déjeuner le moins cher",
+    {
+      "entities": [
+        [7, 24, "DEPARTURE"],
+        [25, 42, "DESTINATION"],
+        [43, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce soir existe t il un trajet de Compiègne a Mantes Station",
+    {
+      "entities": [
+        [0, 7, "TIME"],
+        [33, 42, "DEPARTURE"],
+        [45, 59, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Mantes Station en partant de Vernouillet - Verneuil samedi à 15h",
+    {
+      "entities": [
+        [16, 30, "DESTINATION"],
+        [45, 67, "DEPARTURE"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Cesson en partant de Narbonne tôt le matin",
+    {
+      "entities": [
+        [16, 22, "DESTINATION"],
+        [37, 45, "DEPARTURE"],
+        [46, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Champagne-Ardenne TGV en partant de Nemours - Saint-Pierre dès que possible",
+    {
+      "entities": [
+        [16, 37, "DESTINATION"],
+        [52, 74, "DEPARTURE"],
+        [75, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Ancenis depuis Val de Fontenay avant le dîner",
+    {
+      "entities": [
+        [20, 27, "DESTINATION"],
+        [35, 50, "DEPARTURE"],
+        [51, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Belleville sur Sâone depuis Molsheim en soirée",
+    {
+      "entities": [
+        [22, 42, "DESTINATION"],
+        [50, 58, "DEPARTURE"],
+        [59, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce soir je cherche un trajet de Bois-Colombes a Choisy-le-Roi",
+    {
+      "entities": [
+        [0, 7, "TIME"],
+        [32, 45, "DEPARTURE"],
+        [48, 61, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Lens Coulommiers pour à 17h",
+    {
+      "entities": [
+        [22, 26, "DEPARTURE"],
+        [27, 38, "DESTINATION"],
+        [44, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Moret - Veneux-les-Sablons a Marseille Saint-Charles pour le 22 avril",
+    {
+      "entities": [
+        [27, 53, "DEPARTURE"],
+        [56, 79, "DESTINATION"],
+        [85, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Vaires - Torcy destination La Plaine Stade de France - Saint-Denis - Aubervilliers depart demain",
+    {
+      "entities": [
+        [0, 14, "DEPARTURE"],
+        [27, 82, "DESTINATION"],
+        [90, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Lyon Part Dieu Pierrefitte - Stains ce soir",
+    {
+      "entities": [
+        [13, 27, "DEPARTURE"],
+        [28, 48, "DESTINATION"],
+        [49, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Villeneuve Triage depuis Mantes-la-Jolie à 14h",
+    {
+      "entities": [
+        [34, 51, "DESTINATION"],
+        [59, 74, "DEPARTURE"],
+        [75, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Marolles-en-Hurepoix a Niort vendredi soir",
+    {
+      "entities": [
+        [24, 44, "DEPARTURE"],
+        [47, 52, "DESTINATION"],
+        [53, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "avant midi je cherche un trajet de Ambérieu-en-Bugey a Arras",
+    {
+      "entities": [
+        [0, 10, "TIME"],
+        [35, 52, "DEPARTURE"],
+        [55, 60, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Aubergenville Élisabethville en partant de Rosa Parks dès que possible",
+    {
+      "entities": [
+        [16, 44, "DESTINATION"],
+        [59, 69, "DEPARTURE"],
+        [70, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Paris Gare de Lyon depuis Saint-Quentin en Yvelines - Montigny-le-Bretonneux ce week-end",
+    {
+      "entities": [
+        [22, 40, "DESTINATION"],
+        [48, 98, "DEPARTURE"],
+        [99, 110, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Orangis Bois de l'Épine et Calais pour en soirée",
+    {
+      "entities": [
+        [25, 48, "DEPARTURE"],
+        [52, 58, "DESTINATION"],
+        [64, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le 15 mars existe t il un trajet de Menton a Cenon",
+    {
+      "entities": [
+        [0, 10, "TIME"],
+        [36, 42, "DEPARTURE"],
+        [45, 50, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Pont de l'Alma en partant de Yerres avant le dîner",
+    {
+      "entities": [
+        [16, 30, "DESTINATION"],
+        [45, 51, "DEPARTURE"],
+        [52, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Viroflay Rive Droite a Lyon Saint-Exupéry TGV pour pour ce jeudi",
+    {
+      "entities": [
+        [27, 47, "DEPARTURE"],
+        [50, 72, "DESTINATION"],
+        [78, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Blois - Chambord a Annemasse après-demain",
+    {
+      "entities": [
+        [22, 38, "DEPARTURE"],
+        [41, 50, "DESTINATION"],
+        [51, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Bellevue a Vienne vers 10 heures",
+    {
+      "entities": [
+        [22, 30, "DEPARTURE"],
+        [33, 39, "DESTINATION"],
+        [40, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Sartrouville en partant de Aubagne avant le dîner",
+    {
+      "entities": [
+        [16, 28, "DESTINATION"],
+        [43, 50, "DEPARTURE"],
+        [51, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Juvisy-sur-Orge vers Avenue du Président Kennedy Maison de Radio France pour dès que possible",
+    {
+      "entities": [
+        [0, 15, "DEPARTURE"],
+        [21, 71, "DESTINATION"],
+        [77, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Houilles - Carrières-sur-Seine depuis Narbonne après le déjeuner",
+    {
+      "entities": [
+        [20, 50, "DESTINATION"],
+        [58, 66, "DEPARTURE"],
+        [67, 84, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Lyon Perrache vers Le Bourget pour en soirée",
+    {
+      "entities": [
+        [0, 13, "DEPARTURE"],
+        [19, 29, "DESTINATION"],
+        [35, 44, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Coulommiers depuis Juvisy-sur-Orge le week-end prochain",
+    {
+      "entities": [
+        [24, 35, "DESTINATION"],
+        [43, 58, "DEPARTURE"],
+        [59, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet La Plaine Stade de France - Saint-Denis - Aubervilliers Saint-Denis tout de suite le moins cher",
+    {
+      "entities": [
+        [7, 62, "DEPARTURE"],
+        [63, 74, "DESTINATION"],
+        [75, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Carcassonne au depart de Bourges tôt le matin",
+    {
+      "entities": [
+        [29, 40, "DESTINATION"],
+        [54, 61, "DEPARTURE"],
+        [62, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Juan les Pins en partant de Sevran Beaudottes tôt le matin",
+    {
+      "entities": [
+        [16, 29, "DESTINATION"],
+        [44, 61, "DEPARTURE"],
+        [62, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Amiens a Béziers tôt le matin",
+    {
+      "entities": [
+        [24, 30, "DEPARTURE"],
+        [33, 40, "DESTINATION"],
+        [41, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Les Noues et Haussmann Saint-Lazare pour ce matin",
+    {
+      "entities": [
+        [25, 34, "DEPARTURE"],
+        [38, 60, "DESTINATION"],
+        [66, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Épône - Mézières Aéroport Charles de Gaulle 1 pour la semaine prochaine",
+    {
+      "entities": [
+        [22, 38, "DEPARTURE"],
+        [39, 67, "DESTINATION"],
+        [73, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "avant midi existe t il un trajet de Saint-Omer a Bellevue",
+    {
+      "entities": [
+        [0, 10, "TIME"],
+        [36, 46, "DEPARTURE"],
+        [49, 57, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "vers 10 heures je cherche un trajet de Épinay - Villetaneuse a Orléans",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [39, 60, "DEPARTURE"],
+        [63, 70, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Suresnes Mont Valérien a Cannes tout de suite",
+    {
+      "entities": [
+        [24, 46, "DEPARTURE"],
+        [49, 55, "DESTINATION"],
+        [56, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Saint-Pierre-des-Corps depuis Le Havre fin de matinée",
+    {
+      "entities": [
+        [20, 42, "DESTINATION"],
+        [50, 58, "DEPARTURE"],
+        [59, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Carcassonne Étampes pour en fin de journée",
+    {
+      "entities": [
+        [22, 33, "DEPARTURE"],
+        [34, 41, "DESTINATION"],
+        [47, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Avignon Centre en partant de Paris Saint-Lazare mardi à 8h30",
+    {
+      "entities": [
+        [16, 30, "DESTINATION"],
+        [45, 63, "DEPARTURE"],
+        [64, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Les Vallées depuis Nevers samedi à 15h",
+    {
+      "entities": [
+        [24, 35, "DESTINATION"],
+        [43, 49, "DEPARTURE"],
+        [50, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "pour ce jeudi je cherche un trajet de Auray a Pontoise",
+    {
+      "entities": [
+        [0, 13, "TIME"],
+        [38, 43, "DEPARTURE"],
+        [46, 54, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "Stains La Cerisaie T11 destination Compiègne depart ce week-end",
+    {
+      "entities": [
+        [0, 22, "DEPARTURE"],
+        [35, 44, "DESTINATION"],
+        [52, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Corbeil-Essonnes destination Perpignan depart demain",
+    {
+      "entities": [
+        [0, 16, "DEPARTURE"],
+        [29, 38, "DESTINATION"],
+        [46, 52, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Pontoise Val de Fontenay la semaine prochaine le moins cher",
+    {
+      "entities": [
+        [7, 15, "DEPARTURE"],
+        [16, 31, "DESTINATION"],
+        [32, 52, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Metz depuis Orchies en soirée",
+    {
+      "entities": [
+        [20, 24, "DESTINATION"],
+        [32, 39, "DEPARTURE"],
+        [40, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Avenue Foch a destination de Quimper dans l'après-midi",
+    {
+      "entities": [
+        [36, 47, "DEPARTURE"],
+        [65, 72, "DESTINATION"],
+        [73, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Paris Saint-Lazare Abbeville à 17h",
+    {
+      "entities": [
+        [16, 34, "DEPARTURE"],
+        [35, 44, "DESTINATION"],
+        [45, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Menton depuis Rouen Rive Droite à 17h",
+    {
+      "entities": [
+        [24, 30, "DESTINATION"],
+        [38, 55, "DEPARTURE"],
+        [56, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Pantin Sannois pour tout de suite",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [29, 36, "DESTINATION"],
+        [42, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Lyon Vaise depuis Les Aubrais dès que possible",
+    {
+      "entities": [
+        [22, 32, "DESTINATION"],
+        [40, 51, "DEPARTURE"],
+        [52, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Maisons-Alfort - Alfortville Aubagne en fin de journée",
+    {
+      "entities": [
+        [13, 41, "DEPARTURE"],
+        [42, 49, "DESTINATION"],
+        [50, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Rosny Bois Perrier fin de matinée en partance de Sèvres - Ville-d'Avray",
+    {
+      "entities": [
+        [40, 58, "DESTINATION"],
+        [59, 73, "TIME"],
+        [89, 111, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "aller simple Survilliers - Fosses Plaisir - Les Clayes ce mercredi matin",
+    {
+      "entities": [
+        [13, 33, "DEPARTURE"],
+        [34, 54, "DESTINATION"],
+        [55, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Les Aubrais Ivry-sur-Seine après-demain le moins cher",
+    {
+      "entities": [
+        [7, 18, "DEPARTURE"],
+        [19, 33, "DESTINATION"],
+        [34, 46, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saint-Pierre-des-Corps a Noisy-le-Sec pour tout de suite",
+    {
+      "entities": [
+        [27, 49, "DEPARTURE"],
+        [52, 64, "DESTINATION"],
+        [70, 83, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Saint-Quentin en Yvelines - Montigny-le-Bretonneux depuis Évry-Courcouronnes vendredi soir",
+    {
+      "entities": [
+        [24, 74, "DESTINATION"],
+        [82, 100, "DEPARTURE"],
+        [101, 114, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Le Chénay Gagny depuis Montgeron - Crosne mardi à 8h30",
+    {
+      "entities": [
+        [22, 37, "DESTINATION"],
+        [45, 63, "DEPARTURE"],
+        [64, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Le Blanc-Mesnil au depart de Montsoult - Maffliers la semaine prochaine",
+    {
+      "entities": [
+        [29, 44, "DESTINATION"],
+        [58, 79, "DEPARTURE"],
+        [80, 100, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Athis-Mons a destination de Dugny - La Courneuve T11 vers 10 heures",
+    {
+      "entities": [
+        [36, 46, "DEPARTURE"],
+        [64, 88, "DESTINATION"],
+        [89, 103, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Le Vert de Maisons destination Meudon depart vendredi soir",
+    {
+      "entities": [
+        [0, 18, "DEPARTURE"],
+        [31, 37, "DESTINATION"],
+        [45, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Épinay-sur-Seine T11 depuis Épinal pour ce jeudi",
+    {
+      "entities": [
+        [22, 42, "DESTINATION"],
+        [50, 56, "DEPARTURE"],
+        [57, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Bourgoin-Jallieu depuis Carcassonne tout de suite",
+    {
+      "entities": [
+        [22, 38, "DESTINATION"],
+        [46, 57, "DEPARTURE"],
+        [58, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Redon a Amiens après-demain",
+    {
+      "entities": [
+        [29, 34, "DEPARTURE"],
+        [37, 43, "DESTINATION"],
+        [44, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Garches - Marnes-la-Coquette a Maintenon tout de suite",
+    {
+      "entities": [
+        [22, 50, "DEPARTURE"],
+        [53, 62, "DESTINATION"],
+        [63, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce matin existe t il un trajet de Nancy a Pierrelaye",
+    {
+      "entities": [
+        [0, 8, "TIME"],
+        [34, 39, "DEPARTURE"],
+        [42, 52, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "le 15 mars existe t il un trajet de Neuilly - Porte Maillot a Blois - Chambord",
+    {
+      "entities": [
+        [0, 10, "TIME"],
+        [36, 59, "DEPARTURE"],
+        [62, 78, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Chelles - Gournay depuis Goussainville fin de matinée",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 62, "DEPARTURE"],
+        [63, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Nemours - Saint-Pierre a Pierrelaye pour avant le dîner",
+    {
+      "entities": [
+        [27, 49, "DEPARTURE"],
+        [52, 62, "DESTINATION"],
+        [68, 82, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Annemasse depuis Laval le week-end prochain",
+    {
+      "entities": [
+        [22, 31, "DESTINATION"],
+        [39, 44, "DEPARTURE"],
+        [45, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Goussainville Tours pour ce jeudi le moins cher",
+    {
+      "entities": [
+        [7, 20, "DEPARTURE"],
+        [21, 26, "DESTINATION"],
+        [27, 40, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Asnières-sur-Seine vers 10 heures en partance de Paris Gare de Lyon",
+    {
+      "entities": [
+        [40, 58, "DESTINATION"],
+        [59, 73, "TIME"],
+        [89, 107, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Argenteuil vers Épinay-sur-Orge pour à 14h",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [16, 31, "DESTINATION"],
+        [37, 42, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Combs-la-Ville - Quincy en partant de Annemasse lundi prochain",
+    {
+      "entities": [
+        [16, 39, "DESTINATION"],
+        [54, 63, "DEPARTURE"],
+        [64, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Pont-à-Mousson Marne-la-Vallée Chessy ce matin",
+    {
+      "entities": [
+        [16, 30, "DEPARTURE"],
+        [31, 53, "DESTINATION"],
+        [54, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Carcassonne Nogent - Le Perreux entre 13h et 14h le moins cher",
+    {
+      "entities": [
+        [7, 18, "DEPARTURE"],
+        [19, 38, "DESTINATION"],
+        [39, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Les Noues destination Villiers-le-Bel - Gonesse - Arnouville depart tout de suite",
+    {
+      "entities": [
+        [0, 9, "DEPARTURE"],
+        [22, 60, "DESTINATION"],
+        [68, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Paris Saint-Lazare a destination de Issy Val de Seine fin de matinée",
+    {
+      "entities": [
+        [36, 54, "DEPARTURE"],
+        [72, 89, "DESTINATION"],
+        [90, 104, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Montpellier Sud de France Le Chénay Gagny au plus tôt",
+    {
+      "entities": [
+        [16, 41, "DEPARTURE"],
+        [42, 57, "DESTINATION"],
+        [58, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Vanves - Malakoff à 17h en partance de Freinville Sevran",
+    {
+      "entities": [
+        [40, 57, "DESTINATION"],
+        [58, 63, "TIME"],
+        [79, 96, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Viroflay Rive Gauche depuis Sèvres - Ville-d'Avray dans l'après-midi",
+    {
+      "entities": [
+        [20, 40, "DESTINATION"],
+        [48, 70, "DEPARTURE"],
+        [71, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Saint-Brieuc ce vendredi en partance de Lille Flandres",
+    {
+      "entities": [
+        [40, 52, "DESTINATION"],
+        [53, 64, "TIME"],
+        [80, 94, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "billet de train Les Grésillons Redon au plus tôt",
+    {
+      "entities": [
+        [16, 30, "DEPARTURE"],
+        [31, 36, "DESTINATION"],
+        [37, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Chalon-sur-Saône depuis Ermont Halte tôt le matin",
+    {
+      "entities": [
+        [22, 38, "DESTINATION"],
+        [46, 58, "DEPARTURE"],
+        [59, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "la semaine prochaine je cherche un trajet de Dugny - La Courneuve T11 a Épernon",
+    {
+      "entities": [
+        [0, 20, "TIME"],
+        [45, 69, "DEPARTURE"],
+        [72, 79, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Le Mée-sur-Seine en partant de Bellevue le week-end prochain",
+    {
+      "entities": [
+        [16, 32, "DESTINATION"],
+        [47, 55, "DEPARTURE"],
+        [56, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a La Courneuve - Aubervilliers a partir de Ermont - Eaubonne demain",
+    {
+      "entities": [
+        [31, 59, "DESTINATION"],
+        [72, 89, "DEPARTURE"],
+        [90, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers La Rochelle samedi à 15h en partance de Blois - Chambord",
+    {
+      "entities": [
+        [40, 51, "DESTINATION"],
+        [52, 64, "TIME"],
+        [80, 96, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Louveciennes au depart de Dole tôt le matin",
+    {
+      "entities": [
+        [29, 41, "DESTINATION"],
+        [55, 59, "DEPARTURE"],
+        [60, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Saint-Gratien Montauban Ville Bourbon pour fin de matinée",
+    {
+      "entities": [
+        [22, 35, "DEPARTURE"],
+        [36, 59, "DESTINATION"],
+        [65, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Carcassonne vers Lyon Perrache pour ce mercredi matin",
+    {
+      "entities": [
+        [0, 11, "DEPARTURE"],
+        [17, 30, "DESTINATION"],
+        [36, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Aéroport Charles de Gaulle 1 destination Évreux Normandie depart ce matin",
+    {
+      "entities": [
+        [0, 28, "DEPARTURE"],
+        [41, 57, "DESTINATION"],
+        [65, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Villeneuve Triage Beaune dans deux jours le moins cher",
+    {
+      "entities": [
+        [7, 24, "DEPARTURE"],
+        [25, 31, "DESTINATION"],
+        [32, 47, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Marolles-en-Hurepoix a destination de Aubergenville Élisabethville le 15 mars",
+    {
+      "entities": [
+        [36, 56, "DEPARTURE"],
+        [74, 102, "DESTINATION"],
+        [103, 113, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Libourne depuis Émerainville - Pontault-Combault le week-end prochain",
+    {
+      "entities": [
+        [24, 32, "DESTINATION"],
+        [40, 72, "DEPARTURE"],
+        [73, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Dugny - La Courneuve T11 Épinal la semaine prochaine",
+    {
+      "entities": [
+        [13, 37, "DEPARTURE"],
+        [38, 44, "DESTINATION"],
+        [45, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Sainte-Geneviève-des-Bois a partir de Viroflay Rive Gauche pour ce jeudi",
+    {
+      "entities": [
+        [31, 56, "DESTINATION"],
+        [69, 89, "DEPARTURE"],
+        [90, 103, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Viroflay Rive Gauche a Lorient Bretagne Sud pour dans l'après-midi",
+    {
+      "entities": [
+        [27, 47, "DEPARTURE"],
+        [50, 70, "DESTINATION"],
+        [76, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "vendredi soir je cherche un trajet de Sevran - Livry a La Verrière",
+    {
+      "entities": [
+        [0, 13, "TIME"],
+        [38, 52, "DEPARTURE"],
+        [55, 66, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Vert Galant a partir de Boulogne-sur-Mer en soirée",
+    {
+      "entities": [
+        [31, 42, "DESTINATION"],
+        [55, 71, "DEPARTURE"],
+        [72, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Gennevilliers a destination de Boulogne-sur-Mer après le déjeuner",
+    {
+      "entities": [
+        [36, 49, "DEPARTURE"],
+        [67, 83, "DESTINATION"],
+        [84, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Strasbourg depuis Franconville - Le Plessis-Bouchard dans deux jours",
+    {
+      "entities": [
+        [22, 32, "DESTINATION"],
+        [40, 74, "DEPARTURE"],
+        [75, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Toulouse Matabiau depuis Le Val d'Or après-demain",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 60, "DEPARTURE"],
+        [61, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Neuilly - Porte Maillot a partir de Angers Saint-Laud demain",
+    {
+      "entities": [
+        [31, 54, "DESTINATION"],
+        [67, 84, "DEPARTURE"],
+        [85, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Nîmes Pont du Gard destination Saint-Gratien depart à 17h",
+    {
+      "entities": [
+        [0, 18, "DEPARTURE"],
+        [31, 44, "DESTINATION"],
+        [52, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Trappes a destination de Bourgoin-Jallieu le 15 mars",
+    {
+      "entities": [
+        [36, 43, "DEPARTURE"],
+        [61, 77, "DESTINATION"],
+        [78, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Fontainebleau - Avon depuis Bois-le-Roi le 22 avril",
+    {
+      "entities": [
+        [24, 44, "DESTINATION"],
+        [52, 63, "DEPARTURE"],
+        [64, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Le Raincy - Villemomble - Montfermeil Paris Saint-Lazare dans l'après-midi",
+    {
+      "entities": [
+        [16, 53, "DEPARTURE"],
+        [54, 72, "DESTINATION"],
+        [73, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "avant le dîner existe t il un trajet de Villefranche-sur-Saône a La Verrière",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [40, 62, "DEPARTURE"],
+        [65, 76, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Roissy-en-Brie tôt le matin en partance de Goussainville",
+    {
+      "entities": [
+        [40, 54, "DESTINATION"],
+        [55, 67, "TIME"],
+        [83, 96, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Dijon depuis Brest le 15 mars",
+    {
+      "entities": [
+        [34, 39, "DESTINATION"],
+        [47, 52, "DEPARTURE"],
+        [53, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "dès que possible je cherche un trajet de Perpignan a Pont de l'Alma",
+    {
+      "entities": [
+        [0, 16, "TIME"],
+        [41, 50, "DEPARTURE"],
+        [53, 67, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Vaucresson depuis Montargis ce vendredi",
+    {
+      "entities": [
+        [24, 34, "DESTINATION"],
+        [42, 51, "DEPARTURE"],
+        [52, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Dreux Massy TGV pour ce mercredi matin",
+    {
+      "entities": [
+        [22, 27, "DEPARTURE"],
+        [28, 37, "DESTINATION"],
+        [43, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Louvres en partant de Athis-Mons entre 13h et 14h",
+    {
+      "entities": [
+        [16, 23, "DESTINATION"],
+        [38, 48, "DEPARTURE"],
+        [49, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le 22 avril je cherche un trajet de Carcassonne a Nice",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [36, 47, "DEPARTURE"],
+        [50, 54, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Arras a Massy - Palaiseau dès que possible",
+    {
+      "entities": [
+        [29, 34, "DEPARTURE"],
+        [37, 54, "DESTINATION"],
+        [55, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Saint-Louis depuis Vert Galant vers 10 heures",
+    {
+      "entities": [
+        [34, 45, "DESTINATION"],
+        [53, 64, "DEPARTURE"],
+        [65, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le week-end prochain je cherche un trajet de Tournan-en-Brie a Freinville Sevran",
+    {
+      "entities": [
+        [0, 20, "TIME"],
+        [45, 60, "DEPARTURE"],
+        [63, 80, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "en fin de journée existe t il un trajet de Cenon a Saint-Laurent-du-Var",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [43, 48, "DEPARTURE"],
+        [51, 71, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "aller simple Brest Noisy-le-Sec avant le dîner",
+    {
+      "entities": [
+        [13, 18, "DEPARTURE"],
+        [19, 31, "DESTINATION"],
+        [32, 46, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Pierrefitte - Stains T11 en partant de Angers Saint-Laud dans l'après-midi",
+    {
+      "entities": [
+        [16, 40, "DESTINATION"],
+        [55, 72, "DEPARTURE"],
+        [73, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Cergy Saint-Christophe Redon ce matin",
+    {
+      "entities": [
+        [16, 38, "DEPARTURE"],
+        [39, 44, "DESTINATION"],
+        [45, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Châlons-en-Champagne Nîmes Pont du Gard fin de matinée le moins cher",
+    {
+      "entities": [
+        [7, 27, "DEPARTURE"],
+        [28, 46, "DESTINATION"],
+        [47, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Conflans Fin d'Oise a Saint-Ouen-l'Aumône lundi prochain",
+    {
+      "entities": [
+        [24, 43, "DEPARTURE"],
+        [46, 65, "DESTINATION"],
+        [66, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Saverne Plaisir - Grignon après-demain",
+    {
+      "entities": [
+        [16, 23, "DEPARTURE"],
+        [24, 41, "DESTINATION"],
+        [42, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Strasbourg Survilliers - Fosses vers 10 heures",
+    {
+      "entities": [
+        [13, 23, "DEPARTURE"],
+        [24, 44, "DESTINATION"],
+        [45, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Marne-la-Vallée Chessy a Aix-les-Bains le Revard en soirée",
+    {
+      "entities": [
+        [22, 44, "DEPARTURE"],
+        [47, 70, "DESTINATION"],
+        [71, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Saint-Ouen a Villeparisis - Mitry-le-Neuf à 14h",
+    {
+      "entities": [
+        [29, 39, "DEPARTURE"],
+        [42, 70, "DESTINATION"],
+        [71, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Aubagne depuis Gros Noyer Saint-Prix ce week-end",
+    {
+      "entities": [
+        [22, 29, "DESTINATION"],
+        [37, 58, "DEPARTURE"],
+        [59, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Crépy-en-Valois Voiron à 17h",
+    {
+      "entities": [
+        [13, 28, "DEPARTURE"],
+        [29, 35, "DESTINATION"],
+        [36, 41, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Paris Gare de Lyon au depart de Angoulême après le déjeuner",
+    {
+      "entities": [
+        [29, 47, "DESTINATION"],
+        [61, 70, "DEPARTURE"],
+        [71, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Champ de Courses d'Enghien en partant de Strasbourg vendredi soir",
+    {
+      "entities": [
+        [16, 42, "DESTINATION"],
+        [57, 67, "DEPARTURE"],
+        [68, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Nogent - Le Perreux a Brunoy pour le 15 mars",
+    {
+      "entities": [
+        [27, 46, "DEPARTURE"],
+        [49, 55, "DESTINATION"],
+        [61, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Lyon Saint-Exupéry TGV Le Stade le week-end prochain",
+    {
+      "entities": [
+        [16, 38, "DEPARTURE"],
+        [39, 47, "DESTINATION"],
+        [48, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "à 14h existe t il un trajet de Épinay - Villetaneuse a Épernon",
+    {
+      "entities": [
+        [0, 5, "TIME"],
+        [31, 52, "DEPARTURE"],
+        [55, 62, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "Lyon Perrache destination Cormeilles-en-Parisis depart ce mercredi matin",
+    {
+      "entities": [
+        [0, 13, "DEPARTURE"],
+        [26, 47, "DESTINATION"],
+        [55, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a La Frette - Montigny depuis Achères Ville avant le dîner",
+    {
+      "entities": [
+        [22, 42, "DESTINATION"],
+        [50, 63, "DEPARTURE"],
+        [64, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "fin de matinée existe t il un trajet de Compiègne a Pessac",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [40, 49, "DEPARTURE"],
+        [52, 58, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Gros Noyer Saint-Prix a Montereau dès que possible",
+    {
+      "entities": [
+        [24, 45, "DEPARTURE"],
+        [48, 57, "DESTINATION"],
+        [58, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Enghien-les-Bains depuis Paris Gare de Lyon à 17h",
+    {
+      "entities": [
+        [22, 39, "DESTINATION"],
+        [47, 65, "DEPARTURE"],
+        [66, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "pour ce jeudi je cherche un trajet de Les Pavillons-sous-Bois a Villeneuve-Saint-Georges",
+    {
+      "entities": [
+        [0, 13, "TIME"],
+        [38, 61, "DEPARTURE"],
+        [64, 88, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Chambéry - Challes-les-Eaux a Val d'Argenteuil pour mardi à 8h30",
+    {
+      "entities": [
+        [27, 54, "DEPARTURE"],
+        [57, 73, "DESTINATION"],
+        [79, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Champ de Courses d'Enghien Saint-Ouen entre 13h et 14h le moins cher",
+    {
+      "entities": [
+        [7, 33, "DEPARTURE"],
+        [34, 44, "DESTINATION"],
+        [45, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Épinay - Villetaneuse T11 et Les Vallées pour entre 13h et 14h",
+    {
+      "entities": [
+        [25, 50, "DEPARTURE"],
+        [54, 65, "DESTINATION"],
+        [71, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Gargan depuis Val de Fontenay à 14h",
+    {
+      "entities": [
+        [20, 26, "DESTINATION"],
+        [34, 49, "DEPARTURE"],
+        [50, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Le Havre Montereau pour en soirée",
+    {
+      "entities": [
+        [22, 30, "DEPARTURE"],
+        [31, 40, "DESTINATION"],
+        [46, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "mardi à 8h30 existe t il un trajet de Bécon les Bruyères a Le Raincy - Villemomble - Montfermeil",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [38, 56, "DEPARTURE"],
+        [59, 96, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "aller simple Pont-à-Mousson Sevran Beaudottes ce vendredi",
+    {
+      "entities": [
+        [13, 27, "DEPARTURE"],
+        [28, 45, "DESTINATION"],
+        [46, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Vannes a Dunkerque mardi à 8h30",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [31, 40, "DESTINATION"],
+        [41, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Marolles-en-Hurepoix vers Rambouillet pour demain",
+    {
+      "entities": [
+        [0, 20, "DEPARTURE"],
+        [26, 37, "DESTINATION"],
+        [43, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Bellegarde-sur-Valserine a destination de Paris Austerlitz mardi à 8h30",
+    {
+      "entities": [
+        [36, 60, "DEPARTURE"],
+        [78, 94, "DESTINATION"],
+        [95, 107, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Chaville - Vélizy Musée d'Orsay avant midi",
+    {
+      "entities": [
+        [13, 30, "DEPARTURE"],
+        [31, 44, "DESTINATION"],
+        [45, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Saint-Brieuc a partir de Péreire - Levallois la semaine prochaine",
+    {
+      "entities": [
+        [31, 43, "DESTINATION"],
+        [56, 75, "DEPARTURE"],
+        [76, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Saint-Ouen destination Lagny - Thorigny depart à 17h",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [23, 39, "DESTINATION"],
+        [47, 52, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Douai Saint-Cyr-l'École en fin de journée le moins cher",
+    {
+      "entities": [
+        [7, 12, "DEPARTURE"],
+        [13, 30, "DESTINATION"],
+        [31, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Louveciennes vers Ancenis pour vers 10 heures",
+    {
+      "entities": [
+        [0, 12, "DEPARTURE"],
+        [18, 25, "DESTINATION"],
+        [31, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Maintenon Villiers-le-Bel - Gonesse - Arnouville ce vendredi le moins cher",
+    {
+      "entities": [
+        [7, 16, "DEPARTURE"],
+        [17, 55, "DESTINATION"],
+        [56, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour La Ferté-sous-Jouarre au depart de Neuville Université lundi prochain",
+    {
+      "entities": [
+        [29, 50, "DESTINATION"],
+        [64, 83, "DEPARTURE"],
+        [84, 98, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Cesson a Rosa Parks ce soir",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [31, 41, "DESTINATION"],
+        [42, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "la semaine prochaine je cherche un trajet de Chartres a Meaux",
+    {
+      "entities": [
+        [0, 20, "TIME"],
+        [45, 53, "DEPARTURE"],
+        [56, 61, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "Pont de l'Alma vers Boussy-Saint-Antoine pour le 15 mars",
+    {
+      "entities": [
+        [0, 14, "DEPARTURE"],
+        [20, 40, "DESTINATION"],
+        [46, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Ris-Orangis depuis Taverny ce matin",
+    {
+      "entities": [
+        [20, 31, "DESTINATION"],
+        [39, 46, "DEPARTURE"],
+        [47, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Dole a Biganos Facture pour tôt le matin",
+    {
+      "entities": [
+        [27, 31, "DEPARTURE"],
+        [34, 49, "DESTINATION"],
+        [55, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de La Garenne-Colombes a Les Aubrais ce mercredi matin",
+    {
+      "entities": [
+        [24, 43, "DEPARTURE"],
+        [46, 57, "DESTINATION"],
+        [58, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Villeneuve-Saint-Georges vers Brest pour mardi à 8h30",
+    {
+      "entities": [
+        [0, 24, "DEPARTURE"],
+        [30, 35, "DESTINATION"],
+        [41, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Taverny Saint-Cloud au plus tôt le moins cher",
+    {
+      "entities": [
+        [7, 14, "DEPARTURE"],
+        [15, 26, "DESTINATION"],
+        [27, 38, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet La Verrière La Garenne-Colombes pour au plus tôt",
+    {
+      "entities": [
+        [22, 33, "DEPARTURE"],
+        [34, 53, "DESTINATION"],
+        [59, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Metz Maisons-Laffitte le 22 avril le moins cher",
+    {
+      "entities": [
+        [7, 11, "DEPARTURE"],
+        [12, 28, "DESTINATION"],
+        [29, 40, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Bécon les Bruyères depuis Avenue du Président Kennedy Maison de Radio France mardi à 8h30",
+    {
+      "entities": [
+        [24, 42, "DESTINATION"],
+        [50, 100, "DEPARTURE"],
+        [101, 113, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Chelles - Gournay Le Chénay Gagny à 14h le moins cher",
+    {
+      "entities": [
+        [7, 24, "DEPARTURE"],
+        [25, 40, "DESTINATION"],
+        [41, 46, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Lyon Perrache en partant de Massy TGV pour ce jeudi",
+    {
+      "entities": [
+        [16, 29, "DESTINATION"],
+        [44, 53, "DEPARTURE"],
+        [54, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Aéroport Charles de Gaulle 1 depuis Suresnes Mont Valérien lundi prochain",
+    {
+      "entities": [
+        [22, 50, "DESTINATION"],
+        [58, 80, "DEPARTURE"],
+        [81, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Vannes depuis Saint-Omer dans l'après-midi",
+    {
+      "entities": [
+        [24, 30, "DESTINATION"],
+        [38, 48, "DEPARTURE"],
+        [49, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Nemours - Saint-Pierre depuis Lisieux ce soir",
+    {
+      "entities": [
+        [20, 42, "DESTINATION"],
+        [50, 57, "DEPARTURE"],
+        [58, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Saint-Brieuc a Saint-Ouen vendredi soir",
+    {
+      "entities": [
+        [24, 36, "DEPARTURE"],
+        [39, 49, "DESTINATION"],
+        [50, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Rosny-sous-Bois depuis Reims dès que possible",
+    {
+      "entities": [
+        [20, 35, "DESTINATION"],
+        [43, 48, "DEPARTURE"],
+        [49, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Coulommiers en soirée en partance de Chaville Rive Gauche",
+    {
+      "entities": [
+        [40, 51, "DESTINATION"],
+        [52, 61, "TIME"],
+        [77, 97, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "en soirée je cherche un trajet de Saint-Étienne Châteaucreux a Ivry-sur-Seine",
+    {
+      "entities": [
+        [0, 9, "TIME"],
+        [34, 60, "DEPARTURE"],
+        [63, 77, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "ce mercredi matin existe t il un trajet de Les Boullereaux Champigny a Maintenon",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [43, 68, "DEPARTURE"],
+        [71, 80, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "billet de train Lille Flandres Lyon Vaise tôt le matin",
+    {
+      "entities": [
+        [16, 30, "DEPARTURE"],
+        [31, 41, "DESTINATION"],
+        [42, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Lisieux Aix-les-Bains le Revard dès que possible",
+    {
+      "entities": [
+        [16, 23, "DEPARTURE"],
+        [24, 47, "DESTINATION"],
+        [48, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Stains La Cerisaie T11 à 17h en partance de Villetaneuse Université",
+    {
+      "entities": [
+        [40, 62, "DESTINATION"],
+        [63, 68, "TIME"],
+        [84, 107, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Étampes Bailleul pour tout de suite",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [30, 38, "DESTINATION"],
+        [44, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Épinay-sur-Seine T11 depuis Haussmann Saint-Lazare en soirée",
+    {
+      "entities": [
+        [20, 40, "DESTINATION"],
+        [48, 70, "DEPARTURE"],
+        [71, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Argenteuil a destination de Antibes vendredi soir",
+    {
+      "entities": [
+        [36, 46, "DEPARTURE"],
+        [64, 71, "DESTINATION"],
+        [72, 85, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Molsheim et Longueville pour tout de suite",
+    {
+      "entities": [
+        [25, 33, "DEPARTURE"],
+        [37, 48, "DESTINATION"],
+        [54, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "tôt le matin je cherche un trajet de Grenoble a Survilliers - Fosses",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [37, 45, "DEPARTURE"],
+        [48, 68, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Épinay-sur-Seine T11 en partant de Saint-Malo après-demain",
+    {
+      "entities": [
+        [16, 36, "DESTINATION"],
+        [51, 61, "DEPARTURE"],
+        [62, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Tours et Champ de Mars Tour Eiffel pour samedi à 15h",
+    {
+      "entities": [
+        [25, 30, "DEPARTURE"],
+        [34, 59, "DESTINATION"],
+        [65, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Pau depuis Boulogne-sur-Mer tôt le matin",
+    {
+      "entities": [
+        [22, 25, "DESTINATION"],
+        [33, 49, "DEPARTURE"],
+        [50, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Louveciennes a Armentières ce mercredi matin",
+    {
+      "entities": [
+        [22, 34, "DEPARTURE"],
+        [37, 48, "DESTINATION"],
+        [49, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Nevers dans l'après-midi en partance de Aulnay-sous-Bois",
+    {
+      "entities": [
+        [40, 46, "DESTINATION"],
+        [47, 64, "TIME"],
+        [80, 96, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "lundi prochain je cherche un trajet de Arpajon a Aubergenville Élisabethville",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [39, 46, "DEPARTURE"],
+        [49, 77, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Lille Europe au depart de Survilliers - Fosses ce soir",
+    {
+      "entities": [
+        [29, 41, "DESTINATION"],
+        [55, 75, "DEPARTURE"],
+        [76, 83, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Crépy-en-Valois La Garenne-Colombes entre 13h et 14h",
+    {
+      "entities": [
+        [16, 31, "DEPARTURE"],
+        [32, 51, "DESTINATION"],
+        [52, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Saint-Ouen-l'Aumône Villeparisis - Mitry-le-Neuf avant le dîner le moins cher",
+    {
+      "entities": [
+        [7, 26, "DEPARTURE"],
+        [27, 55, "DESTINATION"],
+        [56, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Combs-la-Ville - Quincy et Meaux pour entre 13h et 14h",
+    {
+      "entities": [
+        [25, 48, "DEPARTURE"],
+        [52, 57, "DESTINATION"],
+        [63, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Viry-Châtillon destination Gennevilliers depart samedi à 15h",
+    {
+      "entities": [
+        [0, 14, "DEPARTURE"],
+        [27, 40, "DESTINATION"],
+        [48, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train La Plaine Stade de France - Saint-Denis - Aubervilliers Freinville Sevran vers 10 heures",
+    {
+      "entities": [
+        [16, 71, "DEPARTURE"],
+        [72, 89, "DESTINATION"],
+        [90, 104, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Les Ardoines destination Bondy depart dans deux jours",
+    {
+      "entities": [
+        [0, 12, "DEPARTURE"],
+        [25, 30, "DESTINATION"],
+        [38, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple La Celle-Saint-Cloud Créteil Pompadour à 17h",
+    {
+      "entities": [
+        [13, 33, "DEPARTURE"],
+        [34, 51, "DESTINATION"],
+        [52, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Taverny Pierrefitte - Stains T11 pour vendredi soir",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [30, 54, "DESTINATION"],
+        [60, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Vaires - Torcy depuis Saint-Louis le week-end prochain",
+    {
+      "entities": [
+        [34, 48, "DESTINATION"],
+        [56, 67, "DEPARTURE"],
+        [68, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Lyon Saint-Paul Arcachon pour pour ce jeudi",
+    {
+      "entities": [
+        [22, 37, "DEPARTURE"],
+        [38, 46, "DESTINATION"],
+        [52, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Valence TGV Rhône-Alpes Sud a Aéroport Charles de Gaulle 1 au plus tôt",
+    {
+      "entities": [
+        [22, 49, "DEPARTURE"],
+        [52, 80, "DESTINATION"],
+        [81, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Persan - Beaumont Dammartin - Juilly - Saint-Mard pour ce vendredi",
+    {
+      "entities": [
+        [22, 39, "DEPARTURE"],
+        [40, 71, "DESTINATION"],
+        [77, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Ris-Orangis depuis Parc des Expositions vendredi soir",
+    {
+      "entities": [
+        [24, 35, "DESTINATION"],
+        [43, 63, "DEPARTURE"],
+        [64, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Narbonne en partant de Corbeil-Essonnes demain",
+    {
+      "entities": [
+        [16, 24, "DESTINATION"],
+        [39, 55, "DEPARTURE"],
+        [56, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Vernouillet - Verneuil a Saint-Omer vendredi soir",
+    {
+      "entities": [
+        [22, 44, "DEPARTURE"],
+        [47, 57, "DESTINATION"],
+        [58, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Taverny Beauvais pour fin de matinée",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [30, 38, "DESTINATION"],
+        [44, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Aulnay-sous-Bois Versailles Rive Droite pour ce jeudi",
+    {
+      "entities": [
+        [16, 32, "DEPARTURE"],
+        [33, 55, "DESTINATION"],
+        [56, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Gargan et Avenue du Président Kennedy Maison de Radio France pour à 17h",
+    {
+      "entities": [
+        [25, 31, "DEPARTURE"],
+        [35, 85, "DESTINATION"],
+        [91, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Lunéville avant midi en partance de Yvetot",
+    {
+      "entities": [
+        [40, 49, "DESTINATION"],
+        [50, 60, "TIME"],
+        [76, 82, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Chambéry - Challes-les-Eaux depuis Lyon Jean Macé dans deux jours",
+    {
+      "entities": [
+        [34, 61, "DESTINATION"],
+        [69, 83, "DEPARTURE"],
+        [84, 99, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Domont depuis Ambérieu-en-Bugey avant le dîner",
+    {
+      "entities": [
+        [34, 40, "DESTINATION"],
+        [48, 65, "DEPARTURE"],
+        [66, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "après le déjeuner existe t il un trajet de Saint-Quentin en Yvelines - Montigny-le-Bretonneux a Herblay",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [43, 93, "DEPARTURE"],
+        [96, 103, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Paris Saint-Lazare a Clermont de l'Oise en fin de journée",
+    {
+      "entities": [
+        [22, 40, "DEPARTURE"],
+        [43, 61, "DESTINATION"],
+        [62, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le 22 avril existe t il un trajet de Saint-Gratien a Metz",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [37, 50, "DEPARTURE"],
+        [53, 57, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "Dugny - La Courneuve T11 destination La Garenne-Colombes depart tôt le matin",
+    {
+      "entities": [
+        [0, 24, "DEPARTURE"],
+        [37, 56, "DESTINATION"],
+        [64, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Dunkerque a Beaune ce week-end",
+    {
+      "entities": [
+        [29, 38, "DEPARTURE"],
+        [41, 47, "DESTINATION"],
+        [48, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Pau en partant de Chelles - Gournay après-demain",
+    {
+      "entities": [
+        [16, 19, "DESTINATION"],
+        [34, 51, "DEPARTURE"],
+        [52, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Saint-Étienne Châteaucreux a Marolles-en-Hurepoix demain",
+    {
+      "entities": [
+        [24, 50, "DEPARTURE"],
+        [53, 73, "DESTINATION"],
+        [74, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Abbeville en partant de Crépy-en-Valois tout de suite",
+    {
+      "entities": [
+        [16, 25, "DESTINATION"],
+        [40, 55, "DEPARTURE"],
+        [56, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Belfort Épinay - Villetaneuse T11 pour le 22 avril",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [30, 55, "DESTINATION"],
+        [61, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Chambéry - Challes-les-Eaux a destination de Montpellier Sud de France ce vendredi",
+    {
+      "entities": [
+        [36, 63, "DEPARTURE"],
+        [81, 106, "DESTINATION"],
+        [107, 118, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Périgueux La Frette - Montigny pour vers 10 heures",
+    {
+      "entities": [
+        [22, 31, "DEPARTURE"],
+        [32, 52, "DESTINATION"],
+        [58, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Saint-Raphaël Valescure et Les Ardoines pour ce soir",
+    {
+      "entities": [
+        [25, 48, "DEPARTURE"],
+        [52, 64, "DESTINATION"],
+        [70, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Épernon vers Mantes Station pour la semaine prochaine",
+    {
+      "entities": [
+        [0, 7, "DEPARTURE"],
+        [13, 27, "DESTINATION"],
+        [33, 53, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Chartres a partir de Nice Riquier à 17h",
+    {
+      "entities": [
+        [31, 39, "DESTINATION"],
+        [52, 64, "DEPARTURE"],
+        [65, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train L'Abbaye Antibes en fin de journée",
+    {
+      "entities": [
+        [16, 24, "DEPARTURE"],
+        [25, 32, "DESTINATION"],
+        [33, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Les Arcs - Draguignan Villiers-le-Bel - Gonesse - Arnouville après-demain",
+    {
+      "entities": [
+        [16, 37, "DEPARTURE"],
+        [38, 76, "DESTINATION"],
+        [77, 89, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Aix-en-Provence TGV a Valence TGV Rhône-Alpes Sud vendredi soir",
+    {
+      "entities": [
+        [24, 43, "DEPARTURE"],
+        [46, 73, "DESTINATION"],
+        [74, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce week-end je cherche un trajet de Laval a Cenon",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [36, 41, "DEPARTURE"],
+        [44, 49, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Aéroport Charles de Gaulle 2 TGV depuis Thionville dans l'après-midi",
+    {
+      "entities": [
+        [34, 66, "DESTINATION"],
+        [74, 84, "DEPARTURE"],
+        [85, 102, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Rosny Bois Perrier vers Blois - Chambord pour ce week-end",
+    {
+      "entities": [
+        [0, 18, "DEPARTURE"],
+        [24, 40, "DESTINATION"],
+        [46, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Villetaneuse Université vers Paris Montparnasse pour à 17h",
+    {
+      "entities": [
+        [0, 23, "DEPARTURE"],
+        [29, 47, "DESTINATION"],
+        [53, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Villeneuve Triage depuis Agen fin de matinée",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 53, "DEPARTURE"],
+        [54, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Épinal Vert Galant après le déjeuner",
+    {
+      "entities": [
+        [16, 22, "DEPARTURE"],
+        [23, 34, "DESTINATION"],
+        [35, 52, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Chaville Rive Droite a Mulhouse ce week-end",
+    {
+      "entities": [
+        [29, 49, "DEPARTURE"],
+        [52, 60, "DESTINATION"],
+        [61, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Metz depuis Montreuil dès que possible",
+    {
+      "entities": [
+        [24, 28, "DESTINATION"],
+        [36, 45, "DEPARTURE"],
+        [46, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Melun a Boussy-Saint-Antoine ce soir",
+    {
+      "entities": [
+        [24, 29, "DEPARTURE"],
+        [32, 52, "DESTINATION"],
+        [53, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Saint-Pierre-des-Corps depuis Plaisir - Les Clayes ce soir",
+    {
+      "entities": [
+        [34, 56, "DESTINATION"],
+        [64, 84, "DEPARTURE"],
+        [85, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Sens vers Sevran Beaudottes pour dans deux jours",
+    {
+      "entities": [
+        [0, 4, "DEPARTURE"],
+        [10, 27, "DESTINATION"],
+        [33, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Orangis Bois de l'Épine a Brétigny-sur-Orge ce soir",
+    {
+      "entities": [
+        [29, 52, "DEPARTURE"],
+        [55, 72, "DESTINATION"],
+        [73, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Savigny-le-Temple - Nandy a Montauban Ville Bourbon demain",
+    {
+      "entities": [
+        [29, 54, "DEPARTURE"],
+        [57, 80, "DESTINATION"],
+        [81, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "samedi à 15h existe t il un trajet de Écouen - Ézanville a Mulhouse",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [38, 56, "DEPARTURE"],
+        [59, 67, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Lisieux depuis Montargis vers 10 heures",
+    {
+      "entities": [
+        [22, 29, "DESTINATION"],
+        [37, 46, "DEPARTURE"],
+        [47, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Douai depuis Gagny ce soir",
+    {
+      "entities": [
+        [24, 29, "DESTINATION"],
+        [37, 42, "DEPARTURE"],
+        [43, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Belfort a Rougemont Chanteloup pour ce jeudi",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [32, 52, "DESTINATION"],
+        [53, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Beaune a Gagny ce matin",
+    {
+      "entities": [
+        [24, 30, "DEPARTURE"],
+        [33, 38, "DESTINATION"],
+        [39, 47, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Saint-Quentin en Yvelines - Montigny-le-Bretonneux depuis Vitry-sur-Seine le 22 avril",
+    {
+      "entities": [
+        [22, 72, "DESTINATION"],
+        [80, 95, "DEPARTURE"],
+        [96, 107, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Épinay-sur-Orge en partant de Ozoir-la-Ferrière dès que possible",
+    {
+      "entities": [
+        [16, 31, "DESTINATION"],
+        [46, 63, "DEPARTURE"],
+        [64, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Avenue du Président Kennedy Maison de Radio France au depart de Calais vendredi soir",
+    {
+      "entities": [
+        [29, 79, "DESTINATION"],
+        [93, 99, "DEPARTURE"],
+        [100, 113, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Saint-Pierre-des-Corps Beauvais entre 13h et 14h",
+    {
+      "entities": [
+        [16, 38, "DEPARTURE"],
+        [39, 47, "DESTINATION"],
+        [48, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Ermont - Eaubonne ce soir en partance de Émerainville - Pontault-Combault",
+    {
+      "entities": [
+        [40, 57, "DESTINATION"],
+        [58, 65, "TIME"],
+        [81, 113, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Conflans-Sainte-Honorine destination Porte de Clichy depart en fin de journée",
+    {
+      "entities": [
+        [0, 24, "DEPARTURE"],
+        [37, 52, "DESTINATION"],
+        [60, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Chambéry - Challes-les-Eaux Yvetot dans l'après-midi",
+    {
+      "entities": [
+        [13, 40, "DEPARTURE"],
+        [41, 47, "DESTINATION"],
+        [48, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Lisieux et La Celle-Saint-Cloud pour vers 10 heures",
+    {
+      "entities": [
+        [25, 32, "DEPARTURE"],
+        [36, 56, "DESTINATION"],
+        [62, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Périgueux depuis Dugny - La Courneuve T11 en fin de journée",
+    {
+      "entities": [
+        [24, 33, "DESTINATION"],
+        [41, 65, "DEPARTURE"],
+        [66, 83, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Guingamp Saverne ce vendredi",
+    {
+      "entities": [
+        [13, 21, "DEPARTURE"],
+        [22, 29, "DESTINATION"],
+        [30, 41, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Perpignan Montreuil après-demain",
+    {
+      "entities": [
+        [16, 25, "DEPARTURE"],
+        [26, 35, "DESTINATION"],
+        [36, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Gros Noyer Saint-Prix depuis Survilliers - Fosses au plus tôt",
+    {
+      "entities": [
+        [34, 55, "DESTINATION"],
+        [63, 83, "DEPARTURE"],
+        [84, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Cormeilles-en-Parisis depuis Montpellier Sud de France pour ce jeudi",
+    {
+      "entities": [
+        [24, 45, "DESTINATION"],
+        [53, 78, "DEPARTURE"],
+        [79, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Vitré ce mercredi matin en partance de Neuville Université",
+    {
+      "entities": [
+        [40, 45, "DESTINATION"],
+        [46, 63, "TIME"],
+        [79, 98, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Bordeaux Saint-Jean vers Versailles Rive Droite pour le 22 avril",
+    {
+      "entities": [
+        [0, 19, "DEPARTURE"],
+        [25, 47, "DESTINATION"],
+        [53, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Val d'Argenteuil a Villeneuve Triage ce matin",
+    {
+      "entities": [
+        [29, 45, "DEPARTURE"],
+        [48, 65, "DESTINATION"],
+        [66, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Conflans-Sainte-Honorine a Savigny-sur-Orge ce matin",
+    {
+      "entities": [
+        [22, 46, "DEPARTURE"],
+        [49, 65, "DESTINATION"],
+        [66, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "mardi à 8h30 existe t il un trajet de Montélimar a Versailles Château Rive Gauche",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [38, 48, "DEPARTURE"],
+        [51, 81, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Caen en partant de La Tour-du-Pin ce matin",
+    {
+      "entities": [
+        [16, 20, "DESTINATION"],
+        [35, 49, "DEPARTURE"],
+        [50, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Nancy depuis Pessac tout de suite",
+    {
+      "entities": [
+        [22, 27, "DESTINATION"],
+        [35, 41, "DEPARTURE"],
+        [42, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Nîmes depuis Nogent - Le Perreux le 15 mars",
+    {
+      "entities": [
+        [20, 25, "DESTINATION"],
+        [33, 52, "DEPARTURE"],
+        [53, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Le Havre en partant de Colmar dès que possible",
+    {
+      "entities": [
+        [16, 24, "DESTINATION"],
+        [39, 45, "DEPARTURE"],
+        [46, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Issy-les-Moulineaux lundi prochain en partance de Plaisir - Grignon",
+    {
+      "entities": [
+        [40, 59, "DESTINATION"],
+        [60, 74, "TIME"],
+        [90, 107, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Béziers vers Vannes pour au plus tôt",
+    {
+      "entities": [
+        [0, 7, "DEPARTURE"],
+        [13, 19, "DESTINATION"],
+        [25, 36, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Quimper a partir de Aéroport Charles de Gaulle 1 ce mercredi matin",
+    {
+      "entities": [
+        [31, 38, "DESTINATION"],
+        [51, 79, "DEPARTURE"],
+        [80, 97, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Survilliers - Fosses depuis Pont du Garigliano - Hôpital Européen Georges Pompidou ce vendredi",
+    {
+      "entities": [
+        [22, 42, "DESTINATION"],
+        [50, 104, "DEPARTURE"],
+        [105, 116, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Saint-Quentin a destination de Enghien-les-Bains au plus tôt",
+    {
+      "entities": [
+        [36, 49, "DEPARTURE"],
+        [67, 84, "DESTINATION"],
+        [85, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre La Barre Ormesson et Armentières pour à 14h",
+    {
+      "entities": [
+        [25, 42, "DEPARTURE"],
+        [46, 57, "DESTINATION"],
+        [63, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Survilliers - Fosses depuis Compiègne après-demain",
+    {
+      "entities": [
+        [20, 40, "DESTINATION"],
+        [48, 57, "DEPARTURE"],
+        [58, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Mâcon Magenta après le déjeuner",
+    {
+      "entities": [
+        [16, 21, "DEPARTURE"],
+        [22, 29, "DESTINATION"],
+        [30, 47, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Écouen - Ézanville Arpajon pour le 15 mars",
+    {
+      "entities": [
+        [22, 40, "DEPARTURE"],
+        [41, 48, "DESTINATION"],
+        [54, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Aulnay-sous-Bois Massy - Palaiseau dans l'après-midi le moins cher",
+    {
+      "entities": [
+        [7, 23, "DEPARTURE"],
+        [24, 41, "DESTINATION"],
+        [42, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Melun depuis Taverny dans deux jours",
+    {
+      "entities": [
+        [24, 29, "DESTINATION"],
+        [37, 44, "DEPARTURE"],
+        [45, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Saint-Raphaël Valescure au depart de Vernouillet - Verneuil après-demain",
+    {
+      "entities": [
+        [29, 52, "DESTINATION"],
+        [66, 88, "DEPARTURE"],
+        [89, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Juan les Pins dans l'après-midi en partance de Épinay-sur-Seine",
+    {
+      "entities": [
+        [40, 53, "DESTINATION"],
+        [54, 71, "TIME"],
+        [87, 103, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Carcassonne Agen pour ce soir",
+    {
+      "entities": [
+        [22, 33, "DEPARTURE"],
+        [34, 38, "DESTINATION"],
+        [44, 51, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Yerres a destination de Le Havre au plus tôt",
+    {
+      "entities": [
+        [36, 42, "DEPARTURE"],
+        [60, 68, "DESTINATION"],
+        [69, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Juvisy-sur-Orge Stade de France Saint-Denis fin de matinée",
+    {
+      "entities": [
+        [13, 28, "DEPARTURE"],
+        [29, 56, "DESTINATION"],
+        [57, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Stade de France Saint-Denis a destination de Marolles-en-Hurepoix vendredi soir",
+    {
+      "entities": [
+        [36, 63, "DEPARTURE"],
+        [81, 101, "DESTINATION"],
+        [102, 115, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Compiègne depuis Paris Gare du Nord à 14h",
+    {
+      "entities": [
+        [20, 29, "DESTINATION"],
+        [37, 55, "DEPARTURE"],
+        [56, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Massy - Palaiseau Le Blanc-Mesnil au plus tôt",
+    {
+      "entities": [
+        [16, 33, "DEPARTURE"],
+        [34, 49, "DESTINATION"],
+        [50, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Annemasse a Saint-Ouen-l'Aumône Liesse le 22 avril",
+    {
+      "entities": [
+        [22, 31, "DEPARTURE"],
+        [34, 60, "DESTINATION"],
+        [61, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "en soirée je cherche un trajet de Coulommiers a Besançon Viotte",
+    {
+      "entities": [
+        [0, 9, "TIME"],
+        [34, 45, "DEPARTURE"],
+        [48, 63, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "fin de matinée je cherche un trajet de Chambéry - Challes-les-Eaux a Ivry-sur-Seine",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [39, 66, "DEPARTURE"],
+        [69, 83, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "ce soir je cherche un trajet de Les Pavillons-sous-Bois a Rosny Bois Perrier",
+    {
+      "entities": [
+        [0, 7, "TIME"],
+        [32, 55, "DEPARTURE"],
+        [58, 76, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Champagne-Ardenne TGV depuis Mantes-la-Jolie pour ce jeudi",
+    {
+      "entities": [
+        [34, 55, "DESTINATION"],
+        [63, 78, "DEPARTURE"],
+        [79, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Garches - Marnes-la-Coquette au depart de Béziers lundi prochain",
+    {
+      "entities": [
+        [29, 57, "DESTINATION"],
+        [71, 78, "DEPARTURE"],
+        [79, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Paris Austerlitz Grenoble pour ce mercredi matin",
+    {
+      "entities": [
+        [22, 38, "DEPARTURE"],
+        [39, 47, "DESTINATION"],
+        [53, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Thionville vers Cergy le Haut pour vendredi soir",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [16, 29, "DESTINATION"],
+        [35, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Maintenon depuis Aéroport Charles de Gaulle 1 tôt le matin",
+    {
+      "entities": [
+        [22, 31, "DESTINATION"],
+        [39, 67, "DEPARTURE"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Lille Flandres Bellevue entre 13h et 14h le moins cher",
+    {
+      "entities": [
+        [7, 21, "DEPARTURE"],
+        [22, 30, "DESTINATION"],
+        [31, 47, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de La Verrière a Deuil - Montmagny entre 13h et 14h",
+    {
+      "entities": [
+        [24, 35, "DEPARTURE"],
+        [38, 55, "DESTINATION"],
+        [56, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Chaville - Vélizy Clermont de l'Oise le 15 mars le moins cher",
+    {
+      "entities": [
+        [7, 24, "DEPARTURE"],
+        [25, 43, "DESTINATION"],
+        [44, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saint-Ouen a La Rochelle pour avant midi",
+    {
+      "entities": [
+        [27, 37, "DEPARTURE"],
+        [40, 51, "DESTINATION"],
+        [57, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Aéroport Charles de Gaulle 1 ce vendredi en partance de Mâcon",
+    {
+      "entities": [
+        [40, 68, "DESTINATION"],
+        [69, 80, "TIME"],
+        [96, 101, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Rougemont Chanteloup vers Menton pour mardi à 8h30",
+    {
+      "entities": [
+        [0, 20, "DEPARTURE"],
+        [26, 32, "DESTINATION"],
+        [38, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Marne-la-Vallée Chessy a Ermont Halte le 15 mars",
+    {
+      "entities": [
+        [22, 44, "DEPARTURE"],
+        [47, 59, "DESTINATION"],
+        [60, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Épinay-sur-Orge depuis Le Mée-sur-Seine à 17h",
+    {
+      "entities": [
+        [20, 35, "DESTINATION"],
+        [43, 59, "DEPARTURE"],
+        [60, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Colombes a Clisson pour ce jeudi",
+    {
+      "entities": [
+        [29, 37, "DEPARTURE"],
+        [40, 47, "DESTINATION"],
+        [48, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Sevran Beaudottes Vaucresson tout de suite",
+    {
+      "entities": [
+        [13, 30, "DEPARTURE"],
+        [31, 41, "DESTINATION"],
+        [42, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Courbevoie a Pierrefitte - Stains fin de matinée",
+    {
+      "entities": [
+        [24, 34, "DEPARTURE"],
+        [37, 57, "DESTINATION"],
+        [58, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Survilliers - Fosses vers 10 heures en partance de Saint-Denis",
+    {
+      "entities": [
+        [40, 60, "DESTINATION"],
+        [61, 75, "TIME"],
+        [91, 102, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "à 17h existe t il un trajet de Paris Gare du Nord a Villeneuve Triage",
+    {
+      "entities": [
+        [0, 5, "TIME"],
+        [31, 49, "DEPARTURE"],
+        [52, 69, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre La Ferté-sous-Jouarre et Cernay (Val-d'Oise) pour dans deux jours",
+    {
+      "entities": [
+        [25, 46, "DEPARTURE"],
+        [50, 69, "DESTINATION"],
+        [75, 90, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Athis-Mons vers Valence TGV Rhône-Alpes Sud pour vers 10 heures",
+    {
+      "entities": [
+        [0, 10, "DEPARTURE"],
+        [16, 43, "DESTINATION"],
+        [49, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Haussmann Saint-Lazare a Montereau pour le 15 mars",
+    {
+      "entities": [
+        [27, 49, "DEPARTURE"],
+        [52, 61, "DESTINATION"],
+        [67, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Bourgoin-Jallieu en partant de Chantilly - Gouvieux à 14h",
+    {
+      "entities": [
+        [16, 32, "DESTINATION"],
+        [47, 67, "DEPARTURE"],
+        [68, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Arcachon Paris Montparnasse pour après le déjeuner",
+    {
+      "entities": [
+        [22, 30, "DEPARTURE"],
+        [31, 49, "DESTINATION"],
+        [55, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Lille Flandres au depart de Les Aubrais en soirée",
+    {
+      "entities": [
+        [29, 43, "DESTINATION"],
+        [57, 68, "DEPARTURE"],
+        [69, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Poissy a destination de Marseille Saint-Charles samedi à 15h",
+    {
+      "entities": [
+        [36, 42, "DEPARTURE"],
+        [60, 83, "DESTINATION"],
+        [84, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Massy - Palaiseau en partant de Saint-Nazaire tôt le matin",
+    {
+      "entities": [
+        [16, 33, "DESTINATION"],
+        [48, 61, "DEPARTURE"],
+        [62, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Strasbourg a Sevran Beaudottes vers 10 heures",
+    {
+      "entities": [
+        [24, 34, "DEPARTURE"],
+        [37, 54, "DESTINATION"],
+        [55, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Paris Gare du Nord depuis Narbonne à 17h",
+    {
+      "entities": [
+        [24, 42, "DESTINATION"],
+        [50, 58, "DEPARTURE"],
+        [59, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Hagondange depuis Épinal en soirée",
+    {
+      "entities": [
+        [20, 30, "DESTINATION"],
+        [38, 44, "DEPARTURE"],
+        [45, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Bourg-en-Bresse en partant de La Courneuve - Aubervilliers en soirée",
+    {
+      "entities": [
+        [16, 31, "DESTINATION"],
+        [46, 74, "DEPARTURE"],
+        [75, 84, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Villeneuve-le-Roi depuis Agen en soirée",
+    {
+      "entities": [
+        [34, 51, "DESTINATION"],
+        [59, 63, "DEPARTURE"],
+        [64, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Saint-Cyr-l'École Les Grésillons en soirée le moins cher",
+    {
+      "entities": [
+        [7, 24, "DEPARTURE"],
+        [25, 39, "DESTINATION"],
+        [40, 49, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Juan les Pins et Belfort pour le week-end prochain",
+    {
+      "entities": [
+        [25, 38, "DEPARTURE"],
+        [42, 49, "DESTINATION"],
+        [55, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Rennes depuis Rambouillet fin de matinée",
+    {
+      "entities": [
+        [20, 26, "DESTINATION"],
+        [34, 45, "DEPARTURE"],
+        [46, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce week-end existe t il un trajet de Brive-la-Gaillarde a La Rochelle",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [37, 55, "DEPARTURE"],
+        [58, 69, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Mitry - Claye a destination de La Verrière lundi prochain",
+    {
+      "entities": [
+        [36, 49, "DEPARTURE"],
+        [67, 78, "DESTINATION"],
+        [79, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Paris Saint-Lazare Montpellier Saint-Roch lundi prochain",
+    {
+      "entities": [
+        [13, 31, "DEPARTURE"],
+        [32, 54, "DESTINATION"],
+        [55, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Agen depuis Chalon-sur-Saône en fin de journée",
+    {
+      "entities": [
+        [24, 28, "DESTINATION"],
+        [36, 52, "DEPARTURE"],
+        [53, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Brest Colmar avant le dîner",
+    {
+      "entities": [
+        [16, 21, "DEPARTURE"],
+        [22, 28, "DESTINATION"],
+        [29, 43, "TIME"]
+      ]
+    }
+  ],
+  [
+    "après le déjeuner existe t il un trajet de Saint-Malo a Arras",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [43, 53, "DEPARTURE"],
+        [56, 61, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Plaisir - Grignon depuis Lyon Saint-Paul au plus tôt",
+    {
+      "entities": [
+        [20, 37, "DESTINATION"],
+        [45, 60, "DEPARTURE"],
+        [61, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Louveciennes a destination de Rougemont Chanteloup ce soir",
+    {
+      "entities": [
+        [36, 48, "DEPARTURE"],
+        [66, 86, "DESTINATION"],
+        [87, 94, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Orly Ville Annemasse pour en fin de journée",
+    {
+      "entities": [
+        [22, 32, "DEPARTURE"],
+        [33, 42, "DESTINATION"],
+        [48, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de La Courneuve - Aubervilliers a Goussainville pour à 17h",
+    {
+      "entities": [
+        [27, 55, "DEPARTURE"],
+        [58, 71, "DESTINATION"],
+        [77, 82, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Bouray vers Bois-Colombes pour à 14h",
+    {
+      "entities": [
+        [0, 6, "DEPARTURE"],
+        [12, 25, "DESTINATION"],
+        [31, 36, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Saint-Omer demain en partance de Courbevoie",
+    {
+      "entities": [
+        [40, 50, "DESTINATION"],
+        [51, 57, "TIME"],
+        [73, 83, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "Arpajon destination Maisons-Alfort - Alfortville depart dans deux jours",
+    {
+      "entities": [
+        [0, 7, "DEPARTURE"],
+        [20, 48, "DESTINATION"],
+        [56, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Chaville Rive Gauche en partant de Bouffémont - Moisselles entre 13h et 14h",
+    {
+      "entities": [
+        [16, 36, "DESTINATION"],
+        [51, 74, "DEPARTURE"],
+        [75, 91, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Annemasse a Antibes pour dès que possible",
+    {
+      "entities": [
+        [27, 36, "DEPARTURE"],
+        [39, 46, "DESTINATION"],
+        [52, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Le Blanc-Mesnil a destination de Rosny-sous-Bois dans l'après-midi",
+    {
+      "entities": [
+        [36, 51, "DEPARTURE"],
+        [69, 84, "DESTINATION"],
+        [85, 102, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Avenue du Président Kennedy Maison de Radio France depuis Riom - Châtel-Guyon le 15 mars",
+    {
+      "entities": [
+        [20, 70, "DESTINATION"],
+        [78, 97, "DEPARTURE"],
+        [98, 108, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Colombes au depart de Corbeil-Essonnes ce soir",
+    {
+      "entities": [
+        [29, 37, "DESTINATION"],
+        [51, 67, "DEPARTURE"],
+        [68, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Tours en partant de Boussy-Saint-Antoine avant midi",
+    {
+      "entities": [
+        [16, 21, "DESTINATION"],
+        [36, 56, "DEPARTURE"],
+        [57, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Douai vers Vaires - Torcy pour fin de matinée",
+    {
+      "entities": [
+        [0, 5, "DEPARTURE"],
+        [11, 25, "DESTINATION"],
+        [31, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Saint-Gratien depuis Pantin tout de suite",
+    {
+      "entities": [
+        [22, 35, "DESTINATION"],
+        [43, 49, "DEPARTURE"],
+        [50, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Moret - Veneux-les-Sablons a Vernouillet - Verneuil après le déjeuner",
+    {
+      "entities": [
+        [29, 55, "DEPARTURE"],
+        [58, 80, "DESTINATION"],
+        [81, 98, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Nemours - Saint-Pierre mardi à 8h30 en partance de Nice",
+    {
+      "entities": [
+        [40, 62, "DESTINATION"],
+        [63, 75, "TIME"],
+        [91, 95, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Val de Fontenay a partir de Le Stade mardi à 8h30",
+    {
+      "entities": [
+        [31, 46, "DESTINATION"],
+        [59, 67, "DEPARTURE"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Marne-la-Vallée Chessy depuis Aix-en-Provence TGV lundi prochain",
+    {
+      "entities": [
+        [22, 44, "DESTINATION"],
+        [52, 71, "DEPARTURE"],
+        [72, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "fin de matinée existe t il un trajet de Saint-Quentin en Yvelines - Montigny-le-Bretonneux a Le Blanc-Mesnil",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [40, 90, "DEPARTURE"],
+        [93, 108, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "samedi à 15h je cherche un trajet de Arpajon a Houdan",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [37, 44, "DEPARTURE"],
+        [47, 53, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Issy Val de Seine depuis Mantes-la-Jolie vendredi soir",
+    {
+      "entities": [
+        [34, 51, "DESTINATION"],
+        [59, 74, "DEPARTURE"],
+        [75, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Bayonne dans deux jours en partance de Nîmes Pont du Gard",
+    {
+      "entities": [
+        [40, 47, "DESTINATION"],
+        [48, 63, "TIME"],
+        [79, 97, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Clisson a Toulouse Matabiau vendredi soir",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [32, 49, "DESTINATION"],
+        [50, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Chambéry - Challes-les-Eaux Toulon le 22 avril",
+    {
+      "entities": [
+        [16, 43, "DEPARTURE"],
+        [44, 50, "DESTINATION"],
+        [51, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Esbly depuis Sevran Beaudottes ce matin",
+    {
+      "entities": [
+        [22, 27, "DESTINATION"],
+        [35, 52, "DEPARTURE"],
+        [53, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Grigny Centre Marolles-en-Hurepoix entre 13h et 14h le moins cher",
+    {
+      "entities": [
+        [7, 20, "DEPARTURE"],
+        [21, 41, "DESTINATION"],
+        [42, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Persan - Beaumont depuis Guingamp pour ce jeudi",
+    {
+      "entities": [
+        [20, 37, "DESTINATION"],
+        [45, 53, "DEPARTURE"],
+        [54, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Gros Noyer Saint-Prix a Rennes pour vers 10 heures",
+    {
+      "entities": [
+        [27, 48, "DEPARTURE"],
+        [51, 57, "DESTINATION"],
+        [63, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "lundi prochain existe t il un trajet de Pierrelaye a Blois - Chambord",
+    {
+      "entities": [
+        [0, 14, "TIME"],
+        [40, 50, "DEPARTURE"],
+        [53, 69, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Thionville a partir de Deuil - Montmagny ce week-end",
+    {
+      "entities": [
+        [31, 41, "DESTINATION"],
+        [54, 71, "DEPARTURE"],
+        [72, 83, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Bouffémont - Moisselles depuis Abbeville en fin de journée",
+    {
+      "entities": [
+        [22, 45, "DESTINATION"],
+        [53, 62, "DEPARTURE"],
+        [63, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Arpajon a Chaville Rive Droite ce week-end",
+    {
+      "entities": [
+        [24, 31, "DEPARTURE"],
+        [34, 54, "DESTINATION"],
+        [55, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Perpignan a Épône - Mézières pour dans deux jours",
+    {
+      "entities": [
+        [27, 36, "DEPARTURE"],
+        [39, 55, "DESTINATION"],
+        [61, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Montélimar a Pau la semaine prochaine",
+    {
+      "entities": [
+        [22, 32, "DEPARTURE"],
+        [35, 38, "DESTINATION"],
+        [39, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Guingamp Le Mans ce vendredi",
+    {
+      "entities": [
+        [13, 21, "DEPARTURE"],
+        [22, 29, "DESTINATION"],
+        [30, 41, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Saint-Cyr-l'École a Metz après le déjeuner",
+    {
+      "entities": [
+        [29, 46, "DEPARTURE"],
+        [49, 53, "DESTINATION"],
+        [54, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Pont Cardinet depuis Avenue du Président Kennedy Maison de Radio France en fin de journée",
+    {
+      "entities": [
+        [24, 37, "DESTINATION"],
+        [45, 95, "DEPARTURE"],
+        [96, 113, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Rambouillet a Mulhouse le 15 mars",
+    {
+      "entities": [
+        [22, 33, "DEPARTURE"],
+        [36, 44, "DESTINATION"],
+        [45, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Ozoir-la-Ferrière depuis Viroflay Rive Gauche ce matin",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 69, "DEPARTURE"],
+        [70, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Nîmes Pont du Gard en partant de Tournan-en-Brie vers 10 heures",
+    {
+      "entities": [
+        [16, 34, "DESTINATION"],
+        [49, 64, "DEPARTURE"],
+        [65, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Maisons-Laffitte pour ce jeudi en partance de Dax",
+    {
+      "entities": [
+        [40, 56, "DESTINATION"],
+        [57, 70, "TIME"],
+        [86, 89, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Épinay-sur-Orge depuis Redon le week-end prochain",
+    {
+      "entities": [
+        [24, 39, "DESTINATION"],
+        [47, 52, "DEPARTURE"],
+        [53, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Le Blanc-Mesnil depuis Saint-Ouen-l'Aumône Liesse entre 13h et 14h",
+    {
+      "entities": [
+        [20, 35, "DESTINATION"],
+        [43, 69, "DEPARTURE"],
+        [70, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "tôt le matin existe t il un trajet de Gagny a Paris Saint-Lazare",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [38, 43, "DEPARTURE"],
+        [46, 64, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Haguenau a Lisieux pour ce jeudi",
+    {
+      "entities": [
+        [29, 37, "DEPARTURE"],
+        [40, 47, "DESTINATION"],
+        [48, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Paris Gare du Nord a Vaucresson pour ce matin",
+    {
+      "entities": [
+        [27, 45, "DEPARTURE"],
+        [48, 58, "DESTINATION"],
+        [64, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "en soirée je cherche un trajet de Cernay (Val-d'Oise) a Arcachon",
+    {
+      "entities": [
+        [0, 9, "TIME"],
+        [34, 53, "DEPARTURE"],
+        [56, 64, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Rennes a partir de Pontoise dans l'après-midi",
+    {
+      "entities": [
+        [31, 37, "DESTINATION"],
+        [50, 58, "DEPARTURE"],
+        [59, 76, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Stade de France Saint-Denis a Lyon Vaise ce week-end",
+    {
+      "entities": [
+        [22, 49, "DEPARTURE"],
+        [52, 62, "DESTINATION"],
+        [63, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "dans deux jours je cherche un trajet de La Verpillière a Saint-Omer",
+    {
+      "entities": [
+        [0, 15, "TIME"],
+        [40, 54, "DEPARTURE"],
+        [57, 67, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "en soirée existe t il un trajet de Stains La Cerisaie T11 a Pierrefitte - Stains T11",
+    {
+      "entities": [
+        [0, 9, "TIME"],
+        [35, 57, "DEPARTURE"],
+        [60, 84, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Lunéville a Le Raincy - Villemomble - Montfermeil pour tout de suite",
+    {
+      "entities": [
+        [27, 36, "DEPARTURE"],
+        [39, 76, "DESTINATION"],
+        [82, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Sélestat depuis Rambouillet après-demain",
+    {
+      "entities": [
+        [22, 30, "DESTINATION"],
+        [38, 49, "DEPARTURE"],
+        [50, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Allée de la Tour Rendez-Vous depuis Franconville - Le Plessis-Bouchard vendredi soir",
+    {
+      "entities": [
+        [20, 48, "DESTINATION"],
+        [56, 90, "DEPARTURE"],
+        [91, 104, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Lorient Bretagne Sud depuis Stade de France Saint-Denis vers 10 heures",
+    {
+      "entities": [
+        [22, 42, "DESTINATION"],
+        [50, 77, "DEPARTURE"],
+        [78, 92, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Le Raincy - Villemomble - Montfermeil Cernay (Val-d'Oise) pour tout de suite",
+    {
+      "entities": [
+        [22, 59, "DEPARTURE"],
+        [60, 79, "DESTINATION"],
+        [85, 98, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Villepinte au depart de Plaisir - Grignon en soirée",
+    {
+      "entities": [
+        [29, 39, "DESTINATION"],
+        [53, 70, "DEPARTURE"],
+        [71, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Achères Ville depuis Villeneuve Triage après-demain",
+    {
+      "entities": [
+        [24, 37, "DESTINATION"],
+        [45, 62, "DEPARTURE"],
+        [63, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Cergy le Haut destination Sevran - Livry depart mardi à 8h30",
+    {
+      "entities": [
+        [0, 13, "DEPARTURE"],
+        [26, 40, "DESTINATION"],
+        [48, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Creil depuis Amiens tout de suite",
+    {
+      "entities": [
+        [22, 27, "DESTINATION"],
+        [35, 41, "DEPARTURE"],
+        [42, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Corbeil-Essonnes depuis Vitré vers 10 heures",
+    {
+      "entities": [
+        [20, 36, "DESTINATION"],
+        [44, 49, "DEPARTURE"],
+        [50, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saverne a Château-Thierry pour ce vendredi",
+    {
+      "entities": [
+        [27, 34, "DEPARTURE"],
+        [37, 52, "DESTINATION"],
+        [58, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Antibes a Ermont Halte pour le 22 avril",
+    {
+      "entities": [
+        [27, 34, "DEPARTURE"],
+        [37, 49, "DESTINATION"],
+        [55, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Meaux en partant de Drancy au plus tôt",
+    {
+      "entities": [
+        [16, 21, "DESTINATION"],
+        [36, 42, "DEPARTURE"],
+        [43, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Hagondange depuis Sélestat ce matin",
+    {
+      "entities": [
+        [22, 32, "DESTINATION"],
+        [40, 48, "DEPARTURE"],
+        [49, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Issy-les-Moulineaux depuis Arcachon demain",
+    {
+      "entities": [
+        [20, 39, "DESTINATION"],
+        [47, 55, "DEPARTURE"],
+        [56, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Orléans a Nantes tôt le matin",
+    {
+      "entities": [
+        [29, 36, "DEPARTURE"],
+        [39, 45, "DESTINATION"],
+        [46, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Cenon a Ozoir-la-Ferrière mardi à 8h30",
+    {
+      "entities": [
+        [22, 27, "DEPARTURE"],
+        [30, 47, "DESTINATION"],
+        [48, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Paris Gare du Nord destination Argenteuil depart en soirée",
+    {
+      "entities": [
+        [0, 18, "DEPARTURE"],
+        [31, 41, "DESTINATION"],
+        [49, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Lille Europe Le Stade le 15 mars",
+    {
+      "entities": [
+        [16, 28, "DEPARTURE"],
+        [29, 37, "DESTINATION"],
+        [38, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Haguenau et Aubagne pour dans deux jours",
+    {
+      "entities": [
+        [25, 33, "DEPARTURE"],
+        [37, 44, "DESTINATION"],
+        [50, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers L'Abbaye ce week-end en partance de Le Vert de Maisons",
+    {
+      "entities": [
+        [40, 48, "DESTINATION"],
+        [49, 60, "TIME"],
+        [76, 94, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Louvres depuis Les Boullereaux Champigny le 15 mars",
+    {
+      "entities": [
+        [24, 31, "DESTINATION"],
+        [39, 64, "DEPARTURE"],
+        [65, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Pont du Garigliano - Hôpital Européen Georges Pompidou Tournan-en-Brie entre 13h et 14h",
+    {
+      "entities": [
+        [16, 70, "DEPARTURE"],
+        [71, 86, "DESTINATION"],
+        [87, 103, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Mitry - Claye a Roanne pour dès que possible",
+    {
+      "entities": [
+        [27, 40, "DEPARTURE"],
+        [43, 49, "DESTINATION"],
+        [55, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Évry-Courcouronnes Molsheim tout de suite",
+    {
+      "entities": [
+        [13, 31, "DEPARTURE"],
+        [32, 40, "DESTINATION"],
+        [41, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Bois-le-Roi depuis Annemasse demain",
+    {
+      "entities": [
+        [20, 31, "DESTINATION"],
+        [39, 48, "DEPARTURE"],
+        [49, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "demain existe t il un trajet de Plaisir - Grignon a Herblay",
+    {
+      "entities": [
+        [0, 6, "TIME"],
+        [32, 49, "DEPARTURE"],
+        [52, 59, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Orry-la-Ville - Coye depuis Issy Val de Seine après le déjeuner",
+    {
+      "entities": [
+        [34, 54, "DESTINATION"],
+        [62, 79, "DEPARTURE"],
+        [80, 97, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Viry-Châtillon et Enghien-les-Bains pour vendredi soir",
+    {
+      "entities": [
+        [25, 39, "DEPARTURE"],
+        [43, 60, "DESTINATION"],
+        [66, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "en fin de journée existe t il un trajet de Louveciennes a Château-Thierry",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [43, 55, "DEPARTURE"],
+        [58, 73, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Deuil - Montmagny depuis Suresnes Mont Valérien demain",
+    {
+      "entities": [
+        [20, 37, "DESTINATION"],
+        [45, 67, "DEPARTURE"],
+        [68, 74, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saverne a Étampes pour avant midi",
+    {
+      "entities": [
+        [27, 34, "DEPARTURE"],
+        [37, 44, "DESTINATION"],
+        [50, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Saint-Quentin en Yvelines - Montigny-le-Bretonneux avant le dîner en partance de Chanteloup-les-Vignes",
+    {
+      "entities": [
+        [40, 90, "DESTINATION"],
+        [91, 105, "TIME"],
+        [121, 142, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Lyon Vaise a Lieusaint - Moissy fin de matinée",
+    {
+      "entities": [
+        [22, 32, "DEPARTURE"],
+        [35, 53, "DESTINATION"],
+        [54, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Lille Europe depuis Vienne dans l'après-midi",
+    {
+      "entities": [
+        [24, 36, "DESTINATION"],
+        [44, 50, "DEPARTURE"],
+        [51, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Taverny en partant de Roanne avant le dîner",
+    {
+      "entities": [
+        [16, 23, "DESTINATION"],
+        [38, 44, "DEPARTURE"],
+        [45, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Rosny Bois Perrier Villeneuve Triage le 15 mars",
+    {
+      "entities": [
+        [16, 34, "DEPARTURE"],
+        [35, 52, "DESTINATION"],
+        [53, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Ozoir-la-Ferrière a Boussy-Saint-Antoine le 15 mars",
+    {
+      "entities": [
+        [22, 39, "DEPARTURE"],
+        [42, 62, "DESTINATION"],
+        [63, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Villetaneuse Université Bois-le-Roi vendredi soir le moins cher",
+    {
+      "entities": [
+        [7, 30, "DEPARTURE"],
+        [31, 42, "DESTINATION"],
+        [43, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Mitry - Claye a Saint-Ouen-l'Aumône Liesse lundi prochain",
+    {
+      "entities": [
+        [22, 35, "DEPARTURE"],
+        [38, 64, "DESTINATION"],
+        [65, 79, "TIME"]
+      ]
+    }
+  ],
+  [
+    "le 15 mars existe t il un trajet de Champ de Mars Tour Eiffel a Cagnes-sur-Mer",
+    {
+      "entities": [
+        [0, 10, "TIME"],
+        [36, 61, "DEPARTURE"],
+        [64, 78, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Maisons-Alfort - Alfortville depuis Le Bourget le week-end prochain",
+    {
+      "entities": [
+        [20, 48, "DESTINATION"],
+        [56, 66, "DEPARTURE"],
+        [67, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Bois-le-Roi destination Choisy-le-Roi depart ce week-end",
+    {
+      "entities": [
+        [0, 11, "DEPARTURE"],
+        [24, 37, "DESTINATION"],
+        [45, 56, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Bois-le-Roi Clermont de l'Oise après le déjeuner",
+    {
+      "entities": [
+        [16, 27, "DEPARTURE"],
+        [28, 46, "DESTINATION"],
+        [47, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Orly Ville depuis Domont avant le dîner",
+    {
+      "entities": [
+        [22, 32, "DESTINATION"],
+        [40, 46, "DEPARTURE"],
+        [47, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre Compiègne et Amiens pour au plus tôt",
+    {
+      "entities": [
+        [25, 34, "DEPARTURE"],
+        [38, 44, "DESTINATION"],
+        [50, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Rosny Bois Perrier Saverne avant le dîner",
+    {
+      "entities": [
+        [13, 31, "DEPARTURE"],
+        [32, 39, "DESTINATION"],
+        [40, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Lagny - Thorigny a Saint-Cloud demain",
+    {
+      "entities": [
+        [22, 38, "DEPARTURE"],
+        [41, 52, "DESTINATION"],
+        [53, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "vendredi soir je cherche un trajet de Paris Montparnasse a Garges - Sarcelles",
+    {
+      "entities": [
+        [0, 13, "TIME"],
+        [38, 56, "DEPARTURE"],
+        [59, 77, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Rambouillet depuis Saint-Gratien à 17h",
+    {
+      "entities": [
+        [24, 35, "DESTINATION"],
+        [43, 56, "DEPARTURE"],
+        [57, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Sainte-Geneviève-des-Bois a Épinay - Villetaneuse T11 pour mardi à 8h30",
+    {
+      "entities": [
+        [27, 52, "DEPARTURE"],
+        [55, 80, "DESTINATION"],
+        [86, 98, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Paris Montparnasse Sète à 17h le moins cher",
+    {
+      "entities": [
+        [7, 25, "DEPARTURE"],
+        [26, 30, "DESTINATION"],
+        [31, 36, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Sèvres - Ville-d'Avray depuis Saint-Brieuc le week-end prochain",
+    {
+      "entities": [
+        [22, 44, "DESTINATION"],
+        [52, 64, "DEPARTURE"],
+        [65, 85, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Lyon Part Dieu a Paris Bercy Bourgogne - Pays d'Auvergne pour samedi à 15h",
+    {
+      "entities": [
+        [27, 41, "DEPARTURE"],
+        [44, 83, "DESTINATION"],
+        [89, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Saint-Nom-la-Bretèche Forêt de Marly vers Chaville - Vélizy pour ce mercredi matin",
+    {
+      "entities": [
+        [0, 36, "DEPARTURE"],
+        [42, 59, "DESTINATION"],
+        [65, 82, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Javel vers Houilles - Carrières-sur-Seine pour après-demain",
+    {
+      "entities": [
+        [0, 5, "DEPARTURE"],
+        [11, 41, "DESTINATION"],
+        [47, 59, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Bouray a Béziers pour ce jeudi",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [31, 38, "DESTINATION"],
+        [39, 52, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Viroflay Rive Gauche destination Péreire - Levallois depart ce matin",
+    {
+      "entities": [
+        [0, 20, "DEPARTURE"],
+        [33, 52, "DESTINATION"],
+        [60, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Meaux Montgeron - Crosne pour ce jeudi le moins cher",
+    {
+      "entities": [
+        [7, 12, "DEPARTURE"],
+        [13, 31, "DESTINATION"],
+        [32, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Annecy a Le Val d'Or le 22 avril",
+    {
+      "entities": [
+        [29, 35, "DEPARTURE"],
+        [38, 49, "DESTINATION"],
+        [50, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Vichy en partant de Pont-à-Mousson dès que possible",
+    {
+      "entities": [
+        [16, 21, "DESTINATION"],
+        [36, 50, "DEPARTURE"],
+        [51, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Gros Noyer Saint-Prix a Paris Saint-Lazare lundi prochain",
+    {
+      "entities": [
+        [24, 45, "DEPARTURE"],
+        [48, 66, "DESTINATION"],
+        [67, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Paris Montparnasse Nogent - Le Perreux pour samedi à 15h",
+    {
+      "entities": [
+        [22, 40, "DEPARTURE"],
+        [41, 60, "DESTINATION"],
+        [66, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Évreux Normandie Bayonne tout de suite",
+    {
+      "entities": [
+        [16, 32, "DEPARTURE"],
+        [33, 40, "DESTINATION"],
+        [41, 54, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Limoges Bénédictins au depart de Saint-Michel Notre-Dame dans deux jours",
+    {
+      "entities": [
+        [29, 48, "DESTINATION"],
+        [62, 85, "DEPARTURE"],
+        [86, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Nancy vers Chalon-sur-Saône pour ce mercredi matin",
+    {
+      "entities": [
+        [0, 5, "DEPARTURE"],
+        [11, 27, "DESTINATION"],
+        [33, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Ermont - Eaubonne vers Villeparisis - Mitry-le-Neuf pour samedi à 15h",
+    {
+      "entities": [
+        [0, 17, "DEPARTURE"],
+        [23, 51, "DESTINATION"],
+        [57, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Bourg-en-Bresse a Redon au plus tôt",
+    {
+      "entities": [
+        [29, 44, "DEPARTURE"],
+        [47, 52, "DESTINATION"],
+        [53, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Nantes vers Le Chénay Gagny pour le 22 avril",
+    {
+      "entities": [
+        [0, 6, "DEPARTURE"],
+        [12, 27, "DESTINATION"],
+        [33, 44, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Sens au depart de Saint-Quentin en Yvelines - Montigny-le-Bretonneux vers 10 heures",
+    {
+      "entities": [
+        [29, 33, "DESTINATION"],
+        [47, 97, "DEPARTURE"],
+        [98, 112, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Vernon - Giverny a Colombes dès que possible",
+    {
+      "entities": [
+        [29, 45, "DEPARTURE"],
+        [48, 56, "DESTINATION"],
+        [57, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Lyon Saint-Paul tout de suite en partance de Clichy - Levallois",
+    {
+      "entities": [
+        [40, 55, "DESTINATION"],
+        [56, 69, "TIME"],
+        [85, 103, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Avenue Foch a Saint-Quentin en Yvelines - Montigny-le-Bretonneux le week-end prochain",
+    {
+      "entities": [
+        [29, 40, "DEPARTURE"],
+        [43, 93, "DESTINATION"],
+        [94, 114, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Vierzon a partir de La Garenne-Colombes le 15 mars",
+    {
+      "entities": [
+        [31, 38, "DESTINATION"],
+        [51, 70, "DEPARTURE"],
+        [71, 81, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Aéroport Charles de Gaulle 2 TGV Avignon Centre ce vendredi le moins cher",
+    {
+      "entities": [
+        [7, 39, "DEPARTURE"],
+        [40, 54, "DESTINATION"],
+        [55, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Puteaux a Nîmes ce soir",
+    {
+      "entities": [
+        [22, 29, "DEPARTURE"],
+        [32, 37, "DESTINATION"],
+        [38, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Versailles Château Rive Gauche ce vendredi en partance de Dole",
+    {
+      "entities": [
+        [40, 70, "DESTINATION"],
+        [71, 82, "TIME"],
+        [98, 102, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "aller simple Franconville - Le Plessis-Bouchard Champagne-Ardenne TGV tôt le matin",
+    {
+      "entities": [
+        [13, 47, "DEPARTURE"],
+        [48, 69, "DESTINATION"],
+        [70, 82, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Béziers a Aubergenville Élisabethville mardi à 8h30",
+    {
+      "entities": [
+        [29, 36, "DEPARTURE"],
+        [39, 67, "DESTINATION"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Clisson Cannes tout de suite",
+    {
+      "entities": [
+        [16, 23, "DEPARTURE"],
+        [24, 30, "DESTINATION"],
+        [31, 44, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Houilles - Carrières-sur-Seine Achères Ville pour dès que possible",
+    {
+      "entities": [
+        [22, 52, "DEPARTURE"],
+        [53, 66, "DESTINATION"],
+        [72, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Colombes a Viroflay Rive Droite pour pour ce jeudi",
+    {
+      "entities": [
+        [27, 35, "DEPARTURE"],
+        [38, 58, "DESTINATION"],
+        [64, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Le Havre a Perpignan pour dans deux jours",
+    {
+      "entities": [
+        [27, 35, "DEPARTURE"],
+        [38, 47, "DESTINATION"],
+        [53, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Marolles-en-Hurepoix en partant de La Courneuve - Aubervilliers ce mercredi matin",
+    {
+      "entities": [
+        [16, 36, "DESTINATION"],
+        [51, 79, "DEPARTURE"],
+        [80, 97, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Carcassonne a Douai pour avant midi",
+    {
+      "entities": [
+        [27, 38, "DEPARTURE"],
+        [41, 46, "DESTINATION"],
+        [52, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Paris Saint-Lazare a partir de Sèvres - Ville-d'Avray entre 13h et 14h",
+    {
+      "entities": [
+        [31, 49, "DESTINATION"],
+        [62, 84, "DEPARTURE"],
+        [85, 101, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saint-Laurent-du-Var a Garges - Sarcelles pour tôt le matin",
+    {
+      "entities": [
+        [27, 47, "DEPARTURE"],
+        [50, 68, "DESTINATION"],
+        [74, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Lorient Bretagne Sud a destination de Dammartin - Juilly - Saint-Mard vers 10 heures",
+    {
+      "entities": [
+        [36, 56, "DEPARTURE"],
+        [74, 105, "DESTINATION"],
+        [106, 120, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Champagne-Ardenne TGV depuis Sevran - Livry le 15 mars",
+    {
+      "entities": [
+        [34, 55, "DESTINATION"],
+        [63, 77, "DEPARTURE"],
+        [78, 88, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Chelles - Gournay au depart de Les Mureaux vendredi soir",
+    {
+      "entities": [
+        [29, 46, "DESTINATION"],
+        [60, 71, "DEPARTURE"],
+        [72, 85, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Montreuil a Reims pour à 17h",
+    {
+      "entities": [
+        [27, 36, "DEPARTURE"],
+        [39, 44, "DESTINATION"],
+        [50, 55, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je veux aller a Sevran Beaudottes en partant de Saint-Agne lundi prochain",
+    {
+      "entities": [
+        [16, 33, "DESTINATION"],
+        [48, 58, "DEPARTURE"],
+        [59, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Colombes a Marseille Saint-Charles mardi à 8h30",
+    {
+      "entities": [
+        [24, 32, "DEPARTURE"],
+        [35, 58, "DESTINATION"],
+        [59, 71, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Bibliothèque François Mitterrand a destination de Stains La Cerisaie T11 avant le dîner",
+    {
+      "entities": [
+        [36, 68, "DEPARTURE"],
+        [86, 108, "DESTINATION"],
+        [109, 123, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Pierrefitte - Stains a Nice Riquier avant midi",
+    {
+      "entities": [
+        [24, 44, "DEPARTURE"],
+        [47, 59, "DESTINATION"],
+        [60, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Les Saules a destination de Les Arcs - Draguignan le 15 mars",
+    {
+      "entities": [
+        [36, 46, "DEPARTURE"],
+        [64, 85, "DESTINATION"],
+        [86, 96, "TIME"]
+      ]
+    }
+  ],
+  [
+    "ce week-end existe t il un trajet de Charleville-Mézières a Nemours - Saint-Pierre",
+    {
+      "entities": [
+        [0, 11, "TIME"],
+        [37, 57, "DEPARTURE"],
+        [60, 82, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "billet de train Aéroport Charles de Gaulle 2 TGV Montargis à 17h",
+    {
+      "entities": [
+        [16, 48, "DEPARTURE"],
+        [49, 58, "DESTINATION"],
+        [59, 64, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Conflans-Sainte-Honorine Paris Saint-Lazare après-demain",
+    {
+      "entities": [
+        [16, 40, "DEPARTURE"],
+        [41, 59, "DESTINATION"],
+        [60, 72, "TIME"]
+      ]
+    }
+  ],
+  [
+    "après-demain existe t il un trajet de Montereau a Stains La Cerisaie T11",
+    {
+      "entities": [
+        [0, 12, "TIME"],
+        [38, 47, "DEPARTURE"],
+        [50, 72, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Saint-Omer a partir de Lyon Jean Macé après le déjeuner",
+    {
+      "entities": [
+        [31, 41, "DESTINATION"],
+        [54, 68, "DEPARTURE"],
+        [69, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "possibilite d aller a Louveciennes depuis Angoulême après le déjeuner",
+    {
+      "entities": [
+        [22, 34, "DESTINATION"],
+        [42, 51, "DEPARTURE"],
+        [52, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Montélimar Roanne entre 13h et 14h",
+    {
+      "entities": [
+        [16, 26, "DEPARTURE"],
+        [27, 33, "DESTINATION"],
+        [34, 50, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Écouen - Ézanville a partir de Neuilly - Porte Maillot entre 13h et 14h",
+    {
+      "entities": [
+        [31, 49, "DESTINATION"],
+        [62, 85, "DEPARTURE"],
+        [86, 102, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Poissy a Neuville Université mardi à 8h30",
+    {
+      "entities": [
+        [24, 30, "DEPARTURE"],
+        [33, 52, "DESTINATION"],
+        [53, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les prochains departs de Maintenon a destination de Bourges mardi à 8h30",
+    {
+      "entities": [
+        [36, 45, "DEPARTURE"],
+        [63, 70, "DESTINATION"],
+        [71, 83, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Neuville Université depuis Metz tôt le matin",
+    {
+      "entities": [
+        [34, 53, "DESTINATION"],
+        [61, 65, "DEPARTURE"],
+        [66, 78, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Cagnes-sur-Mer Toulon entre 13h et 14h le moins cher",
+    {
+      "entities": [
+        [7, 21, "DEPARTURE"],
+        [22, 28, "DESTINATION"],
+        [29, 45, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Viry-Châtillon Chantilly - Gouvieux ce week-end",
+    {
+      "entities": [
+        [13, 27, "DEPARTURE"],
+        [28, 48, "DESTINATION"],
+        [49, 60, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Chaville - Vélizy a partir de Creil le week-end prochain",
+    {
+      "entities": [
+        [31, 48, "DESTINATION"],
+        [61, 66, "DEPARTURE"],
+        [67, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Sainte-Geneviève-des-Bois a Arras vers 10 heures",
+    {
+      "entities": [
+        [29, 54, "DEPARTURE"],
+        [57, 62, "DESTINATION"],
+        [63, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Valenciennes a Pierrefitte - Stains après-demain",
+    {
+      "entities": [
+        [22, 34, "DEPARTURE"],
+        [37, 57, "DESTINATION"],
+        [58, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Noisy-le-Sec a partir de Villepinte demain",
+    {
+      "entities": [
+        [31, 43, "DESTINATION"],
+        [56, 66, "DEPARTURE"],
+        [67, 73, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Musée d'Orsay a Quimper après le déjeuner",
+    {
+      "entities": [
+        [29, 42, "DEPARTURE"],
+        [45, 52, "DESTINATION"],
+        [53, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "trajet Asnières-sur-Seine Vierzon samedi à 15h le moins cher",
+    {
+      "entities": [
+        [7, 25, "DEPARTURE"],
+        [26, 33, "DESTINATION"],
+        [34, 46, "TIME"]
+      ]
+    }
+  ],
+  [
+    "reserver un billet entre La Défense et La Barre Ormesson pour tout de suite",
+    {
+      "entities": [
+        [25, 35, "DEPARTURE"],
+        [39, 56, "DESTINATION"],
+        [62, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Ancenis vers Sevran Beaudottes pour samedi à 15h",
+    {
+      "entities": [
+        [0, 7, "DEPARTURE"],
+        [13, 30, "DESTINATION"],
+        [36, 48, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Choisy-le-Roi depuis Coulommiers au plus tôt",
+    {
+      "entities": [
+        [24, 37, "DESTINATION"],
+        [45, 56, "DEPARTURE"],
+        [57, 68, "TIME"]
+      ]
+    }
+  ],
+  [
+    "a quelle heure y a t il des trains vers Aubagne au plus tôt en partance de Châlons-en-Champagne",
+    {
+      "entities": [
+        [40, 47, "DESTINATION"],
+        [48, 59, "TIME"],
+        [75, 95, "DEPARTURE"]
+      ]
+    }
+  ],
+  [
+    "aller simple Lycée Henri Sellier Houilles - Carrières-sur-Seine vendredi soir",
+    {
+      "entities": [
+        [13, 32, "DEPARTURE"],
+        [33, 63, "DESTINATION"],
+        [64, 77, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Conflans Fin d'Oise depuis Les Boullereaux Champigny vers 10 heures",
+    {
+      "entities": [
+        [20, 39, "DESTINATION"],
+        [47, 72, "DEPARTURE"],
+        [73, 87, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Neuville Université a partir de Lens après-demain",
+    {
+      "entities": [
+        [31, 50, "DESTINATION"],
+        [63, 67, "DEPARTURE"],
+        [68, 80, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Domont a Monaco - Monte-Carlo pour ce matin",
+    {
+      "entities": [
+        [27, 33, "DEPARTURE"],
+        [36, 56, "DESTINATION"],
+        [62, 70, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais un billet Auray Corbeil-Essonnes pour tôt le matin",
+    {
+      "entities": [
+        [22, 27, "DEPARTURE"],
+        [28, 44, "DESTINATION"],
+        [50, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Sevran Beaudottes depuis Rennes en soirée",
+    {
+      "entities": [
+        [24, 41, "DESTINATION"],
+        [49, 55, "DEPARTURE"],
+        [56, 65, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Corbeil-Essonnes a Calais tout de suite",
+    {
+      "entities": [
+        [24, 40, "DEPARTURE"],
+        [43, 49, "DESTINATION"],
+        [50, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels itineraires pour aller a Vienne a partir de Vernouillet - Verneuil le week-end prochain",
+    {
+      "entities": [
+        [31, 37, "DESTINATION"],
+        [50, 72, "DEPARTURE"],
+        [73, 93, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Porte de Clichy a Yerres pour samedi à 15h",
+    {
+      "entities": [
+        [27, 42, "DEPARTURE"],
+        [45, 51, "DESTINATION"],
+        [57, 69, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quand part le prochain train pour Périgueux depuis Dammartin - Juilly - Saint-Mard après-demain",
+    {
+      "entities": [
+        [34, 43, "DESTINATION"],
+        [51, 82, "DEPARTURE"],
+        [83, 95, "TIME"]
+      ]
+    }
+  ],
+  [
+    "Les Arcs - Draguignan destination Lunéville depart samedi à 15h",
+    {
+      "entities": [
+        [0, 21, "DEPARTURE"],
+        [34, 43, "DESTINATION"],
+        [51, 63, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je voudrais partir de Toulon a Ablon-sur-Seine fin de matinée",
+    {
+      "entities": [
+        [22, 28, "DEPARTURE"],
+        [31, 46, "DESTINATION"],
+        [47, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "je souhaite me rendre a Drancy depuis Cesson mardi à 8h30",
+    {
+      "entities": [
+        [24, 30, "DESTINATION"],
+        [38, 44, "DEPARTURE"],
+        [45, 57, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Saint-Ouen-l'Aumône Liesse depuis Crépy-en-Valois à 14h",
+    {
+      "entities": [
+        [20, 46, "DESTINATION"],
+        [54, 69, "DEPARTURE"],
+        [70, 75, "TIME"]
+      ]
+    }
+  ],
+  [
+    "aller simple Champ de Courses d'Enghien Pau ce mercredi matin",
+    {
+      "entities": [
+        [13, 39, "DEPARTURE"],
+        [40, 43, "DESTINATION"],
+        [44, 61, "TIME"]
+      ]
+    }
+  ],
+  [
+    "est ce qu il y a un train de Le Stade a Roissy-en-Brie mardi à 8h30",
+    {
+      "entities": [
+        [29, 37, "DEPARTURE"],
+        [40, 54, "DESTINATION"],
+        [55, 67, "TIME"]
+      ]
+    }
+  ],
+  [
+    "billet de train Combs-la-Ville - Quincy Invalides ce matin",
+    {
+      "entities": [
+        [16, 39, "DEPARTURE"],
+        [40, 49, "DESTINATION"],
+        [50, 58, "TIME"]
+      ]
+    }
+  ],
+  [
+    "combien coute un billet de Saint-Étienne Châteaucreux a Courbevoie pour fin de matinée",
+    {
+      "entities": [
+        [27, 53, "DEPARTURE"],
+        [56, 66, "DESTINATION"],
+        [72, 86, "TIME"]
+      ]
+    }
+  ],
+  [
+    "en fin de journée je cherche un trajet de Poitiers a Émerainville - Pontault-Combault",
+    {
+      "entities": [
+        [0, 17, "TIME"],
+        [42, 50, "DEPARTURE"],
+        [53, 85, "DESTINATION"]
+      ]
+    }
+  ],
+  [
+    "je cherche a voyager de Chelles - Gournay a Taverny avant le dîner",
+    {
+      "entities": [
+        [24, 41, "DEPARTURE"],
+        [44, 51, "DESTINATION"],
+        [52, 66, "TIME"]
+      ]
+    }
+  ],
+  [
+    "comment me rendre a Taverny depuis Vienne la semaine prochaine",
+    {
+      "entities": [
+        [20, 27, "DESTINATION"],
+        [35, 41, "DEPARTURE"],
+        [42, 62, "TIME"]
+      ]
+    }
+  ],
+  [
+    "quels sont les horaires pour Drancy au depart de Saint-Étienne Châteaucreux fin de matinée",
+    {
+      "entities": [
+        [29, 35, "DESTINATION"],
+        [49, 75, "DEPARTURE"],
+        [76, 90, "TIME"]
+      ]
+    }
+  ]
+]

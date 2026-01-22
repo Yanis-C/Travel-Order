@@ -1,0 +1,317 @@
+Sentence,Departure,Destination,Verb,Transport/Keyword,Style,Departure_Index,Destination_Index
+Je pars de Paris vers Madrid ce matin.,Paris,Madrid,pars,NULL,canonical,3,5
+Train Londres - Berlin dep 14h,Londres,Berlin,NULL,train,telegraphic,1,3
+aller de Tokyo à Sydney demain,Tokyo,Sydney,aller,NULL,infinitive,2,4
+Billet New York → Chicago,New York,Chicago,NULL,billet,verb-less,1,3
+DEPART DUBAI POUR ISTANBUL VOL DUBAI-ISTANBUL,Dubai,Istanbul,NULL,vol,announcement,1,3
+je quitte paris direction lyon en train ce soir,Paris,Lyon,quitter,train,mixed,2,4
+Vol reservation: Sao Paulo → Mexico City,São Paulo,Mexico City,NULL,vol,announcement,3,5
+de Barcelone a Roma en avion demain,Barcelone,Rome,NULL,avion,spoken,1,3
+prendre le train pour aller de Vienne à Prague,Vienne,Prague,prendre,train,canonical,5,7
+il faut rejoindre Amsterdam depuis Bruxelles,Bruxelles,Amsterdam,rejoindre,NULL,canonical,4,3
+se rendre de Lisbonne à Porto ce weekend,Lisbonne,Porto,se rendre,NULL,formal,3,5
+trajet Moscou Shanghai avion,Moscou,Shanghai,NULL,trajet,telegraphic,1,2
+voyager de Seoul a Bangkok la semaine pro,Seoul,Bangkok,voyager,NULL,telegraphic,2,4
+retourner de Milan a Geneve en bus,Milan,Genève,retourner,bus,spoken,2,4
+rentrer de Berlin à Hambourg ce soir,Berlin,Hambourg,rentrer,NULL,canonical,2,4
+traverser de Quebec a Montreal par train,Québec,Montréal,traverser,train,spoken,2,4
+Bouger d'Athens vers Oslo demain,Athens,Oslo,bouger,NULL,infinitive,2,4
+Decoller de Riyad a Dubai 18h,Riyad,Dubai,décoller,NULL,telegraphic,2,4
+atterrir a Singapour depuis Kuala Lumpur,Kuala Lumpur,Singapour,atterrir,NULL,canonical,4,2
+faire Paris Londres avion demain,Paris,Londres,faire,avion,telegraphic,1,2
+place Toronto Vancouver vol,Toronto,Vancouver,NULL,place,verb-less,1,2
+itineraire Sydney Melbourne train,Sydney,Melbourne,NULL,itinéraire,telegraphic,1,2
+Depart Tokyo demain 8h destination Osaka,Tokyo,Osaka,NULL,départ,announcement,1,6
+destination Rio de Janeiro depuis Buenos Aires,Buenos Aires,Rio de Janeiro,NULL,destination,verb-less,3,1
+paris marseille tgv 15h,Paris,Marseille,NULL,TGV,telegraphic,0,1
+vol los angeles san francisco,Los Angeles,San Francisco,NULL,vol,telegraphic,1,3
+bus berlin prague 10h,Berlin,Prague,NULL,bus,telegraphic,1,2
+je prends le train de Zurich a Vienne,Zurich,Vienne,prendre,train,canonical,4,6
+il doit aller de Dublin a Edimbourg,Dublin,Édimbourg,aller,NULL,canonical,4,6
+on se rend de Casablanca a Marrakech,Casablanca,Marrakech,se rendre,NULL,spoken,4,6
+retourner a Bangkok depuis Phnom Penh,Phnom Penh,Bangkok,retourner,NULL,infinitive,4,2
+rentrer de Varsovie a Cracovie ce soir,Varsovie,Cracovie,rentrer,NULL,canonical,2,4
+trajet train amsterdam rotterdam,Amsterdam,Rotterdam,NULL,trajet,telegraphic,1,2
+reservation: Madrid Barcelone 09:00,Madrid,Barcelone,NULL,réservation,announcement,1,2
+Place vol Houston Dallas,Houston,Dallas,NULL,place,verb-less,1,3
+itinéraire Prague Vienne bus,Prague,Vienne,NULL,itinéraire,announcement,1,2
+Départ Istanbul destination Ankara 20h,Istanbul,Ankara,NULL,départ,announcement,1,3
+Destination Tokyo depuis Osaka,Osaka,Tokyo,NULL,destination,verb-less,2,1
+milan rome frecciarossa,Milan,Rome,NULL,Frecciarossa,telegraphic,0,1
+paris lyon ouigo 12:45,Paris,Lyon,NULL,OUIGO,telegraphic,0,1
+vol santiago buenos aires,Santiago,Buenos Aires,NULL,vol,telegraphic,1,3
+car londres manchester,Londres,Manchester,NULL,car,telegraphic,1,2
+je vais de Shanghai a Beijing,Shanghai,Beijing,aller,NULL,canonical,3,5
+elle part de Moscou pour St Petersbourg,Moscou,Saint-Pétersbourg,partir,NULL,canonical,3,5
+nous quittons Dubai pour Doha ce soir,Dubai,Doha,quitter,NULL,formal,3,5
+tu prends le vol de Seoul a Tokyo,Seoul,Tokyo,prendre,vol,spoken,4,6
+ils doivent rejoindre Lisbonne depuis Porto,Porto,Lisbonne,rejoindre,NULL,canonical,4,3
+on se rend de Bruxelles a Amsterdam,Bruxelles,Amsterdam,se rendre,NULL,spoken,4,6
+voyager de Mumbai a Delhi demain,Mumbai,Delhi,voyager,NULL,infinitive,2,4
+retourner a Sydney depuis Melbourne,Melbourne,Sydney,retourner,NULL,infinitive,4,2
+rentrer de Berlin a Munich ce weekend,Berlin,Munich,rentrer,NULL,canonical,2,4
+traverser de Montreal a Quebec,Montréal,Québec,traverser,NULL,canonical,2,4
+faire le trajet Helsinki Tallinn,Helsinki,Tallinn,faire,trajet,telegraphic,3,4
+billet Prague Budapest,Prague,Budapest,NULL,billet,verb-less,1,2
+train Vienne Bratislava,Vienne,Bratislava,NULL,train,telegraphic,1,2
+vol Bangkok Singapore,Bangkok,Singapour,NULL,vol,telegraphic,1,2
+bus Sofia Istanbul,Sofia,Istanbul,NULL,bus,telegraphic,1,2
+trajet Zurich Milan,Zurich,Milan,NULL,trajet,telegraphic,1,2
+reservation Cairo Alexandria,Cairo,Alexandria,NULL,réservation,telegraphic,1,2
+Place vol Miami Atlanta,Miami,Atlanta,NULL,place,verb-less,2,3
+itinéraire Seoul Busan train,Seoul,Busan,NULL,itinéraire,telegraphic,1,2
+Départ Mumbai destination Delhi 22h,Mumbai,Delhi,NULL,départ,announcement,1,3
+Destination San Francisco depuis LA,Los Angeles,San Francisco,NULL,destination,verb-less,3,1
+rome naples italo,Rome,Naples,NULL,Italo,telegraphic,0,1
+berlin hamburg ice,Berlin,Hamburg,NULL,ICE,telegraphic,0,1
+vol mexico city cancun,Mexico City,Cancún,NULL,vol,telegraphic,2,4
+bus bangkok pattaya,Bangkok,Pattaya,NULL,bus,telegraphic,1,2
+je pars pour Marseille depuis Paris,Paris,Marseille,pars,NULL,canonical,2,4
+il va de Tokyo à Osaka,Tokyo,Osaka,aller,NULL,canonical,3,5
+quitter Manchester pour Liverpool ce soir,Manchester,Liverpool,quitter,NULL,infinitive,1,3
+prendre l'avion de Dubai a Abu Dhabi,Dubai,Abu Dhabi,prendre,avion,canonical,3,6
+rejoindre Varsovie depuis Prague,Prague,Varsovie,rejoindre,NULL,formal,2,4
+se rendre a Shanghai de Beijing,Beijing,Shanghai,se rendre,NULL,spoken,4,2
+voyager entre Delhi et Mumbai,Delhi,Mumbai,voyager,NULL,canonical,2,4
+retourner de Sao Paulo a Rio,São Paulo,Rio de Janeiro,retourner,NULL,spoken,2,5
+rentrer de Munich a Frankfurt,Munich,Frankfurt,rentrer,NULL,canonical,2,4
+traverser de Vancouver a Seattle,Vancouver,Seattle,traverser,NULL,canonical,2,4
+bouger d'Amsterdam a Rotterdam,Amsterdam,Rotterdam,bouger,NULL,infinitive,2,4
+decoler de CDG vers JFK 21h,Paris,New York,décoller,NULL,telegraphic,2,4
+atterrir a Heathrow depuis Charles de Gaulle,Paris,Londres,atterrir,NULL,canonical,4,2
+faire Istanbul Ankara bus,Istanbul,Ankara,faire,bus,telegraphic,1,2
+billet train Madrid Sevilla,Madrid,Séville,NULL,billet,telegraphic,2,3
+vol Qatar Doha Dubai,Doha,Dubai,NULL,vol,telegraphic,2,3
+bus Toronto Montreal express,Toronto,Montréal,NULL,bus,telegraphic,1,2
+trajet rapide Lisbon Porto,Lisbonne,Porto,NULL,trajet,telegraphic,2,3
+reservation: Paris Nice 2 places,Paris,Nice,NULL,réservation,announcement,1,2
+Place avion Milan Palerme,Milan,Palerme,NULL,place,telegraphic,2,3
+itinéraire train Berlin Munich,Berlin,Munich,NULL,itinéraire,announcement,2,3
+Départ 14h Bruxelles destination Amsterdam,Bruxelles,Amsterdam,NULL,départ,announcement,2,4
+Destination finale: Tokyo depuis Fukuoka,Fukuoka,Tokyo,NULL,destination,announcement,3,1
+train paris lille sncf,Paris,Lille,NULL,SNCF,telegraphic,1,2
+tgv lyon marseille,Lyon,Marseille,NULL,TGV,telegraphic,1,2
+ice frankfurt berlin,Frankfurt,Berlin,NULL,ICE,telegraphic,1,2
+eurostar londres paris,Londres,Paris,NULL,Eurostar,telegraphic,1,2
+thalys paris amsterdam,Paris,Amsterdam,NULL,Thalys,telegraphic,1,2
+frecciarossa milan venise,Milan,Venise,NULL,Frecciarossa,telegraphic,1,2
+ave madrid barcelone,Madrid,Barcelone,NULL,AVE,telegraphic,1,2
+shinkansen tokyo osaka,Tokyo,Osaka,NULL,Shinkansen,telegraphic,1,2
+je dois partir de Lyon pour Grenoble demain,Lyon,Grenoble,partir,NULL,canonical,4,6
+aller de Montreal a Toronto ce week-end,Montréal,Toronto,aller,NULL,infinitive,2,4
+quitte boston pour nyc ce soir,Boston,New York,quitter,NULL,telegraphic,1,3
+prends le bus de Geneve a Lausanne,Genève,Lausanne,prendre,bus,spoken,3,5
+rejoins Barcelone depuis Girona,Girona,Barcelone,rejoindre,NULL,spoken,2,4
+rends-toi a Versailles depuis Paris,Paris,Versailles,se rendre,NULL,infinitive,4,2
+voyage de Delhi a Agra en train,Delhi,Agra,voyager,train,spoken,2,5
+retourne a Paris depuis Lyon,Lyon,Paris,retourner,NULL,infinitive,4,2
+rentre de Marseille a Paris ce soir,Marseille,Paris,rentrer,NULL,spoken,2,4
+traverse de Calais a Douvres en ferry,Calais,Douvres,traverser,ferry,canonical,2,5
+bouge de Taipei a Taichung,Taïpei,Taichung,bouger,NULL,infinitive,2,4
+decolle de ORY a 8h pour Rome,Paris,Rome,décoller,NULL,telegraphic,2,5
+atterris a Dubai depuis Bombay,Mumbai,Dubai,atterrir,NULL,spoken,4,2
+fais Toronto Vancouver en avion,Toronto,Vancouver,faire,avion,telegraphic,1,4
+billet avion seoul tokyo,Seoul,Tokyo,NULL,billet,telegraphic,2,3
+train direct bruxelles amsterdam,Bruxelles,Amsterdam,NULL,train,telegraphic,2,3
+vol geneve londres easyjet,Genève,Londres,NULL,vol,telegraphic,1,2
+bus nuit paris londres,Paris,Londres,NULL,bus,telegraphic,2,3
+trajet weekend barcelone valencia,Barcelone,Valencia,NULL,trajet,telegraphic,2,3
+reservation train berlin hamburg,Berlin,Hamburg,NULL,réservation,telegraphic,2,3
+Place avion marseille ajaccio,Marseille,Ajaccio,NULL,place,telegraphic,2,3
+itinéraire car lisbonne faro,Lisbonne,Faro,NULL,itinéraire,telegraphic,2,3
+Départ demain Prague pour Vienne,Prague,Vienne,NULL,départ,announcement,2,4
+Destination: Hong Kong depuis Shenzhen,Shenzhen,Hong Kong,NULL,destination,announcement,2,1
+Paris CDG → JFK vol AF 123,Paris,New York,NULL,vol,announcement,1,3
+LHR à DXB Emirates EK,Londres,Dubai,NULL,Emirates,telegraphic,0,2
+NRT -> SIN ANA,Tokyo,Singapour,NULL,ANA,telegraphic,0,2
+CDG IST Turkish,Paris,Istanbul,NULL,Turkish,telegraphic,0,1
+DXB BKK Emirates,Dubai,Bangkok,NULL,Emirates,telegraphic,0,1
+Je m'en vais de Bruxelles à Luxembourg,Bruxelles,Luxembourg,aller,NULL,informal,4,6
+Quitte Paris pour la province,Paris,province,quitter,NULL,spoken,1,3
+Prendre un taxi de l'aéroport au centre-ville,aéroport,centre-ville,prendre,taxi,infinitive,3,7
+Rejoindre la gare depuis l'hôtel,hôtel,gare,rejoindre,NULL,formal,2,4
+Se rendre de chez moi au travail,maison,travail,se rendre,NULL,spoken,3,6
+Voyager de la maison à la mer,maison,mer,voyager,NULL,canonical,3,6
+Retourner du bureau à la maison,bureau,maison,retourner,NULL,canonical,2,5
+Rentrer de vacances à la maison,vacances,maison,rentrer,NULL,canonical,2,5
+Traverser la ville d'est en ouest,est,ouest,traverser,NULL,canonical,4,7
+Bouger du nord au sud,nord,sud,bouger,NULL,infinitive,2,4
+Décoller de piste 2 pour la piste 3,piste 2,piste 3,décoller,NULL,canonical,2,5
+Atterrir sur le tarmac A depuis B,tarmac B,tarmac A,atterrir,NULL,canonical,5,3
+Faire le pont entre les deux rives,rive A,rive B,faire,NULL,canonical,4,7
+Billet aller-retour gare centre,gare,centre,NULL,billet,verb-less,1,2
+Train TER région sud,région nord,région sud,NULL,train,telegraphic,1,2
+Vol intérieur France métro,France métro,France outre-mer,NULL,vol,telegraphic,2,3
+Bus interurbain départemental,département A,département B,NULL,bus,telegraphic,1,2
+Trajet quotidien banlieue ville,banlieue,ville,NULL,trajet,telegraphic,2,3
+Réservation de covoiturage A B,ville A,ville B,NULL,réservation,announcement,3,4
+Place dans le car scolaire,école,maison,NULL,place,verb-less,3,1
+Itinéraire vélo travail maison,travail,maison,NULL,itinéraire,telegraphic,2,3
+Départ 7h maison école,maison,école,NULL,départ,announcement,2,3
+Destination finale: maison,autre lieu,maison,NULL,destination,announcement,3,1
+metro ligne 1 station a b,station A,station B,NULL,métro,telegraphic,4,5
+tramway arrêt 1 vers 2,arrêt 1,arrêt 2,NULL,tramway,telegraphic,2,3
+rer A -> B,RER station A,RER station B,NULL,RER,telegraphic,1,2
+TER Paris banlieue,Paris,banlieue,NULL,TER,telegraphic,1,2
+Transilien Pontoise Paris,Pontoise,Paris,NULL,Transilien,telegraphic,1,2
+partir de chez maman pour chez papa,maison maman,maison papa,partir,NULL,informal,3,7
+aller de la cuisine au salon,cuisine,salon,aller,NULL,canonical,3,5
+quitter le lit pour la salle de bain,lit,salle de bain,quitter,NULL,canonical,2,5
+prendre l'ascenseur du rdC au 3ème,rez-de-chaussée,3ème étage,prendre,ascenseur,canonical,3,7
+rejoindre le jardin depuis le living,living,jardin,rejoindre,NULL,formal,3,5
+se rendre de la chambre à la cuisine,chambre,cuisine,se rendre,NULL,formal,4,7
+voyager du canapé au frigo,canapé,frigo,voyager,NULL,humoristique,3,5
+retourner du garage à l'intérieur,garage,intérieur,retourner,NULL,canonical,2,5
+rentrer du jardin à la maison,jardin,maison,rentrer,NULL,canonical,2,5
+traverser le couloir vers la chambre,couloir,chambre,traverser,NULL,canonical,3,5
+bouger du fauteuil à la table,fauteuil,table,bouger,NULL,infinitive,2,5
+décoller du sol pour le premier étage,sol,premier étage,décoller,NULL,humoristique,2,6
+atterrir dans l'entrée depuis les escaliers,escaliers,entrée,atterrir,NULL,humoristique,4,2
+faire le tour du living à la cuisine,living,cuisine,faire,NULL,spoken,5,7
+billet entrée sortie,entrée,sortie,NULL,billet,verb-less,1,2
+train fantôme maison hantée,maison,maison hantée,NULL,train,telegraphic,2,3
+vol imaginaire pays rêve,pays réel,pays rêve,NULL,vol,telegraphic,2,3
+bus magique forêt enchantée,ville,forêt enchantée,NULL,bus,telegraphic,2,3
+trajet mystérieux château caché,village,château caché,NULL,trajet,telegraphic,2,3
+réservation navette lune terre,terre,lune,NULL,réservation,announcement,2,3
+place vaisseau spatial mars terre,Mars,Terre,NULL,place,verb-less,3,4
+itinéraire hyperespace alpha centauri,Terre,Alpha Centauri,NULL,itinéraire,telegraphic,2,3
+Départ portail dimensionnel terre autre dimension,Terre,autre dimension,NULL,départ,announcement,3,5
+Destination: Narnia depuis le placard,placard,Narnia,NULL,destination,announcement,2,1
+teleportation londres tokyo,Londres,Tokyo,NULL,téléportation,telegraphic,1,2
+transmat paris new york,Paris,New York,NULL,transmat,telegraphic,1,2
+vortex bruxelles moscou,Bruxelles,Moscou,NULL,vortex,telegraphic,1,2
+sas teleporteur a b,point A,point B,NULL,téléporteur,telegraphic,3,4
+Je pars de mon cœur vers le tien,cœur A,cœur B,pars,NULL,poétique,3,6
+Aller de tes yeux à ton âme,yeux,âme,aller,NULL,poétique,2,5
+Quitter l'ombre pour la lumière,ombre,lumière,quitter,NULL,poétique,2,4
+Prendre le chemin du rêve à la réalité,rêve,réalité,prendre,chemin,poétique,4,7
+Rejoindre ton sourire depuis mes pensées,pensées,sourire,rejoindre,NULL,poétique,3,5
+Se rendre de l'amour au bonheur,amour,bonheur,se rendre,NULL,poétique,3,5
+Voyager de ton regard à ton cœur,regard,cœur,voyager,NULL,poétique,3,6
+Retourner à nos premiers instants,présent,passé,retourner,NULL,poétique,3,5
+Rentrer dans tes bras depuis loin,loin,bras,rentrer,NULL,poétique,4,6
+Traverser la distance entre nous,distance A,distance B,traverser,NULL,poétique,3,6
+Bouger de l'amitié vers l'amour,amitié,amour,bouger,NULL,poétique,2,4
+Décoller de la solitude pour la rencontre,solitude,rencontre,décoller,NULL,poétique,2,5
+Atterrir dans tes bras depuis le ciel,ciel,bras,atterrir,NULL,poétique,4,6
+Faire le voyage de la vie à l'éternité,vie,éternité,faire,voyage,poétique,5,8
+Billet pour ton cœur,mon cœur,ton cœur,NULL,billet,verb-less,2,4
+Train de nos souvenirs,souvenir A,souvenir B,NULL,train,telegraphic,3,5
+Vol vers nos rêves,réalité,rêves,NULL,vol,telegraphic,2,4
+Bus de l'oubli à la mémoire,oubli,mémoire,NULL,bus,telegraphic,3,5
+Trajet émotionnel tristesse joie,tristesse,joie,NULL,trajet,telegraphic,2,3
+Réservation pour toujours,maintenant,toujours,NULL,réservation,announcement,2,4
+Place dans ton cœur,ailleurs,ton cœur,NULL,place,verb-less,3,5
+Itinéraire confiance amour,doute,amour,NULL,itinéraire,telegraphic,2,3
+Départ des doutes arrivée à la confiance,doutes,confiance,NULL,départ,announcement,2,6
+Destination: ton sourire,mes larmes,ton sourire,NULL,destination,announcement,2,1
+je pars de paris a lyon,Paris,Lyon,pars,NULL,canonical,3,5
+paris lyon tgv,Paris,Lyon,NULL,TGV,telegraphic,0,1
+pars de Paris pour Lyon ce soir,Paris,Lyon,pars,NULL,spoken,2,5
+Aller Paris Lyon,Paris,Lyon,aller,NULL,infinitive,1,2
+Billet Paris -> Lyon,Paris,Lyon,NULL,billet,verb-less,1,3
+Train Paris Lyon 18h,Paris,Lyon,NULL,train,telegraphic,1,2
+vol paris marseille,Paris,Marseille,NULL,vol,telegraphic,1,2
+paris nice avion,Paris,Nice,NULL,avion,telegraphic,1,2
+de paris a bordeaux,Paris,Bordeaux,NULL,preposition,spoken,1,3
+direction marseille depuis paris,Paris,Marseille,NULL,direction,telegraphic,2,1
+de CDG a Orly,CDG,Orly,NULL,preposition,telegraphic,1,3
+partir de Toulouse pour Montpellier,Toulouse,Montpellier,partir,NULL,canonical,2,4
+aller a Lille depuis Rouen,Rouen,Lille,aller,NULL,infinitive,3,1
+quitter Strasbourg pour Nancy,Strasbourg,Nancy,quitter,NULL,infinitive,1,3
+prendre le train de Rennes a Nantes,Rennes,Nantes,prendre,train,canonical,4,6
+rejoindre Lyon depuis Grenoble,Grenoble,Lyon,rejoindre,NULL,canonical,2,4
+se rendre de Nice a Cannes,Nice,Cannes,se rendre,NULL,formal,3,5
+voyager de Bordeaux a Toulouse,Bordeaux,Toulouse,voyager,NULL,infinitive,2,4
+retourner a Paris depuis Versailles,Versailles,Paris,retourner,NULL,infinitive,4,2
+rentrer de Marseille a Aix,Marseille,Aix-en-Provence,rentrer,NULL,canonical,2,4
+traverser de Calais a Lille,Calais,Lille,traverser,NULL,canonical,2,4
+bouger de Dijon a Beaune,Dijon,Beaune,bouger,NULL,infinitive,2,4
+decoler de Lyon pour Geneve,Lyon,Genève,décoller,NULL,telegraphic,2,4
+atterrir a Bale depuis Mulhouse,Mulhouse,Bâle,atterrir,NULL,canonical,4,2
+faire Paris Reims en train,Paris,Reims,faire,train,telegraphic,1,3
+billet avion Paris Toulouse,Paris,Toulouse,NULL,billet,telegraphic,2,3
+train Paris Lille TGV,Paris,Lille,NULL,train,telegraphic,2,3
+vol Paris Marseille Air France,Paris,Marseille,NULL,vol,telegraphic,2,3
+bus Paris Bruxelles,Paris,Bruxelles,NULL,bus,telegraphic,1,2
+trajet Paris Londres Eurostar,Paris,Londres,NULL,trajet,telegraphic,2,3
+reservation train Paris Bordeaux,Paris,Bordeaux,NULL,réservation,telegraphic,3,4
+Place avion Paris Nice,Paris,Nice,NULL,place,telegraphic,3,4
+itinéraire Paris Lyon autoroute,Paris,Lyon,NULL,itinéraire,telegraphic,2,3
+Départ Paris 8h destination Marseille,Paris,Marseille,NULL,départ,announcement,1,5
+Destination: Lyon depuis Paris,Paris,Lyon,NULL,destination,announcement,2,1
+TGV Paris Lyon 14h25,Paris,Lyon,NULL,TGV,telegraphic,1,2
+OUIGO Paris Marseille,Paris,Marseille,NULL,OUIGO,telegraphic,1,2
+TER Paris Rouen,Paris,Rouen,NULL,TER,telegraphic,1,2
+RER A Charles de Gaulle Paris,CDG,Paris,NULL,RER,telegraphic,3,4
+Transilien Paris Versailles,Paris,Versailles,NULL,Transilien,telegraphic,2,3
+je pars de Lyon pour Paris demain,Lyon,Paris,pars,NULL,canonical,3,5
+aller de Marseille a Paris,Marseille,Paris,aller,NULL,infinitive,2,4
+quitte Nice pour Paris ce soir,Nice,Paris,quitter,NULL,telegraphic,1,3
+prends le TGV de Bordeaux a Paris,Bordeaux,Paris,prendre,TGV,spoken,4,6
+rejoins Paris depuis Lille,Lille,Paris,rejoindre,NULL,spoken,2,4
+rends-toi a Paris de Strasbourg,Strasbourg,Paris,se rendre,NULL,infinitive,4,2
+voyage de Toulouse a Paris,Toulouse,Paris,voyager,NULL,spoken,2,4
+retourne a Paris depuis Nantes,Nantes,Paris,retourner,NULL,infinitive,4,2
+rentre de Rennes a Paris,Rennes,Paris,rentrer,NULL,spoken,2,4
+traverse de Rouen a Paris,Rouen,Paris,traverser,NULL,canonical,2,4
+bouge de Reims a Paris,Reims,Paris,bouger,NULL,infinitive,2,4
+decolle de Montpellier pour Paris,Montpellier,Paris,décoller,NULL,telegraphic,2,4
+atterris a Paris depuis Grenoble,Grenoble,Paris,atterrir,NULL,spoken,4,2
+fais Nancy Paris en train,Nancy,Paris,faire,train,telegraphic,1,3
+billet train Dijon Paris,Dijon,Paris,NULL,billet,telegraphic,2,3
+vol Metz Paris,Metz,Paris,NULL,vol,telegraphic,1,2
+bus Orleans Paris,Orléans,Paris,NULL,bus,telegraphic,1,2
+trajet Tours Paris,Tours,Paris,NULL,trajet,telegraphic,1,2
+reservation Paris Clermont,Paris,Clermont-Ferrand,NULL,réservation,telegraphic,1,2
+Place train Paris Le Mans,Paris,Le Mans,NULL,place,telegraphic,3,4
+itinéraire Paris Amiens,Paris,Amiens,NULL,itinéraire,telegraphic,2,3
+Départ Paris destination Besancon,Paris,Besançon,NULL,départ,announcement,1,3
+Destination Paris depuis Caen,Caen,Paris,NULL,destination,verb-less,3,1
+paris marseille demain 8h,Paris,Marseille,NULL,NULL,telegraphic,0,1
+paris lyon ce soir,Paris,Lyon,NULL,NULL,telegraphic,0,1
+paris bordeaux weekend,Paris,Bordeaux,NULL,NULL,telegraphic,0,1
+paris toulouse lundi,Paris,Toulouse,NULL,NULL,telegraphic,0,1
+paris nice mardi,Paris,Nice,NULL,NULL,telegraphic,0,1
+paris lille mercredi,Paris,Lille,NULL,NULL,telegraphic,0,1
+paris strasbourg jeudi,Paris,Strasbourg,NULL,NULL,telegraphic,0,1
+paris nantes vendredi,Paris,Nantes,NULL,NULL,telegraphic,0,1
+paris rennes samedi,Paris,Rennes,NULL,NULL,telegraphic,0,1
+paris montpellier dimanche,Paris,Montpellier,NULL,NULL,telegraphic,0,1
+de paris vers marseille,Paris,Marseille,NULL,preposition,spoken,1,3
+de paris a lyon,Paris,Lyon,NULL,preposition,spoken,1,3
+depuis paris direction lyon,Paris,Lyon,NULL,direction,telegraphic,1,2
+a destination de marseille depuis paris,Paris,Marseille,NULL,destination,announcement,4,1
+en provenance de lyon a paris,Lyon,Paris,NULL,provenance,announcement,3,1
+partance paris arrivee lyon,Paris,Lyon,NULL,partance,telegraphic,1,2
+je vais a londres depuis paris,Paris,Londres,aller,NULL,canonical,4,2
+je quitte berlin pour amsterdam,Berlin,Amsterdam,quitter,NULL,canonical,2,4
+je prends l'avion de madrid a barcelone,Madrid,Barcelone,prendre,avion,canonical,4,7
+je rejoins rome depuis milan,Milan,Rome,rejoindre,NULL,canonical,3,5
+je me rends a prague de vienne,Vienne,Prague,se rendre,NULL,spoken,5,2
+je voyage de bruxelles a luxembourg,Bruxelles,Luxembourg,voyager,NULL,canonical,3,5
+je retourne a lisbonne depuis porto,Porto,Lisbonne,retourner,NULL,canonical,4,2
+je rentre de geneve a lyon,Genève,Lyon,rentrer,NULL,canonical,2,4
+je traverse de zurich a berne,Zurich,Berne,traverser,NULL,canonical,2,4
+je bouge de copenhague a stockholm,Copenhague,Stockholm,bouger,NULL,canonical,2,4
+je decolle de varsovie pour riga,Varsovie,Riga,décoller,NULL,spoken,3,5
+j'atterris a athenes depuis istanbul,Istanbul,Athènes,atterrir,NULL,spoken,4,2
+je fais moscou saint-petersbourg en train,Moscou,Saint-Pétersbourg,faire,train,telegraphic,2,4
+tu pars de paris a madrid,Paris,Madrid,pars,NULL,spoken,3,5
+tu vas de londres a paris,Londres,Paris,aller,NULL,spoken,3,5
+tu quittes berlin pour dresde,Berlin,Dresde,quitter,NULL,spoken,2,4
+tu prends le train de vienne a budapest,Vienne,Budapest,prendre,train,spoken,4,6
+tu rejoins prague depuis bratislava,Bratislava,Prague,rejoindre,NULL,spoken,3,5
+tu te rends a varsovie de cracovie,Cracovie,Varsovie,se rendre,NULL,spoken,5,2
+tu voyages de bucarest a sofia,Bucarest,Sofia,voyager,NULL,spoken,3,5
+tu retournes a budapest depuis vienne,Vienne,Budapest,retourner,NULL,spoken,4,2
+tu rentres de zurich a geneve,Zurich,Genève,rentrer,NULL,spoken,2,4
+tu traverses de ljubljana a zagreb,Ljubljana,Zagreb,traverser,NULL,spoken,2,4
+tu bouges de sarajevo a belgrade,Sarajevo,Belgrade,bouger,NULL,spoken,2,4
+tu decolles de tirana pour skopje,Tirana,Skopje,décoller,NULL,spoken,3,5
+tu atterris a podgorica depuis pristina,Pristina,Podgorica,atterrir,NULL,spoken,4,2
+tu fais vilnius riga en bus,Vilnius,Riga,faire,bus,telegraphic,2,4
+il part de new york a los angeles,New York,Los Angeles,partir,NULL,canonical,3,6
+elle va de chicago a miami,Chicago,Miami,aller,NULL,canonical,3,5
+il quitte toronto pour vancouver,Toronto,Vancouver,quitter,NULL,canonical,2,4
