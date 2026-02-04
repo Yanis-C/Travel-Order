@@ -5,3 +5,7 @@ fr-core-news-md @ https://github.com/explosion/spacy-models/releases/download/fr
 fastapi[standard]
 pydantic
 streamlit
+torch
+transformers
+protobuf
+sentencepiece

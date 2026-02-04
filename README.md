@@ -74,6 +74,10 @@ source .venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+Or
+```bash
+uv pip install -r requirements.txt
+```
 
 ## 💻 Utilisation
 
