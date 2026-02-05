@@ -2,7 +2,7 @@ import requests
 
 def getNLPList():
     try:
-        response = requests.get("http://localhost:8000/nlpList")
+        response = requests.get("http://127.0.0.1:8000/nlpList")
         if response.status_code == 200:
             return response.json().get("models", {})
         else:
