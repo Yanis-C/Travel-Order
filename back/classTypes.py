@@ -3,13 +3,13 @@ from typing import Optional
 from pydantic import BaseModel, Field
 
 
-class AskSpacyRequest(BaseModel):
+class AskNLPRequest(BaseModel):
     text: str = Field(description="The sentence to analyze")
-    model: Optional[str] = Field(default=None, description="Optional spaCy model override")
+    model: Optional[str] = Field(default=None, description="Optional NLP model override")
 
-class AskSpacyBatchRequest(BaseModel):
+class AskNLPBatchRequest(BaseModel):
     sentences: list[str] = Field(description="List of sentences to analyze")
-    model: Optional[str] = Field(default=None, description="Optional spaCy model override")
+    model: Optional[str] = Field(default=None, description="Optional NLP model override")
 
 # Response models
 class Entity(BaseModel):
@@ -18,12 +18,12 @@ class Entity(BaseModel):
     start: int = Field(description="Start character position")
     end: int = Field(description="End character position")
 
-class SpacyResponse(BaseModel):
+class NLPResponse(BaseModel):
     sentence: str = Field(description="The analyzed sentence")
     entities: list[Entity] = Field(description="List of extracted entities")
 
-class SpacyBatchResponse(BaseModel):
-    results: list[SpacyResponse] = Field(description="List of analysis results")
+class NLPBatchResponse(BaseModel):
+    results: list[NLPResponse] = Field(description="List of analysis results")
 
-class SpacyModelsResponse(BaseModel):
-    models: dict[str, str] = Field(description="Available spaCy models")
+class NLPModelsResponse(BaseModel):
+    models: dict[str, str] = Field(description="Available NLP models")
