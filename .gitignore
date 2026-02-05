@@ -46,6 +46,10 @@ env/
 
 # spaCy
 *.spacy
+models/spaCy/*/
+models/BERT/*/
+
+# Model files (too large for GitHub)
 models/*/model
 models/*/model-*
 models/*/meta.json.bak
@@ -66,3 +70,4 @@ Thumbs.db
 # models_training/datasets/csv/*.csv
 # models_training/datasets/spaCy/*.json
 # models_training/datasets/BERT/*
+models_training/trainer_output

@@ -18,13 +18,21 @@ load_dotenv()
 DEFAULT_SPACY_MODEL = os.getenv("SPACY_DEFAULT_MODEL", "travel_order_model_fr")
 
 spacy_models = {}
+#Display in list
 spacy_models_list = {
+    "TO_model_v2.1_fr": "Travel Order Model v2.1 (fr_lg)",
+    "TO_model_v2.1_blank": "Travel Order Model v2.1 (Blank)",
+}
+
+all_spacy_list = {
     "travel_order_model_fr": "Model Travel Order French",
     "travel_order_model_blank": "Model Travel Order Blank",
     "TO_model_v1_fr": "Travel Order Model v2.0 (fr_md)",
     "TO_model_v1_blank": "Travel Order Model v2.0 (Blank)",
     "TO_model_v2.0_fr": "Travel Order Model v2.0 (fr_md)",
-    "TO_model_v2.0_blank": "Travel Order Model v2.0 (Blank)"
+    "TO_model_v2.0_blank": "Travel Order Model v2.0 (Blank)",
+    "TO_model_v2.1_fr": "Travel Order Model v2.1 (fr_lg)",
+    "TO_model_v2.1_blank": "Travel Order Model v2.1 (Blank)",
 }
 
 @asynccontextmanager

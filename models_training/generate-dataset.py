@@ -197,7 +197,7 @@ def generate_example():
 
         if field_name:
             value = values[field_name]
-            entities.append((pos, pos + len(value), LABELS[field_name]))
+            entities.append({"start": pos, "end": pos + len(value), "label": LABELS[field_name]})
             parts.append(value)
             pos += len(value)
 
@@ -206,18 +206,24 @@ def generate_example():
     # Apply random variations (accents, spacing, etc.)
     final_text = add_random_variations(final_text)
     
-    return (final_text, {"entities": entities})
+    return {"text": final_text, "entities": entities}
 
 def generate_dataset(n=500):
     return [generate_example() for _ in range(n)]
 
-spacy_dataset = generate_dataset(2000)  # Increased from 1200 to 2000
 
-with open('models_training/datasets/spaCy/TO-dataset-v2.1.json', 'w', encoding='utf-8') as f:
-    json.dump(spacy_dataset, f, ensure_ascii=False, indent=4)
 
-print(f"spaCy dataset generated with {len(spacy_dataset)} examples.")
+
+# ----------------------------------------------------
+version = "v1"
+
+json_dataset = generate_dataset(2000)  # Increased from 1200 to 2000
+
+with open(f'models_training/datasets/json/TO-dataset-{version}.json', 'w', encoding='utf-8') as f:
+    json.dump(json_dataset, f, ensure_ascii=False, indent=4)
+
+print(f"Dataset generated with {len(json_dataset)} examples.")
 print(f"Templates used: {len(TEMPLATES)}")
 print("\nSample variations:")
 for i in range(5):
-    print(f"  {spacy_dataset[i][0]}")
+    print(f"  {json_dataset[i]['text']}")

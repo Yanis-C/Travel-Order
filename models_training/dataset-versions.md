@@ -55,3 +55,7 @@
 | v1.1    | 1,200    | 2 types  | ~50       | Downcase |
 | v2.0    | 2,000    | 2 types  | ~90       | Typos + variations |
 | **v2.1** | **2,000** | **2 types** | **~90** | **french_lg + no synonyms** |
+
+
+# Unified dataset versions
+Now we will use a dataset in a format BERT can use to train. This format will also be converted to spacy format (by python exported function unified_to_spacy)

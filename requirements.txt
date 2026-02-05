@@ -9,3 +9,6 @@ torch
 transformers
 protobuf
 sentencepiece
+scikit-learn
+seqeval
+accelerate

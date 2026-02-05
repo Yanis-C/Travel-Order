@@ -1,0 +1,7502 @@
+[
+    {
+        "text": "Mon trajet pontoise vers Saint-Michel-sur-Orge",
+        "entities": [
+            {
+                "start": 11,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un valenciennes - Grenoble",
+        "entities": [
+            {
+                "start": 14,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "On peut partir de Sèvres Rive Gauche et arriver a Nîmes Pont du Gard ?",
+        "entities": [
+            {
+                "start": 18,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 50,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Quel train prendre de Chelles - Gournay pour saint-quentin ?",
+        "entities": [
+            {
+                "start": 22,
+                "end": 39,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour Saint-Ouen depuis Angoulême ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 29,
+                "end": 38,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "blois   chambord Ambérieu en Bugey ca marche  ",
+        "entities": [
+            {
+                "start": 0,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 34,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de cesson a le stade",
+        "entities": [
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment me rendre a Brunoy depuis bourgoin-jallieu",
+        "entities": [
+            {
+                "start": 20,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Neuilly - Porte Maillot Bourgoin-Jallieu, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a pessac en partant de Saint-Nom-la-Bretèche Forêt de Marly",
+        "entities": [
+            {
+                "start": 8,
+                "end": 14,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 29,
+                "end": 65,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "trajet de Libourne ver Bordeaux Saint-Jean",
+        "entities": [
+            {
+                "start": 10,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train Herblay Dammartin - Juilly - Saint-Mard",
+        "entities": [
+            {
+                "start": 16,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 55,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet Vert Galant Issy-les-Moulineaux",
+        "entities": [
+            {
+                "start": 22,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour Bouray au depart de Épinay-sur-Orge",
+        "entities": [
+            {
+                "start": 13,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 33,
+                "end": 48,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment je me déplace à Le Bras de Fer de villefranche-sur-saône",
+        "entities": [
+            {
+                "start": 24,
+                "end": 38,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 42,
+                "end": 64,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "aller simple Le Val d'Or goussainville",
+        "entities": [
+            {
+                "start": 13,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Maintenon émerainville - pontault-combault",
+        "entities": [
+            {
+                "start": 9,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 19,
+                "end": 51,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le Angoulême Le Mans est dispo ?",
+        "entities": [
+            {
+                "start": 3,
+                "end": 12,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 13,
+                "end": 20,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet clisson Courbevoie",
+        "entities": [
+            {
+                "start": 22,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Nemours - Saint-Pierre depuis Dax",
+        "entities": [
+            {
+                "start": 22,
+                "end": 44,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet Bourges Ablon-sur-Seine",
+        "entities": [
+            {
+                "start": 22,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "ya un train Saint-Nazaire épinal ?",
+        "entities": [
+            {
+                "start": 12,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 26,
+                "end": 32,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Bellevue en provenance de javel",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 26,
+                "end": 31,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Lyon Jean Macé Meudon",
+        "entities": [
+            {
+                "start": 10,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 31,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour Saint-Malo depuis Saint-Denis ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 29,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a Sèvres - Ville-d'Avray nous partons de Juvisy-sur-Orge",
+        "entities": [
+            {
+                "start": 21,
+                "end": 43,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 60,
+                "end": 75,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train Versailles Rive Droite pierrefitte - stains t11",
+        "entities": [
+            {
+                "start": 16,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 39,
+                "end": 63,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de massy - palaiseau a Lyon Saint-Paul",
+        "entities": [
+            {
+                "start": 22,
+                "end": 39,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 42,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction Châlons-en-Champagne, depart de Les Mureaux",
+        "entities": [
+            {
+                "start": 10,
+                "end": 30,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 42,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a marolles-en-hurepoix jveux aller a pont cardinet",
+        "entities": [
+            {
+                "start": 8,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Armentières vers Arcachon",
+        "entities": [
+            {
+                "start": 11,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 36,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Versailles Rive Droite => Versailles Chantiers",
+        "entities": [
+            {
+                "start": 0,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 26,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Saint Étienne Châteaucreux   Reims",
+        "entities": [
+            {
+                "start": 14,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 48,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de Nogent - Le Perreux Vaires - Torcy nous attend",
+        "entities": [
+            {
+                "start": 11,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Charleville-Mézières et arriver à val d'argenteuil",
+        "entities": [
+            {
+                "start": 18,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 52,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a Lens depuis Saint-Quentin",
+        "entities": [
+            {
+                "start": 18,
+                "end": 22,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 43,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a plaisir - grignon depuis Évreux Normandie",
+        "entities": [
+            {
+                "start": 18,
+                "end": 35,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 43,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "partons de boulogne-sur-mer pont-à-mousson nous attend",
+        "entities": [
+            {
+                "start": 11,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Reserver un billet entre Troyes et bois le roi",
+        "entities": [
+            {
+                "start": 25,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Périgueux en provenance de Menton",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 27,
+                "end": 33,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a La Celle-Saint-Cloud nous partons de Armentières",
+        "entities": [
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 58,
+                "end": 69,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les prochains départs de Voiron à destination de aéroport charles de gaulle 2 tgv",
+        "entities": [
+            {
+                "start": 36,
+                "end": 42,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 60,
+                "end": 92,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jvais a Survilliers - Fosses depuis Thionville",
+        "entities": [
+            {
+                "start": 8,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 46,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "versailles chantiers destination Ablon-sur-Seine",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 48,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a Chambéry - Challes-les-Eaux depuis Viroflay Rive Droite",
+        "entities": [
+            {
+                "start": 20,
+                "end": 47,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 55,
+                "end": 75,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Avignon TGV - Molsheim",
+        "entities": [
+            {
+                "start": 14,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 36,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction Vanves - Malakoff, depart de Yerres",
+        "entities": [
+            {
+                "start": 10,
+                "end": 27,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 45,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Sèvres - Ville-d'Avray depuis bois-colombes",
+        "entities": [
+            {
+                "start": 34,
+                "end": 56,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 64,
+                "end": 77,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Trajet Massy - Palaiseau montargis le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 34,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Vernon   Giverny pour aller a Freinville Sevran",
+        "entities": [
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Vierzon à Évreux Normandie",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 10,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour Cergy Préfecture depuis émerainville - pontault-combault ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 27,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 67,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a Guingamp je suis actuellement a Laval",
+        "entities": [
+            {
+                "start": 20,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 57,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train Le Stade Sannois",
+        "entities": [
+            {
+                "start": 16,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 32,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels itinéraires pour aller à freinville sevran à partir de Dunkerque",
+        "entities": [
+            {
+                "start": 31,
+                "end": 48,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 61,
+                "end": 70,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Orangis Bois de l'Épine je vais aller a Sannois",
+        "entities": [
+            {
+                "start": 11,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de bouffémont - moisselles et arriver à Brunoy",
+        "entities": [
+            {
+                "start": 18,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 55,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Paris Gare de Lyon rosny bois perrier",
+        "entities": [
+            {
+                "start": 9,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le Les Grésillons Montauban Ville Bourbon est dispo ?",
+        "entities": [
+            {
+                "start": 3,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 18,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le havre => marseille saint charles",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 12,
+                "end": 35,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Trajet Chelles - Gournay aubergenville elisabethville le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pau partir Asnières sur Seine",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 11,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je m échappe à Plaisir - Grignon il y a des billets depuis Versailles Chantiers",
+        "entities": [
+            {
+                "start": 15,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 59,
+                "end": 79,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a Lisieux jveux aller a Rosny-sous-Bois",
+        "entities": [
+            {
+                "start": 8,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin daller a Tours je suis a Clermont-Ferrand",
+        "entities": [
+            {
+                "start": 16,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 48,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Montigny   Beauchamp je vais aller a saint gratien",
+        "entities": [
+            {
+                "start": 11,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Saint-Nom-la-Bretèche Forêt de Marly vers hagondange",
+        "entities": [
+            {
+                "start": 28,
+                "end": 64,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 70,
+                "end": 80,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "A quelle heure y a t il des trains vers Saverne en partance de Niort ?",
+        "entities": [
+            {
+                "start": 40,
+                "end": 47,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 63,
+                "end": 68,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment je me déplace à Le Péage de Roussillon de Avenue Foch",
+        "entities": [
+            {
+                "start": 24,
+                "end": 46,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 61,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jvais a Pierrelaye depuis Nanterre Université",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 26,
+                "end": 45,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Reserver un billet entre Écouen - Ézanville et Garches - Marnes-la-Coquette",
+        "entities": [
+            {
+                "start": 25,
+                "end": 43,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 75,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour charleville-mézières depuis Maisons-Laffitte ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un louveciennes - caen",
+        "entities": [
+            {
+                "start": 14,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 33,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Vers Ermont Halte au depart de Orchies",
+        "entities": [
+            {
+                "start": 5,
+                "end": 17,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 38,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Sevres - Ville-d'Avray depuis Bellegarde-sur-Valserine",
+        "entities": [
+            {
+                "start": 22,
+                "end": 44,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 76,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "partons de La Roche-sur-Yon vers Lunéville",
+        "entities": [
+            {
+                "start": 11,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je suis situé à grigny centre un train pour Champ de Mars Tour Eiffel est-il disponible",
+        "entities": [
+            {
+                "start": 16,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 44,
+                "end": 69,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Cenon pour aller a belfort",
+        "entities": [
+            {
+                "start": 21,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Villeneuve Triage a lisieux",
+        "entities": [
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 48,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les horaires pour arpajon au départ de Montereau",
+        "entities": [
+            {
+                "start": 29,
+                "end": 36,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a L'Abbaye je pars a cenon",
+        "entities": [
+            {
+                "start": 2,
+                "end": 10,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le voyage épinay-sur-seine t11 Villiers-sur-Marne - Le Plessis-Trévise",
+        "entities": [
+            {
+                "start": 10,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 70,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partir a roanne depuis Hagondange",
+        "entities": [
+            {
+                "start": 9,
+                "end": 15,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 23,
+                "end": 33,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment rejoindre Belleville sur Sâone en partant de Cesson",
+        "entities": [
+            {
+                "start": 18,
+                "end": 38,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 53,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a Paris Austerlitz nous partons de Nîmes",
+        "entities": [
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Trajet Lyon Saint-Paul Rouen Rive Droite le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veux aller à Meaux en partant de nogent - le perreux",
+        "entities": [
+            {
+                "start": 16,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Villefranche-sur-Saône Saverne",
+        "entities": [
+            {
+                "start": 10,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels itinéraires pour aller à La Tour-du-Pin à partir de Gros Noyer Saint-Prix",
+        "entities": [
+            {
+                "start": 31,
+                "end": 45,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 58,
+                "end": 79,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Saint-Ouen en partant de Bayonne",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 33,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrai aller a Pierrelaye depuis nîmes pont du gard",
+        "entities": [
+            {
+                "start": 19,
+                "end": 29,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 37,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train riom - châtel-guyon Orly Ville",
+        "entities": [
+            {
+                "start": 16,
+                "end": 35,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 36,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de Versailles Château Rive Gauche vers Freinville Sevran",
+        "entities": [
+            {
+                "start": 11,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Les Coquetiers Yerres  il est disponible  ",
+        "entities": [
+            {
+                "start": 10,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 31,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Bibliothèque François Mitterrand > nantes",
+        "entities": [
+            {
+                "start": 0,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Y a t il un train de Belleville sur Sâone a nogent - le perreux ?",
+        "entities": [
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 44,
+                "end": 63,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Vaucresson chaville - vélizy, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Saint-Étienne Châteaucreux la défense ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on est à bondy on veut décaler à Le Bourget",
+        "entities": [
+            {
+                "start": 9,
+                "end": 14,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 43,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Montpellier Saint-Roch svp, je pars de Saint-Nom-la-Bretèche Forêt de Marly",
+        "entities": [
+            {
+                "start": 0,
+                "end": 22,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 75,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a La Rochelle, je suis a sèvres - ville-d'avray",
+        "entities": [
+            {
+                "start": 13,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 58,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train Marseille Saint-Charles Molsheim",
+        "entities": [
+            {
+                "start": 16,
+                "end": 39,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 48,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Drancy Belfort",
+        "entities": [
+            {
+                "start": 9,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 16,
+                "end": 23,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les horaires pour Viry-Châtillon au départ de Ozoir-la-Ferrière",
+        "entities": [
+            {
+                "start": 29,
+                "end": 43,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 57,
+                "end": 74,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "vichy svp, je pars de Antibes",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 22,
+                "end": 29,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Béthune je vais aller a Versailles Rive Droite",
+        "entities": [
+            {
+                "start": 11,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrai aller a lagny - thorigny depuis avenue foch",
+        "entities": [
+            {
+                "start": 19,
+                "end": 35,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 43,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre à Saint-Michel Notre-Dame depuis houdan",
+        "entities": [
+            {
+                "start": 24,
+                "end": 47,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 55,
+                "end": 61,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Villeparisis - Mitry-le-Neuf svp, je pars de Saint-Omer",
+        "entities": [
+            {
+                "start": 0,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 45,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre a Émerainville - Pontault-Combault depuis saint-quentin en yvelines - montigny-le-bretonneux",
+        "entities": [
+            {
+                "start": 24,
+                "end": 56,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 64,
+                "end": 114,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre orry-la-ville - coye depuis Taverny",
+        "entities": [
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 57,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Nice Saint-Augustin depuis Saint-Nazaire",
+        "entities": [
+            {
+                "start": 22,
+                "end": 41,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 49,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Villeneuve Triage destination lisieux",
+        "entities": [
+            {
+                "start": 0,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de épinay-sur-seine et arriver à Brive-la-Gaillarde",
+        "entities": [
+            {
+                "start": 18,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 66,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je me trouve a Lyon Jean Macé et je veux rejoindre dreux",
+        "entities": [
+            {
+                "start": 15,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de houilles - carrieres-sur-seine a Sevres - Ville-d'Avray",
+        "entities": [
+            {
+                "start": 24,
+                "end": 54,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 57,
+                "end": 79,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a Lyon Saint-Paul je suis actuellement a saint-michel notre-dame",
+        "entities": [
+            {
+                "start": 20,
+                "end": 35,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 59,
+                "end": 82,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Marolles-en-Hurepoix - Hazebrouck",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 33,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jvais a Ancenis depuis Chaville - Vélizy",
+        "entities": [
+            {
+                "start": 8,
+                "end": 15,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 23,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "un bilet clisson Le Havre",
+        "entities": [
+            {
+                "start": 9,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 25,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Corbeil-Essonnes et arriver à Épinay - Villetaneuse T11",
+        "entities": [
+            {
+                "start": 18,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 73,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Argenteuil pour aller a Compiègne",
+        "entities": [
+            {
+                "start": 21,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Vernon - Giverny Le Havre",
+        "entities": [
+            {
+                "start": 10,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 35,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Meudon en partant de Coulommiers",
+        "entities": [
+            {
+                "start": 8,
+                "end": 14,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 29,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Villepinte depuis Vernon   Giverny",
+        "entities": [
+            {
+                "start": 34,
+                "end": 44,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 68,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Montigny - Beauchamp depuis colombes",
+        "entities": [
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 58,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Arrivee les boullereaux champigny, depart Marseille Saint-Charles",
+        "entities": [
+            {
+                "start": 8,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 42,
+                "end": 65,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Carcassonne en partant de Belfort, c est possible ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 26,
+                "end": 33,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a vitré depuis La Roche-sur-Yon",
+        "entities": [
+            {
+                "start": 18,
+                "end": 23,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 47,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de Champ de Courses d'Enghien vers Niort ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 43,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 49,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jveux aller de saint-nazaire a Riom - Châtel-Guyon",
+        "entities": [
+            {
+                "start": 15,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "saint-laurent-du-var partir Clermont de l'Oise",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a béthune jveux aller a Narbonne",
+        "entities": [
+            {
+                "start": 8,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veux aller à Hagondange en partant de Villepreux - Les Clayes",
+        "entities": [
+            {
+                "start": 16,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 64,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment je me déplace à le bourget de Épinay - Villetaneuse T11",
+        "entities": [
+            {
+                "start": 24,
+                "end": 34,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 38,
+                "end": 63,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet Nantes Le Chénay Gagny",
+        "entities": [
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Angers Saint-Laud vers Paris Austerlitz",
+        "entities": [
+            {
+                "start": 11,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Houdan, je suis a Vichy",
+        "entities": [
+            {
+                "start": 13,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 36,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "on est à Montpellier Sud de France on veut décaler à Trappes",
+        "entities": [
+            {
+                "start": 9,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 53,
+                "end": 60,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a Bailleul depuis Pont de l'Alma",
+        "entities": [
+            {
+                "start": 20,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Nevers destination neuilly - porte maillot",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 19,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de Guingamp vers meudon ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je me trouve a La Courneuve - Aubervilliers et je veux rejoindre Étampes",
+        "entities": [
+            {
+                "start": 15,
+                "end": 43,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 65,
+                "end": 72,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Boussy-Saint-Antoine > Conflans Fin d'Oise",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet la verrière saint-omer",
+        "entities": [
+            {
+                "start": 22,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Bois-Colombes pour aller a Massy TGV",
+        "entities": [
+            {
+                "start": 21,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "On peut partir de coulommiers et arriver a sélestat ?",
+        "entities": [
+            {
+                "start": 18,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 51,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Orangis Bois de l'Épine partir Villepinte",
+        "entities": [
+            {
+                "start": 0,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Étampes partir le val d'or",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 15,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet Garges - Sarcelles Garches - Marnes-la-Coquette",
+        "entities": [
+            {
+                "start": 22,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 69,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin daller a Pau je suis a Roissy-en-Brie",
+        "entities": [
+            {
+                "start": 16,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 44,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Ablon-sur-Seine en provenance de Le Bras de Fer",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 33,
+                "end": 47,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche un trajet de Arras a Aéroport Charles de Gaulle 2 TGV",
+        "entities": [
+            {
+                "start": 24,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Boussy-Saint-Antoine depuis Parc des Expositions",
+        "entities": [
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 70,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a Beauvais je pars a Deuil - Montmagny",
+        "entities": [
+            {
+                "start": 2,
+                "end": 10,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Louvres en partant de Saint-Nom-la-Bretèche Forêt de Marly, c est possible ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 22,
+                "end": 58,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "massy tgv > Garches - Marnes-la-Coquette",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 12,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour Les Mureaux au depart de bondy",
+        "entities": [
+            {
+                "start": 13,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 38,
+                "end": 43,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Bois-Colombes et arriver à Mantes-la-Jolie",
+        "entities": [
+            {
+                "start": 18,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 60,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Saint-Michel Notre-Dame Vienne ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 30,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Savigny-sur-Orge - Épinay - Villetaneuse T11",
+        "entities": [
+            {
+                "start": 14,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "A quelle heure y a t il des trains vers Asnieres-sur-Seine en partance de Le Bourget ?",
+        "entities": [
+            {
+                "start": 40,
+                "end": 58,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 74,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jvais a Évry-Courcouronnes depuis Clermont de l'Oise",
+        "entities": [
+            {
+                "start": 8,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 52,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "train pour grigny centre depuis trilport ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet longueville Saint-Leu-la-Forêt",
+        "entities": [
+            {
+                "start": 22,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Trappes - sannois",
+        "entities": [
+            {
+                "start": 14,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Noisy-le-Sec a Saint-Denis",
+        "entities": [
+            {
+                "start": 24,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 39,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aller simple saint-quentin en yvelines - montigny-le-bretonneux Ancenis",
+        "entities": [
+            {
+                "start": 13,
+                "end": 63,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 64,
+                "end": 71,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "La Celle Saint Cloud > Fontenay le Fleury",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a La Verrière depuis Lyon Vaise",
+        "entities": [
+            {
+                "start": 20,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 49,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Deuil - Montmagny Sainte-Geneviève-des-Bois",
+        "entities": [
+            {
+                "start": 9,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Groslay Épernon ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 8,
+                "end": 15,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train sèvres rive gauche Parc des Expositions",
+        "entities": [
+            {
+                "start": 16,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 55,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je suis situé à Villetaneuse Université un train pour villepreux - les clayes est-il disponible",
+        "entities": [
+            {
+                "start": 16,
+                "end": 39,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 54,
+                "end": 77,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Stains La Cerisaie T11 destination Le Peage-de-Roussillon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour Marne-la-Vallée Chessy depuis Juvisy-sur-Orge ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 56,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Avignon Centre pour aller a saint-nom-la-bretèche forêt de marly",
+        "entities": [
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 49,
+                "end": 85,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a Combs-la-Ville - Quincy depuis louveciennes",
+        "entities": [
+            {
+                "start": 20,
+                "end": 43,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 51,
+                "end": 63,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "C est possible puteaux Toulon ?",
+        "entities": [
+            {
+                "start": 15,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veux aller à Poitiers en partant de Neuilly - Porte Maillot",
+        "entities": [
+            {
+                "start": 16,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a Sète je pars a Saint-Brieuc",
+        "entities": [
+            {
+                "start": 2,
+                "end": 6,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pierrefitte - Stains en provenance de nice",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 38,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de Le Stade a Étampes",
+        "entities": [
+            {
+                "start": 27,
+                "end": 35,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 38,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Nîmes - Bordeaux Saint-Jean",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 8,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a Survilliers - Fosses nous partons de Meudon Val Fleury",
+        "entities": [
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 58,
+                "end": 75,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de Thionville a Paris Gare du Nord",
+        "entities": [
+            {
+                "start": 22,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet avignon centre vers Conflans-Sainte-Honorine",
+        "entities": [
+            {
+                "start": 11,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 55,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on est à Riom   Châtel Guyon on veut décaler à Bailleul",
+        "entities": [
+            {
+                "start": 9,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 55,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin de voyager de Vigneux sur Seine a Vienne",
+        "entities": [
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "possibilité d aller à houilles   carrières sur seine depuis Savigny le Temple   Nandy",
+        "entities": [
+            {
+                "start": 22,
+                "end": 52,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 60,
+                "end": 85,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Val d'Argenteuil pour aller a vierzon",
+        "entities": [
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Les Pavillons-sous-Bois vers persan - beaumont",
+        "entities": [
+            {
+                "start": 11,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "On peut partir de Lyon Vaise et arriver a Vert Galant  ",
+        "entities": [
+            {
+                "start": 18,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 42,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Existe t-il un trajet de Metz a Ermont - Eaubonne",
+        "entities": [
+            {
+                "start": 25,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 49,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "A quelle heure y a t il des trains vers Saint-Ouen en partance de Clermont de l'Oise ?",
+        "entities": [
+            {
+                "start": 40,
+                "end": 50,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 66,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Comment faire pour aller de massy tgv a Paris Austerlitz ?",
+        "entities": [
+            {
+                "start": 28,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de pantin vers Saint-Omer",
+        "entities": [
+            {
+                "start": 11,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 33,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aller simple Toulon Épinay - Villetaneuse",
+        "entities": [
+            {
+                "start": 13,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Abbeville massy tgv ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 10,
+                "end": 19,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin daller a val de fontenay je suis a bayonne",
+        "entities": [
+            {
+                "start": 16,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 42,
+                "end": 49,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Trilport depuis Les Ardoines",
+        "entities": [
+            {
+                "start": 34,
+                "end": 42,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de meudon a Sainte-Genevieve-des-Bois",
+        "entities": [
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "clamart destination pantin",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "ya un train sète Reims ?",
+        "entities": [
+            {
+                "start": 12,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 22,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a le bras de fer depuis agen",
+        "entities": [
+            {
+                "start": 18,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 44,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Taverny à Val de Fontenay",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 10,
+                "end": 25,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Béziers Paris Saint-Lazare, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 18,
+                "end": 36,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Trajet La Garenne Colombes Hagondange le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "trajet: vitré -> Rougemont Chanteloup",
+        "entities": [
+            {
+                "start": 8,
+                "end": 13,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a La Verrière je suis actuellement a Goussainville",
+        "entities": [
+            {
+                "start": 20,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 55,
+                "end": 68,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je veu aller de Paris Saint Lazare a Champ de Mars Tour Eiffel",
+        "entities": [
+            {
+                "start": 16,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Existe t-il un trajet de Mâcon a Saint-Nazaire",
+        "entities": [
+            {
+                "start": 25,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 46,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre à Val de Fontenay depuis Voiron",
+        "entities": [
+            {
+                "start": 24,
+                "end": 39,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "on part de Marne-la-Vallée Chessy pour aller a vitry-sur-seine",
+        "entities": [
+            {
+                "start": 11,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Y a t il un train de Goussainville a Pierrefitte - Stains ?",
+        "entities": [
+            {
+                "start": 21,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Mâcon Saint-Agne",
+        "entities": [
+            {
+                "start": 10,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 16,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Vers Compiegne au depart de Parc des Expositions",
+        "entities": [
+            {
+                "start": 5,
+                "end": 14,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 28,
+                "end": 48,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Rosa Parks depuis Pont-à-Mousson",
+        "entities": [
+            {
+                "start": 22,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais rejoindre Bellegarde-sur-Valserine depuis Montargis",
+        "entities": [
+            {
+                "start": 22,
+                "end": 46,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 63,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quels itinéraires pour aller à Conflans Fin d'Oise à partir de Domont",
+        "entities": [
+            {
+                "start": 31,
+                "end": 50,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 63,
+                "end": 69,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Persan   Beaumont depuis marly le roi",
+        "entities": [
+            {
+                "start": 34,
+                "end": 51,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 59,
+                "end": 71,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour la garenne-colombes au depart de Le Mans",
+        "entities": [
+            {
+                "start": 13,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 46,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Arras depuis Ablon-sur-Seine",
+        "entities": [
+            {
+                "start": 34,
+                "end": 39,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 47,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a Villeneuve-le-Roi je pars a Valence",
+        "entities": [
+            {
+                "start": 2,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "donne le Sète Bouray stp",
+        "entities": [
+            {
+                "start": 9,
+                "end": 13,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 14,
+                "end": 20,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on part de Montgeron - Crosne pour aller a Garges - Sarcelles",
+        "entities": [
+            {
+                "start": 11,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a Lyon Saint-Exupéry TGV depuis Aéroport Charles de Gaulle 1",
+        "entities": [
+            {
+                "start": 18,
+                "end": 40,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 76,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Voiron vers domont",
+        "entities": [
+            {
+                "start": 11,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a Clermont de l'Oise depuis Aubergenville Élisabethville",
+        "entities": [
+            {
+                "start": 18,
+                "end": 36,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 44,
+                "end": 72,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je veu aller de compiègne a Bois-le-Roi",
+        "entities": [
+            {
+                "start": 16,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jvais a Beauvais depuis Chaville Rive Gauche",
+        "entities": [
+            {
+                "start": 8,
+                "end": 16,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 24,
+                "end": 44,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les prochains départs de Pessac à destination de aéroport charles de gaulle 2 tgv",
+        "entities": [
+            {
+                "start": 36,
+                "end": 42,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 60,
+                "end": 92,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet stains la cerisaie t11 Redon, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Y a t il un train de Saint Agne a Sainte Geneviève des Bois  ",
+        "entities": [
+            {
+                "start": 21,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 59,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Nantes > Saint-Malo",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 9,
+                "end": 19,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "a amberieu-en-bugey je pars a Le Bras de Fer",
+        "entities": [
+            {
+                "start": 2,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de Saint-Étienne Châteaucreux à Villepinte",
+        "entities": [
+            {
+                "start": 27,
+                "end": 53,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 56,
+                "end": 66,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "possibilité d aller à rouen rive droite depuis Le Raincy   Villemomble   Montfermeil",
+        "entities": [
+            {
+                "start": 22,
+                "end": 39,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 47,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Viry Châtillon   Voiron",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 17,
+                "end": 23,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on est à Drancy on veut décaler à Villepinte",
+        "entities": [
+            {
+                "start": 9,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de magenta à Valence",
+        "entities": [
+            {
+                "start": 27,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Saint-Leu-la-Forêt Combs-la-Ville - Quincy, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "a vierzon je pars a Suresnes Mont Valérien",
+        "entities": [
+            {
+                "start": 2,
+                "end": 9,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre à nemours - saint-pierre depuis Nancy",
+        "entities": [
+            {
+                "start": 24,
+                "end": 46,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "train pour Aulnay-sous-Bois depuis Biganos Facture ?",
+        "entities": [
+            {
+                "start": 11,
+                "end": 27,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Allons de la celle-saint-cloud à destination de dammartin - juilly - saint-mard",
+        "entities": [
+            {
+                "start": 10,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 79,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction Trilport, depart de Nantes",
+        "entities": [
+            {
+                "start": 10,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 36,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de fontainebleau - avon a besançon viotte",
+        "entities": [
+            {
+                "start": 24,
+                "end": 44,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le val d'or - Saint-Nom-la-Bretèche Forêt de Marly",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 14,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a aubergenville élisabethville depuis drancy",
+        "entities": [
+            {
+                "start": 18,
+                "end": 46,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 60,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Sarcelles - Saint-Brice vers Saint-Cloud",
+        "entities": [
+            {
+                "start": 28,
+                "end": 51,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 57,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Beziers a Issy-les-Moulineaux",
+        "entities": [
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Arrivee saint-agne, depart Abbeville",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 27,
+                "end": 36,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a yvetot je suis actuellement a clermont-ferrand",
+        "entities": [
+            {
+                "start": 20,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 66,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de narbonne et je veux aller a Paris Montparnasse",
+        "entities": [
+            {
+                "start": 11,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 39,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de bayonne vers Les Noues",
+        "entities": [
+            {
+                "start": 11,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 33,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction Cergy le Haut, depart de Le Raincy - Villemomble - Montfermeil",
+        "entities": [
+            {
+                "start": 10,
+                "end": 23,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 72,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Versailles Rive Droite et arriver à stade de france saint-denis",
+        "entities": [
+            {
+                "start": 18,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 54,
+                "end": 81,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "train pour Fontainebleau   Avon depuis Le Blanc Mesnil  ",
+        "entities": [
+            {
+                "start": 11,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de versailles chantiers a persan - beaumont",
+        "entities": [
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 44,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jdois aller a Paris Bercy Bourgogne - Pays d'Auvergne jepars de Charleville-Mézières",
+        "entities": [
+            {
+                "start": 14,
+                "end": 53,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 64,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a chantilly - gouvieux depuis Limoges Benedictins",
+        "entities": [
+            {
+                "start": 20,
+                "end": 40,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 67,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jvais a montauban ville bourbon depuis Vaucresson",
+        "entities": [
+            {
+                "start": 8,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 49,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de Montargis vers chaville rive gauche ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Plaisir - Grignon en provenance de Lisieux",
+        "entities": [
+            {
+                "start": 0,
+                "end": 17,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Comment faire pour aller de Épinay sur Seine a Yvetot  ",
+        "entities": [
+            {
+                "start": 28,
+                "end": 44,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Trajet armentieres pont cardinet le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 19,
+                "end": 32,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin daller a Vaires - Torcy je suis a saint-denis",
+        "entities": [
+            {
+                "start": 16,
+                "end": 30,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 52,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a lille europe depuis Le Peage-de-Roussillon",
+        "entities": [
+            {
+                "start": 20,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Existe t-il un trajet de Belfort a Toulouse Matabiau",
+        "entities": [
+            {
+                "start": 25,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a Yvetot je suis actuellement a Avignon Centre",
+        "entities": [
+            {
+                "start": 20,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 64,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "trajet: Lagny - Thorigny -> Caen",
+        "entities": [
+            {
+                "start": 8,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 32,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Issy-les-Moulineaux a le mée-sur-seine",
+        "entities": [
+            {
+                "start": 21,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 59,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jdois aller a Cannes jepars de Brunoy",
+        "entities": [
+            {
+                "start": 14,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 37,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le deuil - montmagny Aéroport Charles de Gaulle 2 TGV est dispo ?",
+        "entities": [
+            {
+                "start": 3,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "besoin de voyager de maintenon a saint-raphaël valescure",
+        "entities": [
+            {
+                "start": 21,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "parc des expositions => Roissy-en-Brie",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les horaires pour Montargis au départ de Plaisir - Les Clayes",
+        "entities": [
+            {
+                "start": 29,
+                "end": 38,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 72,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Saint-Ouen-l'Aumône Liesse en partant de voiron",
+        "entities": [
+            {
+                "start": 8,
+                "end": 34,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment me rendre a bellevue depuis Les Saules",
+        "entities": [
+            {
+                "start": 20,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 46,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les prochains départs de Lyon Saint-Exupéry TGV à destination de Val d'Argenteuil",
+        "entities": [
+            {
+                "start": 36,
+                "end": 58,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 76,
+                "end": 92,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Paris Montparnasse Chartres",
+        "entities": [
+            {
+                "start": 9,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 36,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Saint-Ouen-l'Aumône Liesse depuis Évreux Normandie",
+        "entities": [
+            {
+                "start": 34,
+                "end": 60,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 68,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de Agen vers Épinay sur Seine  ",
+        "entities": [
+            {
+                "start": 17,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 43,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Comment faire pour aller de saint brieuc a champ de mars tour eiffel  ",
+        "entities": [
+            {
+                "start": 28,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "a Mitry - Claye je pars a le havre",
+        "entities": [
+            {
+                "start": 2,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 26,
+                "end": 34,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Allons de Ablon-sur-Seine à destination de Épinay - Villetaneuse",
+        "entities": [
+            {
+                "start": 10,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je suis situé à Villeneuve-le-Roi un train pour Chambéry - Challes-les-Eaux est-il disponible",
+        "entities": [
+            {
+                "start": 16,
+                "end": 33,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 75,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "La Tour-du-Pin partir Massy - Palaiseau",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 22,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de Versailles Rive Droite a Calais",
+        "entities": [
+            {
+                "start": 22,
+                "end": 44,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels itinéraires pour aller à le bourget à partir de lieusaint - moissy",
+        "entities": [
+            {
+                "start": 31,
+                "end": 41,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 72,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "partir a Goussainville depuis Neuilly   Porte Maillot",
+        "entities": [
+            {
+                "start": 9,
+                "end": 22,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a Villepinte je pars a Troyes",
+        "entities": [
+            {
+                "start": 2,
+                "end": 12,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "donne le Les Mureaux Issy Val de Seine stp",
+        "entities": [
+            {
+                "start": 9,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Bayonne pour aller a epinay - villetaneuse",
+        "entities": [
+            {
+                "start": 21,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 42,
+                "end": 63,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a Rosny Bois Perrier depuis Paris Est",
+        "entities": [
+            {
+                "start": 18,
+                "end": 36,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 44,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Saint-Michel Notre-Dame vers Trappes",
+        "entities": [
+            {
+                "start": 28,
+                "end": 51,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 57,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que jaille a Lyon Saint-Paul depuis Avignon Centre",
+        "entities": [
+            {
+                "start": 18,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je m échappe à Clichy - Levallois il y a des billets depuis Plaisir - Les Clayes",
+        "entities": [
+            {
+                "start": 15,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 60,
+                "end": 80,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour Porte de Clichy au depart de Agen",
+        "entities": [
+            {
+                "start": 13,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 42,
+                "end": 46,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Maintenon => La Courneuve - Aubervilliers",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 13,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Saint-Gratien depuis Groslay",
+        "entities": [
+            {
+                "start": 34,
+                "end": 47,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 55,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "donne le Le Bras de Fer Mantes-la-Jolie stp",
+        "entities": [
+            {
+                "start": 9,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 24,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Yvetot => Vaires - Torcy",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 10,
+                "end": 24,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Périgueux et arriver à bibliothèque françois mitterrand",
+        "entities": [
+            {
+                "start": 18,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 73,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrai aller a Dreux depuis saint-laurent-du-var",
+        "entities": [
+            {
+                "start": 19,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 52,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "aller simple Épinay-sur-Orge combs-la-ville - quincy",
+        "entities": [
+            {
+                "start": 13,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Pont de l'Alma Saint-Quentin en Yvelines - Montigny-le-Bretonneux",
+        "entities": [
+            {
+                "start": 10,
+                "end": 24,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 25,
+                "end": 75,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction moret - veneux-les-sablons, depart de Vernon - Giverny",
+        "entities": [
+            {
+                "start": 10,
+                "end": 36,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 64,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Allons de Suresnes Mont Valérien à destination de Chaville - Vélizy",
+        "entities": [
+            {
+                "start": 10,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 50,
+                "end": 67,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Redon - ermont - eaubonne",
+        "entities": [
+            {
+                "start": 14,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 22,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Angers Saint-Laud vers Narbonne",
+        "entities": [
+            {
+                "start": 28,
+                "end": 45,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 59,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Beauvais vers Évry-Courcouronnes",
+        "entities": [
+            {
+                "start": 21,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 53,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Fontenay-le-Fleury en partant de Saint-Gratien",
+        "entities": [
+            {
+                "start": 8,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Existe t-il un trajet de Yerres a Versailles Chantiers",
+        "entities": [
+            {
+                "start": 25,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Yerres a Narbonne",
+        "entities": [
+            {
+                "start": 21,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a Moret - Veneux-les-Sablons jveux aller a Les Pavillons-sous-Bois",
+        "entities": [
+            {
+                "start": 8,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 49,
+                "end": 72,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "trajet: Bailleul -> trappes",
+        "entities": [
+            {
+                "start": 8,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aler a aix en provence tgv depuis Grenoble",
+        "entities": [
+            {
+                "start": 7,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "poissy vers Vernouillet - Verneuil",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 12,
+                "end": 34,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je m echappe a Paris Austerlitz il y a des billets depuis Lyon Part Dieu",
+        "entities": [
+            {
+                "start": 15,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 58,
+                "end": 72,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je suis situé à Montpellier Sud de France un train pour Argenteuil est-il disponible",
+        "entities": [
+            {
+                "start": 16,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 56,
+                "end": 66,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on part de plaisir - grignon pour aller a mantes-la-jolie",
+        "entities": [
+            {
+                "start": 11,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 42,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on part de Le Mans pour aller a Bailleul",
+        "entities": [
+            {
+                "start": 11,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aller simple lagny - thorigny Lyon Perrache",
+        "entities": [
+            {
+                "start": 13,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 43,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je me trouve a Yerres et je veux rejoindre Lyon Saint-Paul",
+        "entities": [
+            {
+                "start": 15,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour javel au depart de Colmar",
+        "entities": [
+            {
+                "start": 13,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 38,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a chantilly - gouvieux jveux aller a Stains La Cerisaie T11",
+        "entities": [
+            {
+                "start": 8,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 65,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de grigny centre pour aller a Lyon Jean Macé",
+        "entities": [
+            {
+                "start": 21,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Allons de Neuville Université à destination de Dugny - La Courneuve T11",
+        "entities": [
+            {
+                "start": 10,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 71,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment me rendre a boussy-saint-antoine depuis Le Mée-sur-Seine",
+        "entities": [
+            {
+                "start": 20,
+                "end": 40,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 64,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Y a t il un train de Annemasse a Paris Gare de Lyon ?",
+        "entities": [
+            {
+                "start": 21,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 51,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment je me déplace à les aubrais de la verrière",
+        "entities": [
+            {
+                "start": 24,
+                "end": 35,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Allons de saint-omer à destination de La Tour-du-Pin",
+        "entities": [
+            {
+                "start": 10,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 38,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a Les Ardoines depuis Cenon",
+        "entities": [
+            {
+                "start": 20,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 45,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "meudon val fleury => Suresnes Mont Valérien",
+        "entities": [
+            {
+                "start": 0,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 43,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on part de savigny-le-temple - nandy pour aller a orry-la-ville - coye",
+        "entities": [
+            {
+                "start": 11,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 50,
+                "end": 70,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Toulon vers Massy TGV",
+        "entities": [
+            {
+                "start": 11,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 32,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Orleans, je suis a Nancy",
+        "entities": [
+            {
+                "start": 13,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 37,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train carcassonne Beauvais",
+        "entities": [
+            {
+                "start": 16,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 36,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Sèvres Rive Gauche en provenance de Fontenay-le-Fleury",
+        "entities": [
+            {
+                "start": 0,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "on part de Le Blanc-Mesnil pour aller a rouen rive droite",
+        "entities": [
+            {
+                "start": 11,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "On peut partir de juan les pins et arriver a les coquetiers ?",
+        "entities": [
+            {
+                "start": 18,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 59,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Les Pavillons-sous-Bois a Saint-Omer",
+        "entities": [
+            {
+                "start": 21,
+                "end": 44,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on est a Puteaux on veut decaler a Vaires   Torcy",
+        "entities": [
+            {
+                "start": 9,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 49,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Vers Gros Noyer Saint-Prix au depart de Paris Austerlitz",
+        "entities": [
+            {
+                "start": 5,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 56,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet Champagne-Ardenne TGV Chaville Rive Gauche",
+        "entities": [
+            {
+                "start": 22,
+                "end": 43,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 44,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Les Coquetiers et arriver à Chantilly   Gouvieux",
+        "entities": [
+            {
+                "start": 18,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 46,
+                "end": 66,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Bondy pour aller a Quimper",
+        "entities": [
+            {
+                "start": 21,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Arpajon je vais aller a Pierrelaye",
+        "entities": [
+            {
+                "start": 11,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 35,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "trajet: Vannes -> angoulême",
+        "entities": [
+            {
+                "start": 8,
+                "end": 14,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 18,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de Porte de Clichy a vierzon",
+        "entities": [
+            {
+                "start": 22,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Val d'Argenteuil, je suis a Nîmes",
+        "entities": [
+            {
+                "start": 13,
+                "end": 29,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 46,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jsuis a Thionville jveux aller a Carcassonne",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 44,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "trajet de Clermont de l'Oise ver Marseille Saint-Charles",
+        "entities": [
+            {
+                "start": 10,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de gros noyer saint-prix a Juan les Pins",
+        "entities": [
+            {
+                "start": 21,
+                "end": 42,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "donne le Lille Europe Amiens stp",
+        "entities": [
+            {
+                "start": 9,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je m échappe à montereau il y a des billets depuis Montélimar",
+        "entities": [
+            {
+                "start": 15,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 51,
+                "end": 61,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "un bilet Stains La Cerisaie T11 juvisy-sur-orge",
+        "entities": [
+            {
+                "start": 9,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels itinéraires pour aller à maisons-laffitte à partir de Lille Flandres",
+        "entities": [
+            {
+                "start": 31,
+                "end": 47,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 60,
+                "end": 74,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment rejoindre orly ville en partant de paris austerlitz",
+        "entities": [
+            {
+                "start": 18,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 43,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "bellevue > Ablon sur Seine",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 11,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a Saint-Malo nous partons de Paris Gare du Nord",
+        "entities": [
+            {
+                "start": 21,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 66,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "C est possible Auray cergy préfecture  ",
+        "entities": [
+            {
+                "start": 15,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Tournan-en-Brie, je suis a Vaucresson",
+        "entities": [
+            {
+                "start": 13,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 40,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Direction Pont de l'Alma, depart de Colmar",
+        "entities": [
+            {
+                "start": 10,
+                "end": 24,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Houilles - Carrières-sur-Seine a Boulainvilliers",
+        "entities": [
+            {
+                "start": 21,
+                "end": 51,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 54,
+                "end": 69,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Persan - Beaumont et je veux aller à Bellegarde-sur-Valserine",
+        "entities": [
+            {
+                "start": 11,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 72,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment je me deplace a villepinte de Rambouillet",
+        "entities": [
+            {
+                "start": 24,
+                "end": 34,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 38,
+                "end": 49,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "est ce qu il y a un train de Avenue du President Kennedy Maison de Radio France a Savigny le Temple   Nandy",
+        "entities": [
+            {
+                "start": 29,
+                "end": 79,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 82,
+                "end": 107,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Les Saules en partant de Neuville Universite",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 33,
+                "end": 52,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche un trajet de Vannes a Saverne",
+        "entities": [
+            {
+                "start": 24,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "possibilité d aller à Bellegarde-sur-Valserine depuis Le Val d'Or",
+        "entities": [
+            {
+                "start": 22,
+                "end": 46,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 65,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Comment faire pour aller de Conflans-Sainte-Honorine a Gennevilliers ?",
+        "entities": [
+            {
+                "start": 28,
+                "end": 52,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 55,
+                "end": 68,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partir a Nice depuis Auray",
+        "entities": [
+            {
+                "start": 9,
+                "end": 13,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 21,
+                "end": 26,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Saint-Cyr-l'École je vais aller a Lyon Perrache",
+        "entities": [
+            {
+                "start": 11,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Épernon vers Sélestat",
+        "entities": [
+            {
+                "start": 28,
+                "end": 35,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 49,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "a brive-la-gaillarde je pars a montreuil",
+        "entities": [
+            {
+                "start": 2,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 40,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Reserver un billet entre Tours et béziers",
+        "entities": [
+            {
+                "start": 25,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 41,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Monaco - Monte-Carlo a gagny",
+        "entities": [
+            {
+                "start": 24,
+                "end": 44,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il existe un trajet Dunkerque, herblay ?",
+        "entities": [
+            {
+                "start": 20,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a Franconville - Le Plessis-Bouchard nous partons de Haussmann Saint-Lazare",
+        "entities": [
+            {
+                "start": 21,
+                "end": 55,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 72,
+                "end": 94,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le trajet bellevue Sannois, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 19,
+                "end": 26,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Cormeilles-en-Parisis en partant de Dreux, c est possible ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 41,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrai aller a saint-michel-sur-orge depuis Abbeville",
+        "entities": [
+            {
+                "start": 19,
+                "end": 40,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 57,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de lyon jean macé a champ de courses d'enghien",
+        "entities": [
+            {
+                "start": 22,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 39,
+                "end": 65,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Garges - Sarcelles à houdan",
+        "entities": [
+            {
+                "start": 0,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Sens > Montpellier Saint-Roch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 4,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 7,
+                "end": 29,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "jvais a cergy saint christophe depuis Gargan",
+        "entities": [
+            {
+                "start": 8,
+                "end": 30,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 38,
+                "end": 44,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le haguenau Saint-Nazaire est dispo ?",
+        "entities": [
+            {
+                "start": 3,
+                "end": 11,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 12,
+                "end": 25,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrai aller a Valenciennes depuis évry-courcouronnes",
+        "entities": [
+            {
+                "start": 19,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 57,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "comment rejoindre bois-le-roi en partant de Annecy",
+        "entities": [
+            {
+                "start": 18,
+                "end": 29,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 44,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "a Brétigny-sur-Orge je pars a Biganos Facture",
+        "entities": [
+            {
+                "start": 2,
+                "end": 19,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 45,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment je me déplace à Taverny de Saint-Malo",
+        "entities": [
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 45,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de paris austerlitz et arriver a Stade de France Saint-Denis",
+        "entities": [
+            {
+                "start": 18,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 75,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre a paris est depuis yvetot",
+        "entities": [
+            {
+                "start": 24,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 47,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jveux aller de Le Stade a Dreux",
+        "entities": [
+            {
+                "start": 15,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 26,
+                "end": 31,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a Ris-Orangis depuis Sélestat",
+        "entities": [
+            {
+                "start": 20,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 47,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Existe t-il un trajet de Saint-Cyr-l'École a lyon saint-paul",
+        "entities": [
+            {
+                "start": 25,
+                "end": 42,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 60,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les horaires pour Saint-Denis au départ de Cannes",
+        "entities": [
+            {
+                "start": 29,
+                "end": 40,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 60,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de Belfort à Crépy-en-Valois",
+        "entities": [
+            {
+                "start": 27,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Lyon Part Dieu vers Belfort",
+        "entities": [
+            {
+                "start": 11,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veux aller à Montgeron - Crosne en partant de Écouen - Ézanville",
+        "entities": [
+            {
+                "start": 16,
+                "end": 34,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 49,
+                "end": 67,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Nanterre Université, je suis a porte de clichy",
+        "entities": [
+            {
+                "start": 13,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 44,
+                "end": 59,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "trajet de Ris-Orangis ver longueville",
+        "entities": [
+            {
+                "start": 10,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 26,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Aéroport Charles de Gaulle 2 TGV - Gargan",
+        "entities": [
+            {
+                "start": 14,
+                "end": 46,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quels sont les prochains départs de Aix-les-Bains le Revard à destination de Trilport",
+        "entities": [
+            {
+                "start": 36,
+                "end": 59,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 77,
+                "end": 85,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Avignon TGV en partant de Plaisir - Grignon",
+        "entities": [
+            {
+                "start": 8,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 51,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "la plaine stade de france - saint-denis - aubervilliers partir Villefranche-sur-Saône",
+        "entities": [
+            {
+                "start": 0,
+                "end": 55,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 63,
+                "end": 85,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment me rendre a magenta depuis champ de courses d'enghien",
+        "entities": [
+            {
+                "start": 20,
+                "end": 27,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 61,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je souhaite aller a nevers depuis tours",
+        "entities": [
+            {
+                "start": 20,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 39,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Arrivee Rosa Parks  depart La Roche sur Yon",
+        "entities": [
+            {
+                "start": 8,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 27,
+                "end": 43,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Arrivee Aix-en-Provence TGV, depart Troyes",
+        "entities": [
+            {
+                "start": 8,
+                "end": 27,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 36,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de Grigny Centre a le péage-de-roussillon",
+        "entities": [
+            {
+                "start": 22,
+                "end": 35,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 38,
+                "end": 60,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Allons de Villennes-sur-Seine à destination de Épinay-sur-Seine",
+        "entities": [
+            {
+                "start": 10,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 47,
+                "end": 63,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de Quimper à choisy-le-roi",
+        "entities": [
+            {
+                "start": 27,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 50,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Saverne destination Bibliothèque François Mitterrand",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Les Noues Clamart ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 10,
+                "end": 17,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de plaisir - les clayes Vannes nous attend",
+        "entities": [
+            {
+                "start": 11,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 32,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Saint-Quentin et arriver à Annecy",
+        "entities": [
+            {
+                "start": 18,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 51,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais un billet roanne La Défense",
+        "entities": [
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "A quelle heure y a t il des trains vers Montigny - Beauchamp en partance de Les Pavillons-sous-Bois ?",
+        "entities": [
+            {
+                "start": 40,
+                "end": 60,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 76,
+                "end": 99,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le Villennes-sur-Seine Melun est dispo ?",
+        "entities": [
+            {
+                "start": 3,
+                "end": 22,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 28,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour Orléans au depart de Angers Saint-Laud",
+        "entities": [
+            {
+                "start": 13,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 51,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "ya un train Cagnes sur Mer champ de mars tour eiffel  ",
+        "entities": [
+            {
+                "start": 12,
+                "end": 26,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Saint-Michel Notre-Dame, je suis a Maisons-Alfort - Alfortville",
+        "entities": [
+            {
+                "start": 13,
+                "end": 36,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 48,
+                "end": 76,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Herblay a Asnières-sur-Seine",
+        "entities": [
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 52,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Combien coûte un billet de Ris-Orangis à Domont",
+        "entities": [
+            {
+                "start": 27,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment rejoindre Athis-Mons en partant de Magenta",
+        "entities": [
+            {
+                "start": 18,
+                "end": 28,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 43,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Chambéry - Challes-les-Eaux a Auray",
+        "entities": [
+            {
+                "start": 21,
+                "end": 48,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a bouffémont - moisselles je suis actuellement a houdan",
+        "entities": [
+            {
+                "start": 20,
+                "end": 43,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 67,
+                "end": 73,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Saint-Agne depuis Argenteuil",
+        "entities": [
+            {
+                "start": 34,
+                "end": 44,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 52,
+                "end": 62,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Mon trajet Pessac vers Aéroport Charles de Gaulle 1",
+        "entities": [
+            {
+                "start": 11,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Cernay (Val-d'Oise) en provenance de Antibes",
+        "entities": [
+            {
+                "start": 0,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 37,
+                "end": 44,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour ambérieu-en-bugey depuis Bourg-en-Bresse",
+        "entities": [
+            {
+                "start": 34,
+                "end": 51,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 59,
+                "end": 74,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Maisons-Laffitte svp, je pars de toulouse matabiau",
+        "entities": [
+            {
+                "start": 0,
+                "end": 16,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 33,
+                "end": 50,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Trajet Mulhouse Lens le moins cher",
+        "entities": [
+            {
+                "start": 7,
+                "end": 15,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 16,
+                "end": 20,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "billet esbly Le Bras de Fer svp",
+        "entities": [
+            {
+                "start": 7,
+                "end": 12,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 13,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il existe un trajet Pierrefitte   Stains  chantilly   gouvieux  ",
+        "entities": [
+            {
+                "start": 20,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 42,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Quimper a niort",
+        "entities": [
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le trajet Armentières belleville sur sâone, il est disponible ?",
+        "entities": [
+            {
+                "start": 10,
+                "end": 21,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Puis je partir de Avignon TGV et arriver à saint-gratien",
+        "entities": [
+            {
+                "start": 18,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 56,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je me trouve a Goussainville et je veux rejoindre saint-denis",
+        "entities": [
+            {
+                "start": 15,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 50,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment jfais pour aller a Val de Fontenay de Sevran Beaudottes",
+        "entities": [
+            {
+                "start": 27,
+                "end": 42,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 46,
+                "end": 63,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "jdois aller a Aulnay-sous-Bois jepars de toulon",
+        "entities": [
+            {
+                "start": 14,
+                "end": 30,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 41,
+                "end": 47,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "ya un train l'abbaye Beaune ?",
+        "entities": [
+            {
+                "start": 12,
+                "end": 20,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 21,
+                "end": 27,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "comment rejoindre Chanteloup-les-Vignes en partant de Aix-en-Provence TGV",
+        "entities": [
+            {
+                "start": 18,
+                "end": 39,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 54,
+                "end": 73,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Billet de train Lyon Perrache quimper",
+        "entities": [
+            {
+                "start": 16,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Direction Le Bourget, depart de armentières",
+        "entities": [
+            {
+                "start": 10,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 32,
+                "end": 43,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "survilliers - fosses en partant de brive-la-gaillarde, c est possible ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 35,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Reserver un billet entre Sartrouville et Cergy le Haut",
+        "entities": [
+            {
+                "start": 25,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Chelles - Gournay > L'Abbaye",
+        "entities": [
+            {
+                "start": 0,
+                "end": 17,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 20,
+                "end": 28,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de bois-colombes pour aller a Maisons-Laffitte",
+        "entities": [
+            {
+                "start": 21,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 64,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "on est à Lorient Bretagne Sud on veut décaler à vert galant",
+        "entities": [
+            {
+                "start": 9,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 59,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je dois me rendre a Dugny - La Courneuve T11 je suis actuellement a Épinay-sur-Orge",
+        "entities": [
+            {
+                "start": 20,
+                "end": 44,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 68,
+                "end": 83,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "partir a poissy depuis Agen",
+        "entities": [
+            {
+                "start": 9,
+                "end": 15,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 23,
+                "end": 27,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Y a t il un train de Brétigny-sur-Orge a Chanteloup-les-Vignes ?",
+        "entities": [
+            {
+                "start": 21,
+                "end": 38,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 41,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite me rendre à groslay depuis épinay-sur-seine",
+        "entities": [
+            {
+                "start": 24,
+                "end": 31,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 39,
+                "end": 55,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a voyager de Lagny - Thorigny a carcassonne",
+        "entities": [
+            {
+                "start": 24,
+                "end": 40,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 43,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Vernon - Giverny pour aller a cagnes-sur-mer",
+        "entities": [
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 51,
+                "end": 65,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "On peut partir de Cagnes-sur-Mer et arriver a Épinay - Villetaneuse ?",
+        "entities": [
+            {
+                "start": 18,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 46,
+                "end": 67,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "a savigny-sur-orge je pars a bois-colombes",
+        "entities": [
+            {
+                "start": 2,
+                "end": 18,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 42,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partir a Meaux depuis Clermont de l'Oise",
+        "entities": [
+            {
+                "start": 9,
+                "end": 14,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 22,
+                "end": 40,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a toulon  je suis a neuilly   porte maillot",
+        "entities": [
+            {
+                "start": 13,
+                "end": 19,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de Belfort a l'abbaye",
+        "entities": [
+            {
+                "start": 21,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 39,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Bondy depuis Domont",
+        "entities": [
+            {
+                "start": 34,
+                "end": 39,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "nous voulons aller a les vallées nous partons de Aéroport Charles de Gaulle 1",
+        "entities": [
+            {
+                "start": 21,
+                "end": 32,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 49,
+                "end": 77,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Allons de Troyes à destination de Chaville Rive Droite",
+        "entities": [
+            {
+                "start": 10,
+                "end": 16,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Il va a Guingamp en partant de Vannes",
+        "entities": [
+            {
+                "start": 8,
+                "end": 16,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 31,
+                "end": 37,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "trajet: le blanc-mesnil -> Vannes",
+        "entities": [
+            {
+                "start": 8,
+                "end": 23,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 27,
+                "end": 33,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aler a Lycée Henri Sellier depuis Paris Saint-Lazare",
+        "entities": [
+            {
+                "start": 7,
+                "end": 26,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 52,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "faut que je parte de Montigny - Beauchamp pour aller a Voiron",
+        "entities": [
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 55,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Pour aller a Les Boullereaux Champigny, je suis a vanves - malakoff",
+        "entities": [
+            {
+                "start": 13,
+                "end": 38,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 50,
+                "end": 67,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Comment faire pour aller de Gargan a Franconville - Le Plessis-Bouchard ?",
+        "entities": [
+            {
+                "start": 28,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 71,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour Marolles-en-Hurepoix au depart de Aéroport Charles de Gaulle 1",
+        "entities": [
+            {
+                "start": 13,
+                "end": 33,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 47,
+                "end": 75,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je voudrais partir de Melun a Villeparisis   Mitry le Neuf",
+        "entities": [
+            {
+                "start": 22,
+                "end": 27,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 30,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "saint-louis bondy ca marche ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 12,
+                "end": 17,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Chaville Rive Droite je vais aller a Saint-Leu-la-Forêt",
+        "entities": [
+            {
+                "start": 11,
+                "end": 31,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 48,
+                "end": 66,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de Le Stade vers Groslay ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Quel train prendre de beaune pour neuilly   porte maillot  ",
+        "entities": [
+            {
+                "start": 22,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 57,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de mantes-la-jolie vers Épinay-sur-Seine T11 ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 38,
+                "end": 58,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux en partant de Issy Val de Seine, c est possible ?",
+        "entities": [
+            {
+                "start": 0,
+                "end": 50,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 65,
+                "end": 82,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Paris Gare de Lyon Beauvais",
+        "entities": [
+            {
+                "start": 10,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 29,
+                "end": 37,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "un truc pour herblay au depart de Neuilly - Porte Maillot",
+        "entities": [
+            {
+                "start": 13,
+                "end": 20,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 34,
+                "end": 57,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je cherche un Ris-Orangis - le chénay gagny",
+        "entities": [
+            {
+                "start": 14,
+                "end": 25,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 28,
+                "end": 43,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "Arrivee Pont Cardinet, depart Avenue du Président Kennedy Maison de Radio France",
+        "entities": [
+            {
+                "start": 8,
+                "end": 21,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 80,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Peut on aller de saint-denis vers val de fontenay ?",
+        "entities": [
+            {
+                "start": 17,
+                "end": 28,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 34,
+                "end": 49,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veux aller a Pantin en partant de Abbeville",
+        "entities": [
+            {
+                "start": 16,
+                "end": 22,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 37,
+                "end": 46,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "C est possible Chaville - Vélizy Le Blanc-Mesnil ?",
+        "entities": [
+            {
+                "start": 15,
+                "end": 32,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 33,
+                "end": 48,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de Les Boullereaux Champigny Chelles - Gournay nous attend",
+        "entities": [
+            {
+                "start": 11,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 54,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "quand part le prochain train pour Cormeilles-en-Parisis depuis champagne-ardenne tgv",
+        "entities": [
+            {
+                "start": 34,
+                "end": 55,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 63,
+                "end": 84,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Direction Le Havre, depart de Poitiers",
+        "entities": [
+            {
+                "start": 10,
+                "end": 18,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 30,
+                "end": 38,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Guingamp svp, je pars de vigneux-sur-seine",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 25,
+                "end": 42,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "Je pars de Bécon les Bruyères je vais aller a Lyon Jean Macé",
+        "entities": [
+            {
+                "start": 11,
+                "end": 29,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 46,
+                "end": 60,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "le voyage Saint-Laurent-du-Var Béziers",
+        "entities": [
+            {
+                "start": 10,
+                "end": 30,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 31,
+                "end": 38,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je souhaite aller de le vert de maisons vers Le Mée-sur-Seine",
+        "entities": [
+            {
+                "start": 21,
+                "end": 39,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 45,
+                "end": 61,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "partons de Épinay - Villetaneuse T11 Lyon Vaise nous attend",
+        "entities": [
+            {
+                "start": 11,
+                "end": 36,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 47,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "je veu aller de Évry-Courcouronnes a Champ de Mars Tour Eiffel",
+        "entities": [
+            {
+                "start": 16,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 37,
+                "end": 62,
+                "label": "DESTINATION"
+            }
+        ]
+    },
+    {
+        "text": "aler a le péage-de-roussillon depuis Toulouse Matabiau",
+        "entities": [
+            {
+                "start": 7,
+                "end": 29,
+                "label": "DESTINATION"
+            },
+            {
+                "start": 37,
+                "end": 54,
+                "label": "DEPARTURE"
+            }
+        ]
+    },
+    {
+        "text": "je cherche a me deplacer de Domont vers massy tgv",
+        "entities": [
+            {
+                "start": 28,
+                "end": 34,
+                "label": "DEPARTURE"
+            },
+            {
+                "start": 40,
+                "end": 49,
+                "label": "DESTINATION"
+            }
+        ]
+    }
+]
